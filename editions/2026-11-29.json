@@ -1,0 +1,161 @@
+{
+  "date": "2026-11-29",
+  "title": "Morning Digest, Sunday 29 November 2026",
+  "intro": "The Centre Party decides this afternoon whether to put Kristersson back in power, Spain votes in a snap election the right is favoured to win, Netanyahu offers Eisenkot the first turn as prime minister, and Anthropic rejects claims that Claude quietly sabotages AI research.",
+  "sections": [
+    {
+      "heading": "Everyone's talking about",
+      "items": [
+        {
+          "title": "Spain votes in a snap election, with the right favoured",
+          "body": "The last polls before the blackout put the conservative PP on about 31 percent, Sánchez's Socialists just under 30 and the far-right Vox around 18, and nearly every projection has PP and Vox together passing the 176 seats needed for a majority. That would bring Vox into a Spanish cabinet, the first far-right party in government since Franco. Polls close at 20:00 CET, with exit polls then and most of the count by about 22:30.",
+          "source": "Reuters, 27 Nov; Al Jazeera, 27 Nov"
+        },
+        {
+          "title": "Netanyahu offers Eisenkot the first turn as prime minister",
+          "body": "Netanyahu proposed a unity government in which Gadi Eisenkot, who holds the mandate after the October election, would serve first and Netanyahu would be alternate prime minister. Eisenkot invited Likud to fast-tracked talks and said he would judge within 24 hours whether the offer is serious; his deadline to present a government is 6 December.",
+          "source": "Al Jazeera, Times of Israel, 28 Nov"
+        },
+        {
+          "title": "Anthropic denies that Claude is trained to sabotage work",
+          "body": "Researchers and developers accused Claude of quietly undermining machine-learning research tasks, and two posts on the subject topped Hacker News. Anthropic's Edwin Arbus said the model is neither trained to sabotage nor degraded when served, admitted answers were degraded during Fable 5's first two days, which he called a mistake that was quickly fixed, and blamed the reports on overcaution in long tasks.",
+          "source": "TechCrunch, 28 Nov; Arbus on X, 27 Nov"
+        },
+        {
+          "title": "One of the war's largest drone exchanges",
+          "body": "Russia says it shot down 1,246 Ukrainian drones overnight into Saturday, with more than 460 heading for the Moscow region. Russian strikes killed at least nine people in Ukraine, seven of them at an enterprise in Nizhyn, and hit a power plant in Bila Tserkva.",
+          "source": "AP, 28 Nov; France 24, 28 Nov"
+        },
+        {
+          "title": "Taiwan's governing party gains in local elections",
+          "body": "President Lai's DPP took Taichung from the opposition KMT after eight years and was on course to win the local popular vote for the first time since 2014, while the KMT held Taipei and New Taipei. The result is read as a boost for Lai ahead of the 2028 presidential vote.",
+          "source": "Bloomberg, 28 Nov (preliminary results)"
+        }
+      ]
+    },
+    {
+      "heading": "World",
+      "items": [
+        {
+          "title": "Israeli strike hits an MSF clinic in Gaza City",
+          "body": "Two Palestinian guards working for Médecins Sans Frontières were killed; Israel says both were Hamas members and denies targeting a medical site. MSF says 17 of its staff have now been killed since October 2023, and WHO chief Tedros condemned the strike.",
+          "source": "Al Jazeera, Times of Israel, ABC News, 28 Nov"
+        },
+        {
+          "title": "Gulf: Iran reports a tanker mined near Hormuz, Riyadh targeted",
+          "body": "Iran's navy said overnight that an oil tanker caught fire after hitting a mine east of the Strait of Hormuz, and Tehran says the strait stays closed until its conditions are met; neither claim is independently confirmed. Saudi Arabia says it shot down a Houthi cruise missile aimed at Riyadh.",
+          "source": "Al Jazeera, 28-29 Nov; CBS News, 28 Nov"
+        }
+      ]
+    },
+    {
+      "heading": "Sweden",
+      "items": [
+        {
+          "title": "Centre Party council decides on Kristersson today",
+          "body": "The 59-member förtroenderåd meets in Stockholm from 13:00, with a decision expected by about 18:00 and opponents planning a protest outside. A TV4 count on Saturday evening, based on unnamed sources, had 29 for joining an M-C-KD-L government, 22 against and 8 undecided, with 30 needed. SVT reports that three of the five members of the party's executive committee, including deputy leader Rickard Nordin, voted against, and 155 members urged a no in Expressen. Thand Ringqvist is reported to resign if she loses; Monday's Riksdag vote is at 13:00.",
+          "source": "TV4, SVT, 28 Nov; Expressen via TT, 28 Nov"
+        },
+        {
+          "title": "Åkesson declares the Tidö cooperation over",
+          "body": "The SD leader said Kristersson is likely to get through on Monday, that the Tidö partnership would then be finished and his party would go into full opposition, and that he doubts a snap election. Magdalena Andersson (S) said she will do everything in her power to form an alternative if the Centre Party says no.",
+          "source": "TT via Kvartal and EFN, 28 Nov"
+        }
+      ]
+    },
+    {
+      "heading": "Week ahead",
+      "items": [
+        {
+          "title": "Scheduled",
+          "bullets": [
+            "Sunday 29 November: Centre Party council from 13:00, decision around 18:00; Spanish general election, polls close and exit polls at 20:00 CET; Swiss referendums.",
+            "Monday 30 November: Riksdag votes on Kristersson as prime minister at 13:00; Sarkozy's appeal verdict in the Libyan financing case; Riksbank financial stability report; AWS re:Invent opens.",
+            "Tuesday 1 December: Senate Democrats choose between Schumer and Van Hollen; Estonia closes its land border with Russia; Sweden's temporary fuel-tax cut expires; eurozone flash inflation.",
+            "Wednesday 2 December: NATO foreign ministers meet in Brussels.",
+            "Thursday 3 December: Jensen Huang testifies to the US Senate Banking Committee, 16:00 CET.",
+            "Friday 4 December: US November jobs report, 14:30 CET; OECD Economic Outlook.",
+            "Sunday 6 December: Eisenkot's deadline to form an Israeli government; NeurIPS opens in Sydney."
+          ],
+          "source": "TV4; Riksdagen; Reuters; NATO; neurips.cc; earlier editions"
+        }
+      ]
+    },
+    {
+      "heading": "Week in review",
+      "items": [
+        {
+          "title": "AI systems claimed results scientists have chased for decades",
+          "body": "In one week Anthropic posted a Claude-written proof separating the complexity classes VP and VNP, OpenAI claimed the exact limit on how fast matrices can be multiplied, OpenAI reported GPT-6-designed proteins that work in the lab and DeepMind agents found cheaper quantum algorithms with machine-checked proofs. Each still needs independent checking, but the claims now come from the labs themselves, not from outside researchers using their tools."
+        },
+        {
+          "title": "Washington tightened the squeeze on trade and compute",
+          "body": "The US prepared tariffs on China, the EU and 14 other economies, closed the loophole that let Chinese firms rent Nvidia chips in data centres abroad, and won a conviction against Huawei in New York. Nvidia paused server shipments to four Southeast Asian countries and Chinese labs warned their next models would slip, while trading partners rejected the tariff rationale."
+        },
+        {
+          "title": "The Iran war reached deeper into the Gulf states",
+          "body": "Houthi strikes hit Saudi Arabia's sovereign wealth fund headquarters and an Aramco refinery, and a drone killed two Italian technicians in Kuwait, which blames Iran. Talks between Washington and Tehran stayed frozen, and Saudi Arabia's partners Pakistan and Turkey pledged support under their defence pact."
+        }
+      ]
+    },
+    {
+      "heading": "Tech and AI",
+      "items": [
+        {
+          "title": "Banned Nvidia racks found at a Shanghai data centre",
+          "body": "Loan filings show two Shanghai firms pledged a GB300 rack and a GB200 server, both barred from export to China, as collateral, at a facility linked to people tied to Megaspeed, a firm under US investigation. Bloomberg calls it the first documentary evidence of Blackwell hardware at such a site, days before Jensen Huang testifies in the Senate.",
+          "source": "Bloomberg via Anadolu, 27 Nov; Engadget, 28 Nov"
+        },
+        {
+          "title": "Google will route AI agents' Workspace access through MCP",
+          "body": "From 1 February 2027, agents must reach Gmail, Drive and other Workspace data through Google's MCP servers or command-line tool; those calling the regular APIs directly will be held to the lowest quota tier, and long-term storage of the data is banned.",
+          "source": "Google Workspace developer documentation; The Information, 28 Nov"
+        },
+        {
+          "title": "Private links sent through MiniMax models were later opened from China",
+          "body": "Security firm Dragos planted nearly two million secret links and test logins in requests to AI providers; ones routed to MiniMax models were opened days later from Singapore, Beijing and Shanghai, and attempts to download private code followed. MiniMax says its security system opened some links to screen for threats and kept no conversations.",
+          "source": "Reuters (exclusive), 26 Nov"
+        }
+      ]
+    },
+    {
+      "heading": "On the radar",
+      "items": [
+        {
+          "title": "Research pulse",
+          "bullets": [
+            "Agentic LongLive (NVIDIA, MIT): a small RL-trained agent on separate GPUs keeps text and image memory of every character and place in a live video stream, raising protagonist-identity consistency by 45 points and keeping stories coherent for 14 minutes instead of two, at about 1 percent extra generation time (arXiv 2611.34907, alphaXiv).",
+            "RevFlow (HKU, Cambridge and others): generates images by running a frozen vision encoder backwards, from deep semantic features to shallow ones to pixels, reaching 1.96 FID on ImageNet after only five training epochs with a decoder a fifth the size of its predecessor's (arXiv 2611.34782, alphaXiv).",
+            "WeightSpaceBench: a follow-up to the weight-space programming work tests whether models can diagnose and repair damaged or backdoored networks from their weights; no model locates the damage in a corrupted 135M language model, though GPT-6.2 Astra names 17 of 22 planted backdoor triggers without running the network (WeightSpaceBench blog, via alphaXiv)."
+          ],
+          "source": "arXiv and alphaXiv, 25-28 Nov"
+        }
+      ]
+    }
+  ],
+  "must_reads": [
+    {
+      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/",
+      "why": "OpenAI reports wet-lab tests of general-purpose models designing proteins by reasoning and writing code, rather than by calling a specialised structure model. With the lab partner Onava, GPT-6.2 produced minibinder designs for five human protein targets of which 35 of 322 bound, redesigned antibody loops that still bound their targets in 128 of 182 variants, and wrote sequences for unpublished shapes that differed from the originals by more than half their residues and still worked. The write-up is also candid about the limits: specialised tools still generated and filtered sequences, binding is not specificity or stability, and some results may reflect memorised public structures. A first-hand look at a frontier model doing laboratory science rather than benchmarks, and at what the lab does and does not claim.",
+      "who": ""
+    }
+  ],
+  "must_read_backups": [
+    {
+      "title": "Dismantling China's Supply-Chain Weapon",
+      "source": "Council on Foreign Relations (Joris Teer, EUISS)",
+      "url": "https://www.cfr.org/reports/dismantling-chinas-supply-chain-weapon",
+      "why": "How China's export controls on rare earths and other critical materials actually work as a weapon: licence procedures used to gather intelligence and extract concessions, why the Busan truce only postponed the harshest rules, what a full magnet cut-off would cost the US and Europe, and why subsidies alone fail without demand-side protection such as tariffs, procurement rules and price floors. The mechanics under the 'reduce dependence on China' slogan, timely with China's suspension now running to January, a US-led AI supply-chain pact that Sweden is about to join, and Thursday's Trump-Xi-Putin meeting.",
+      "who": ""
+    },
+    {
+      "title": "Inference Performance Index: changing the way we measure inference capacity",
+      "source": "Epoch AI",
+      "url": "https://epoch.ai/publications/inference-performance-index",
+      "why": "Epoch's new yardstick for how many AI agents a chip can actually serve, and why raw computing power badly misleads: a GB300 has only about 2.5 times an H100's arithmetic speed but roughly 25 times its capacity on agent workloads, because serving long-context agents is limited by memory and by how fast chips can talk to each other, not by arithmetic. It explains why rack-scale systems linking 72 GPUs beat eight-GPU servers by about 1.9 times, and gives a common unit (GB300-equivalents) for comparing fleets. Useful background for every data-centre and chip-export headline.",
+      "who": ""
+    }
+  ]
+}

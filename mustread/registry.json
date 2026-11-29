@@ -286,6 +286,45 @@
    "added": "2026-11-27",
    "impact": 6,
    "minutes": 28
+  },
+  {
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/",
+   "title": "What defenders need to know about ARTEX, the agentic AI framework threat actors abuse",
+   "source": "Microsoft Threat Intelligence",
+   "why": "Microsoft's threat-intelligence team describes how state hackers and criminal groups are running ARTEX, an openly published multi-agent penetration-testing framework with planner, worker and reporter agents that can sit on models with their safeguards removed. It gives concrete numbers from real campaigns, such as one password-spraying run peaking at 2,900 sign-in attempts a minute and privileged access reached in under three hours. First-hand evidence that offensive AI agents are now routine tools; the narrative reads in about 15-18 minutes, the rest is detection queries.",
+   "who": "",
+   "category": "ai-research",
+   "kind": "fresh",
+   "published": "2026-11-25",
+   "added": "2026-11-29",
+   "impact": 6,
+   "minutes": 20
+  },
+  {
+   "url": "https://huggingface.co/blog/training-swarms",
+   "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
+   "source": "Hugging Face blog",
+   "why": "Hugging Face researchers train four agents that share one small Qwen3-0.6B model with a reward for team success and a penalty for every token spoken. Team success rises from 6.6 to 82 percent while token use falls 37 percent and the agents learn to talk to each other more, for about 50 dollars of compute. A clear, reproducible look at how multi-agent training actually works, though partly a tutorial and based on a single run.",
+   "who": "",
+   "category": "ai-research",
+   "kind": "evergreen",
+   "published": "2026-11-26",
+   "added": "2026-11-29",
+   "impact": 6,
+   "minutes": 16
+  },
+  {
+   "url": "https://alignment.anthropic.com/2026/neuron-basis-applications/",
+   "title": "Returning to the Neuron Basis for Interpretability, Part 2: Using Neurons For Safety Applications",
+   "source": "Anthropic Alignment Science blog",
+   "why": "The applied half of Anthropic's case for studying single neurons: unlabelled neurons detect harmful text better than keyword or embedding search and steer the model about as well as trained steering vectors. Comparing a fine-tuned model's neurons with its base model let a blind auditor find a hidden trained-in behaviour 75 percent of the time, against 40 percent from outputs alone, and most tested unlearning methods turn out to hide dangerous cyber knowledge rather than remove it. The main text is about 30 minutes; the rest is appendix.",
+   "who": "",
+   "category": "ai-research",
+   "kind": "evergreen",
+   "published": "2026-11-23",
+   "added": "2026-11-29",
+   "impact": 7,
+   "minutes": 32
   }
  ],
  "history": [
@@ -444,6 +483,13 @@
    "title": "GTIG AI Threat Tracker: Agentic Threat Activity Crosses a Significant Threshold",
    "category": "ai-research",
    "minutes": 20
+  },
+  {
+   "date": "2026-11-29",
+   "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/",
+   "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+   "category": "ai-research",
+   "minutes": 18
   }
  ]
 }
