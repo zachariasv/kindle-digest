@@ -171,19 +171,6 @@
    "minutes": 20
   },
   {
-   "url": "https://thinkingmachines.ai/news/inkling-2-mini/",
-   "title": "Introducing Inkling 2 Mini",
-   "source": "Thinking Machines Lab",
-   "why": "A lab's own account of building a laptop-sized open model as a looped mixture-of-experts: the middle layers run three times per token so the model computes more without storing more weights, two-thirds of the experts were pruned during training, and the weights are stored in 4-bit formats to fit in about 20 GB. A concrete look at how frontier labs trade memory for compute on local hardware.",
-   "who": "",
-   "category": "ai-research",
-   "kind": "fresh",
-   "published": "2026-11-20",
-   "added": "2026-11-21",
-   "impact": 6,
-   "minutes": 25
-  },
-  {
    "url": "https://www.datacamp.com/blog/ai-solved-riemann-hypothesis",
    "title": "Two Proofs of the Riemann Hypothesis Dropped on the Same Day. One Used AI.",
    "source": "DataCamp blog (Josef Waples)",
@@ -221,19 +208,6 @@
    "added": "2026-11-25",
    "impact": 8,
    "minutes": 30
-  },
-  {
-   "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/",
-   "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-   "source": "OpenAI",
-   "why": "OpenAI reports wet-lab tests of general-purpose models designing proteins by reasoning and writing code, rather than by calling a specialised structure model. With the lab partner Onava, GPT-6.2 produced minibinder designs for five human protein targets of which 35 of 322 bound, redesigned antibody loops that still bound their targets in 128 of 182 variants, and wrote sequences for unpublished shapes that differed from the originals by more than half their residues and still worked. The write-up is also candid about the limits: specialised tools still generated and filtered sequences, binding is not specificity or stability, and some results may reflect memorised public structures. A first-hand look at a frontier model doing laboratory science rather than benchmarks, and at what the lab does and does not claim.",
-   "who": "",
-   "category": "ai-research",
-   "kind": "fresh",
-   "published": "2026-11-24",
-   "added": "2026-11-25",
-   "impact": 8,
-   "minutes": 18
   },
   {
    "url": "https://arxiv.org/abs/2609.40324",
@@ -325,6 +299,19 @@
    "added": "2026-11-29",
    "impact": 7,
    "minutes": 32
+  },
+  {
+   "url": "https://www.anthropic.com/research/discovering-cryptographic-weaknesses",
+   "title": "Discovering cryptographic weaknesses with Claude",
+   "source": "Anthropic Frontier Red Team",
+   "why": "Anthropic's own account of how Claude Mythos Preview found a faster key-recovery attack on HAWK, a post-quantum signature candidate (halving its effective key size), and the best known attack on 7-round AES, 200-800 times faster than before. It is candid about the limits: neither touches deployed systems, each result cost about $100,000 in API spend, and the AES finding took several hundred hours of human checking. With cryptographers now forming a disclosure group over rumours of a bigger AI-found result, this is the confirmed baseline for what AI cryptanalysis can do.",
+   "who": "",
+   "category": "ai-research",
+   "kind": "evergreen",
+   "published": "2026-07-28",
+   "added": "2026-11-30",
+   "impact": 7,
+   "minutes": 18
   }
  ],
  "history": [

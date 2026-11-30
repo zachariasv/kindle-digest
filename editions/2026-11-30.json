@@ -1,0 +1,105 @@
+{
+  "date": "2026-11-30",
+  "title": "Morning Digest, Monday 30 November 2026",
+  "intro": "The Centre Party clears the way for Kristersson ahead of today's Riksdag vote, Spain's right wins a majority, Netanyahu and Eisenkot meet without a deal, Zelensky offers a ceasefire on the current front line, and cryptographers brace for a rumoured AI result.",
+  "sections": [
+    {
+      "heading": "Everyone's talking about",
+      "items": [
+        {
+          "title": "Centre Party says yes to Kristersson; the Riksdag votes at 13:00",
+          "body": "The Centre Party council voted 36 to 23 on Sunday to back a four-party government of M, C, KD and L with Ulf Kristersson as prime minister, ending 77 days without a new government. Under Sweden's rules he passes unless 175 of 349 members vote no, so with C's support he is expected through today. Thand Ringqvist said the government will make no deals with fringe parties and seek support case by case; Stockholm chair Jonas Naddebo entered a formal reservation. Magdalena Andersson said the new government will be wholly dependent on the Sweden Democrats, and the Left Party called it a historic betrayal.",
+          "source": "Centerpartiet, SVT, 29 Nov; Finanstid, 24 Nov"
+        },
+        {
+          "title": "Spain's right wins a majority, Sánchez concedes",
+          "body": "With about 98 percent counted, the conservative PP had 135 seats, the Socialists 115 and the far-right Vox 52, up from 33, giving PP and Vox a majority of the 350-seat Congress on the highest turnout since 1982. Sánchez congratulated Alberto Núñez Feijóo, who must now negotiate Vox's role; Vox entering cabinet would be a first for the far right since Franco.",
+          "source": "ABC (Australia) with AP and Reuters, 30 Nov; Euronews, 29 Nov"
+        },
+        {
+          "title": "Netanyahu and Eisenkot meet, with no deal announced",
+          "body": "The two met for two hours at military headquarters in Tel Aviv on Sunday, a day after Netanyahu offered Eisenkot the first turn as prime minister; no agreement was reported. Eisenkot's allies Liberman and Golan reject any government with Netanyahu, while Bennett, also in Eisenkot's bloc, is the one pushing for unity.",
+          "source": "Jerusalem Post, 29 Nov"
+        },
+        {
+          "title": "Zelensky offers a ceasefire along the current front line",
+          "body": "In an Al Jazeera interview, Zelensky proposed freezing the war on the present contact line, called that a very big compromise, and rejected any US-brokered deal that makes Ukraine pay. He said Russia launched more than 1,960 drones and 1,600 glide bombs at Ukraine last week.",
+          "source": "The Hill, citing Al Jazeera, 29 Nov"
+        },
+        {
+          "title": "Cryptographers form a review group amid rumours of an AI result",
+          "body": "Twenty-one cryptographers launched an independent Cryptography Incident Review Group to advise on how to disclose a break, as rumours spread that a frontier lab, widely assumed to be Anthropic, has a significant result in lattice cryptanalysis. No lab has confirmed anything, there is no public evidence of a practical break, and Anthropic did not comment; its last confirmed results, in July, weakened the unused HAWK signature scheme and reduced-round AES.",
+          "source": "CyberScoop, 29 Nov; Anthropic, 28 Jul (only reported for the rumour)"
+        }
+      ]
+    },
+    {
+      "heading": "World",
+      "items": [
+        {
+          "title": "Iran says two more tankers hit mines in Hormuz",
+          "body": "The Revolutionary Guard navy said two tankers, one carrying over two million barrels of crude, struck mines and caught fire inside the strait on Sunday. The claim is unconfirmed; US Central Command says shipping continues under US protection.",
+          "source": "Middle East Eye, ABC News, 29 Nov"
+        },
+        {
+          "title": "Swiss voters ease arms exports",
+          "body": "54.3 percent approved letting manufacturers sell to 36 mostly Western countries even when those countries are at war, with the government keeping a veto on neutrality grounds. Voters rejected a VAT rise to fund pensions, with 55.2 percent against.",
+          "source": "Bloomberg via swissinfo, 29 Nov"
+        }
+      ]
+    },
+    {
+      "heading": "Sweden",
+      "items": [
+        {
+          "title": "Reported plot against Malmö's synagogue",
+          "body": "Two people were arrested in Germany on Thursday suspected of planning an attack on the synagogue in Malmö and a Jewish site in Cologne on behalf of a pro-Iranian group, Der Spiegel reports; at least one had spent a long time in Sweden. Säpo refers questions to German prosecutors, and the congregation has kept its services as normal.",
+          "source": "SVT, TV4, citing Der Spiegel, 28-29 Nov"
+        }
+      ]
+    },
+    {
+      "heading": "Week ahead",
+      "items": [
+        {
+          "title": "Scheduled",
+          "bullets": [
+            "Monday 30 November: Riksdag votes on Kristersson as prime minister at 13:00; Paris appeal court verdict on Sarkozy's Libyan financing case; Riksbank financial stability report; AWS re:Invent opens.",
+            "Tuesday 1 December: Senate Democrats choose between Schumer and Van Hollen; Estonia closes its land border with Russia; Sweden's temporary fuel-tax cut expires; eurozone flash inflation.",
+            "Wednesday 2 December: NATO foreign ministers meet in Brussels.",
+            "Thursday 3 December: Jensen Huang testifies to the US Senate Banking Committee, 16:00 CET.",
+            "Friday 4 December: US November jobs report, 14:30 CET; OECD Economic Outlook.",
+            "Sunday 6 December: NeurIPS opens in Sydney; Eisenkot's mandate to form an Israeli government runs out unless extended by 14 days."
+          ],
+          "source": "Riksdagen; Euronews; Reuters; NATO; Jerusalem Post; neurips.cc; earlier editions"
+        }
+      ]
+    },
+    {
+      "heading": "Tech and AI",
+      "items": [
+        {
+          "title": "China Telecom trains an open model entirely on Huawei chips",
+          "body": "Its Xingchen lab says Xing4.1-Preview, an open-weight mixture-of-experts model, was pre-trained on a cluster of 8,192 Huawei Ascend 910C processors. It lands as new US rules limit Chinese firms' use of American chips rented abroad.",
+          "source": "South China Morning Post, 29 Nov"
+        }
+      ]
+    },
+    {
+      "heading": "On the radar",
+      "items": [
+        {
+          "title": "Research pulse",
+          "bullets": [
+            "Floodgates (EPFL, KAIST): looped language models, which reuse the same layers several times per token, can draft several future tokens from their shallow loops and check them with the deep loop, giving up to 7.5 times faster decoding with identical output across seven models (arXiv 2611.33896).",
+            "Maco-RL (Huawei, Chinese Academy of Sciences): trains one agent with reinforcement learning on coding, terminal and office tasks at once, using a scheduler that balances compute across domains; it lifts Qwen3.5-27B from 43.6 to 60.1 on a five-benchmark average with less compute than training specialists (arXiv 2611.34703).",
+            "TrojanMaxxing (Purdue, Stony Brook): Claude and Mythos agents planted backdoors in open vision-language safety models by editing their weights directly, with no training, so an invisible image trigger made harmful images pass as safe in 93-100 percent of cases (arXiv 2611.27425)."
+          ],
+          "source": "arXiv via alphaXiv, 20-26 Nov; Hugging Face daily papers; Hacker News"
+        }
+      ]
+    }
+  ],
+  "must_reads": [],
+  "must_read_backups": []
+}
