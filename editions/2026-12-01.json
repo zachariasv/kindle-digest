@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-01",
+  "title": "Morning Digest, Tuesday 1 December 2026",
+  "intro": "Kristersson is re-elected prime minister at the head of a four-party minority government, Anthropic holds back its next frontier model, the rumoured AI cryptography result turns out to be real but impractical, Kim Jong Un travels to Beijing, and Sánchez leaves Spanish politics.",
+  "sections": [
+    {
+      "heading": "Everyone's talking about",
+      "items": [
+        {
+          "title": "Kristersson elected prime minister of a four-party minority government",
+          "body": "The Riksdag approved Ulf Kristersson on Monday with 127 votes for, 158 against and the Sweden Democrats abstaining; he needed fewer than 175 votes against. The Centre Party split, with 16 for, 7 against and 2 abstaining, including deputy leader Rickard Nordin. The new 'cooperation government' of M, C, KD and L has no majority of its own. Kristersson reads his government declaration and names his ministers on Friday 4 December, when the formal change of government takes place at the palace; the 2027 budget is decided 9-18 December.",
+          "source": "SVT, TV4, Ny Teknik/TT, 30 Nov"
+        },
+        {
+          "title": "Anthropic pauses the release of its next frontier model",
+          "body": "In an essay on Monday, Dario Amodei said the company will hold back general release of its next frontier model for at least six weeks, and possibly longer, because its safeguards against misuse are not yet good enough; internal use is also restricted. He said the US government should have the power to halt a model too dangerous to contain, and Anthropic will test waiting two weeks after training before using a model to help train its successors.",
+          "source": "CyberScoop, Al Jazeera, 30 Nov"
+        },
+        {
+          "title": "The rumoured AI cryptography result: real, but impractical",
+          "body": "Anthropic published four theoretical papers on lattice cryptography, the maths behind the new post-quantum standards ML-KEM and ML-DSA, found by unreleased Claude models and checked in the Lean proof assistant. The headline result is a quantum algorithm for module-lattice problems that is asymptotically faster than known methods but only at enormous key sizes; the cryptographers' review group says it is far weaker than existing attacks against real parameters. Anthropic says the work lowers its long-term confidence in structured lattices, while deployed systems are unaffected.",
+          "source": "AP via ABC News, 30 Nov; OfficeChai and Unite.AI, citing Anthropic's papers and the CIRG statement, 30 Nov"
+        },
+        {
+          "title": "Kim Jong Un on his first state visit to China",
+          "body": "Kim left Pyongyang by train on Monday evening at Xi Jinping's invitation, with his wife and Foreign Minister Choe Son Hui, and is due in Beijing today for talks with Xi.",
+          "source": "NK News, citing Rodong Sinmun, 1 Dec; SBS (Korea), 1 Dec"
+        },
+        {
+          "title": "Sánchez quits as Socialist leader and leaves parliament",
+          "body": "A day after the conservative PP and far-right Vox together won 184 of 350 seats, Pedro Sánchez resigned as party leader and as a lawmaker. He stays on as caretaker prime minister until parliament elects a successor next month; PP is expected to open coalition talks with Vox.",
+          "source": "AP and Reuters, 30 Nov"
+        }
+      ]
+    },
+    {
+      "heading": "World",
+      "items": [
+        {
+          "title": "Eisenkot says unity talks with Netanyahu have broken down",
+          "body": "Netanyahu's offer of a rotating premiership did not win him over, and no further meetings are planned. Eisenkot has deals with the Democrats and Yisrael Beiteinu but still needs Bennett, whose party has also talked to Likud; his mandate expires on 6 December, with a possible 14-day extension.",
+          "source": "AFP via Arab News; Al Jazeera, 30 Nov"
+        },
+        {
+          "title": "Sarkozy's five-year sentence upheld on appeal",
+          "body": "A Paris appeal court confirmed the former French president's conviction for criminal conspiracy over seeking Libyan money for his 2007 campaign, saying he played a decisive role. He will take the case to the Court of Cassation, France's highest court.",
+          "source": "Euronews; Boursorama/AFP, 30 Nov"
+        },
+        {
+          "title": "Estonia closes its last border crossings with Russia",
+          "body": "From today all crossings, including Narva, are shut after Estonia blamed Russian military intelligence for an attempted arson attack on the drone maker Threod Systems; Moscow has threatened a response.",
+          "source": "AFP via SBS, 16 Nov"
+        },
+        {
+          "title": "Senate Democrats choose their leader today",
+          "body": "Chris Van Hollen is challenging Chuck Schumer in a secret ballot this morning, Washington time, the first contested race for the post in decades; Schumer has 16 public backers to Van Hollen's six and is favoured.",
+          "source": "CBS News, 30 Nov"
+        }
+      ]
+    },
+    {
+      "heading": "Week ahead",
+      "items": [
+        {
+          "title": "Scheduled",
+          "bullets": [
+            "Tuesday 1 December: Senate Democrats' leadership vote; Kim Jong Un in Beijing; Estonia's border closure takes effect; eurozone flash inflation.",
+            "Wednesday 2 December: NATO foreign ministers meet in Brussels; EU AI Act grace period for labelling AI-generated content from older systems ends.",
+            "Thursday 3 December: Jensen Huang testifies to the US Senate Banking Committee on chip exports, 16:00 CET.",
+            "Friday 4 December: Kristersson's government declaration, new ministers and change of government; US November jobs report, 14:30 CET; OECD Economic Outlook.",
+            "Sunday 6 December: NeurIPS opens in Sydney; Eisenkot's mandate runs out unless extended."
+          ],
+          "source": "SVT; CBS News; Fortune; Al Jazeera; NATO; neurips.cc; earlier editions"
+        }
+      ]
+    },
+    {
+      "heading": "Tech and AI",
+      "items": [
+        {
+          "title": "Mistral releases an open multimodal embedding model",
+          "body": "Clipstral, a 1.2-billion-parameter open-weight model, places images, video and text in many languages in one shared space for search and classification; Mistral reports it is the best retriever among 13 open encoders up to 4 billion parameters. It also released a benchmark of fine image details on which every model tested scores close to chance.",
+          "source": "Mistral AI technical report via alphaXiv, Nov"
+        }
+      ]
+    },
+    {
+      "heading": "On the radar",
+      "items": [
+        {
+          "title": "Research pulse",
+          "bullets": [
+            "EponaX (Horizon Robotics): a driving 'world-action model' trained on 35,000 hours of real video to predict future scenes, then plan from them; it tops 92 on the NAVSIM benchmark and drove about 240 km of Shanghai streets at 10 Hz with 3-5 safety interventions per 100 km, a rare real-road test for the approach (arXiv 2611.35081).",
+            "BaseRSI (CUHK-Shenzhen and others): a vision-language model improves its own prompting harness, then writes what the harness adds directly into a few neurons per layer without any training, raising Qwen3.8-27B by 11.7 points in distribution and 6.1 on held-out benchmarks where fine-tuning barely helped (arXiv 2611.24578).",
+            "SpatialToM (Stanford, with Fei-Fei Li and Yejin Choi): a 1,172-question benchmark on whether AI models can infer what another agent in a room has seen and believes; giving models perfect records of what happened lifts accuracy only from 61 to 87 percent, with beliefs and joint action the weak spots (arXiv 2611.36849)."
+          ],
+          "source": "arXiv via alphaXiv, 25-27 Nov; Hugging Face daily papers"
+        }
+      ]
+    }
+  ],
+  "must_reads": [],
+  "must_read_backups": []
+}

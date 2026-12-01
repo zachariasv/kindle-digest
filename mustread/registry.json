@@ -2,19 +2,6 @@
  "unfetchable_domains": [],
  "candidates": [
   {
-   "url": "https://www.quantamagazine.org/how-voting-is-like-a-klein-bottle-20261026/",
-   "title": "How Voting Is Like a Klein Bottle",
-   "source": "Quanta Magazine",
-   "why": "Days before the US midterms, Quanta explains Condorcet's paradox (every voter consistent, the group going in circles) and Arrow's impossibility theorem through a picture: glue the six possible rankings of three candidates together edge by edge and you get a tube, and joining its ends with a twist turns it into a Klein bottle. Accessible topology with a concrete hook, showing why no voting rule can be fair in every sense at once.",
-   "who": "",
-   "category": "science",
-   "kind": "evergreen",
-   "published": "2026-10-26",
-   "added": "2026-10-31",
-   "impact": 6,
-   "minutes": 9
-  },
-  {
    "url": "https://quincyinst.org/research/the-disappearing-aid-check-the-future-of-us-israel-defense-support/",
    "title": "The Disappearing Aid Check: The Future of US–Israel Defense Support",
    "source": "Quincy Institute (Steven Simon)",
@@ -171,19 +158,6 @@
    "minutes": 20
   },
   {
-   "url": "https://www.datacamp.com/blog/ai-solved-riemann-hypothesis",
-   "title": "Two Proofs of the Riemann Hypothesis Dropped on the Same Day. One Used AI.",
-   "source": "DataCamp blog (Josef Waples)",
-   "why": "A plain-language walk through the two Riemann Hypothesis claims of 20 November: Levent Alpöge's Claude-made proof that exists only as 17 million lines of machine-checked Lean, and Alessandro Masullo's 940-page human draft. It explains what the hypothesis says about prime numbers, what a proof checker like Lean does and does not guarantee, and how the Clay prize rules treat a proof no human has read. Written before the Lean community's certification on 21 November and before problems were reported in the human draft, so read it as background to the biggest AI-and-maths story of the year.",
-   "who": "",
-   "category": "science",
-   "kind": "fresh",
-   "published": "2026-11-20",
-   "added": "2026-11-22",
-   "impact": 7,
-   "minutes": 12
-  },
-  {
    "url": "https://openai.com/index/perplexity-and-intelligence/",
    "title": "Perplexity and Intelligence",
    "source": "OpenAI (Jakub Pachocki, Chief Scientist)",
@@ -312,6 +286,19 @@
    "added": "2026-11-30",
    "impact": 7,
    "minutes": 18
+  },
+  {
+   "url": "https://darioamodei.com/post/we-must-pace-the-frontier",
+   "title": "We Must Pace the Frontier",
+   "source": "Dario Amodei",
+   "why": "Anthropic's CEO sets out, in his own words, the case and the concrete mechanism for slowing frontier AI: embedded third-party evaluators inside labs, coordinated pacing limits among democracies, and a graded menu of international agreements up to a full pause, backed by chip export limits and weight security. Written in September 2026, it is the blueprint behind Anthropic's 30 November decision to hold back its next frontier model for at least six weeks, so it explains the reasoning under this week's biggest AI story.",
+   "who": "",
+   "category": "blind-spot",
+   "kind": "evergreen",
+   "published": "2026-09-15",
+   "added": "2026-12-01",
+   "impact": 7,
+   "minutes": 20
   }
  ],
  "history": [
