@@ -158,19 +158,6 @@
    "minutes": 20
   },
   {
-   "url": "https://openai.com/index/perplexity-and-intelligence/",
-   "title": "Perplexity and Intelligence",
-   "source": "OpenAI (Jakub Pachocki, Chief Scientist)",
-   "why": "OpenAI's chief scientist opens the books on the company's internal pretraining progress for the first time: the loss figures for GPT-3.5, GPT-4 and the model that produced results on open maths problems, which loss ranges he links to new abilities in cybersecurity and mathematics, and why he expects a burst of pretraining advances as soon as 2027. He then argues that labs should agree on shared limits on such measures, not to cross until monitoring catches up, and is frank about the metric's weaknesses (different test sets, no direct link to tasks, reasoning that does not show up in it). A first-hand view of how a frontier lab tracks its own progress and what it thinks should constrain it.",
-   "who": "",
-   "category": "ai-research",
-   "kind": "fresh",
-   "published": "2026-11-22",
-   "added": "2026-11-23",
-   "impact": 7,
-   "minutes": 10
-  },
-  {
    "url": "https://arxiv.org/abs/2611.09822",
    "title": "Discovering formally verified quantum programs with AI",
    "source": "Google DeepMind and Google Quantum AI (Shirobokov, Jaderberg, Babbush, Kohli and others)",
@@ -299,6 +286,19 @@
    "added": "2026-12-01",
    "impact": 7,
    "minutes": 20
+  },
+  {
+   "url": "https://epoch.ai/publications/the-plunging-price-of-thought",
+   "title": "The plunging price of thought",
+   "source": "Epoch AI",
+   "why": "Epoch's researchers measure how fast the cost of reaching a fixed level of AI performance has fallen: about 13-fold a year since 2023, faster than DNA sequencing, computing or batteries ever fell, with the steepest drop right after a capability first appears. Concrete numbers that explain why Amazon can now price a frontier-adjacent open model at $1 per million tokens, and what that means for AI business models.",
+   "who": "",
+   "category": "ai-economics",
+   "kind": "evergreen",
+   "published": "2026-09-22",
+   "added": "2026-12-02",
+   "impact": 7,
+   "minutes": 32
   }
  ],
  "history": [

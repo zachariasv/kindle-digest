@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-02",
+  "title": "Morning Digest, Wednesday 2 December 2026",
+  "intro": "Warren Buffett has died at 96, Eisenkot moves closer to ousting Netanyahu, Jensen Huang answers Congress about an affair with a suspected Chinese spy, Amazon releases its first open-weight frontier model, and Schumer survives a leadership challenge.",
+  "sections": [
+    {
+      "heading": "Everyone's talking about",
+      "items": [
+        {
+          "title": "Warren Buffett dies at 96",
+          "body": "Berkshire Hathaway announced on Tuesday that its chairman emeritus, who turned a failing textile mill into one of the world's largest companies, had died; he gave up the chairman's post in September. Nearly all of his fortune, estimated by Bloomberg at about $160 billion, goes to a charitable trust overseen by his children.",
+          "source": "Bloomberg; Fortune; SBS (Korea), 1-2 Dec"
+        },
+        {
+          "title": "Eisenkot signs a coalition deal with Bennett and Lapid",
+          "body": "The pact with their joint list B'Yachad gives Eisenkot agreements covering 48 of the Knesset's 120 seats, 13 short of a majority, so analysts expect a minority government relying on outside support or abstentions from the Arab party Ra'am. His mandate runs out on Sunday 6 December, with a possible two-week extension.",
+          "source": "Al Jazeera; JTA, 1 Dec"
+        },
+        {
+          "title": "Jensen Huang questioned by Congress over a suspected Chinese spy",
+          "body": "In a closed session with two House committees, the Nvidia chief admitted an affair with Alice Huang, an executive at Singapore-based Megaspeed suspected of ties to Chinese intelligence, but said he never believed she was a spy and never gave her confidential information. He also said Nvidia has never knowingly sold restricted chips to customers diverting them to China; he faces a public Senate hearing on Thursday.",
+          "source": "PBS News; CBS News, 1 Dec"
+        },
+        {
+          "title": "Amazon releases Ergo, its first open-weight frontier model",
+          "body": "The coding and agent model, reported at 1.1 trillion parameters, can be downloaded, modified and used commercially, and Amazon pitches it as a US alternative to the leading Chinese open models. Amazon says it leads US open models on its seven coding benchmarks but trails the newest closed models from OpenAI and Anthropic; it costs $1 per million input tokens and runs on a new chip system, Trainium3SR.",
+          "source": "GeekWire; PYMNTS, 1 Dec"
+        },
+        {
+          "title": "Schumer beats back Van Hollen's challenge",
+          "body": "Senate Democrats re-elected Chuck Schumer as leader in a secret ballot, by 38 to 12 according to AP, after Chris Van Hollen argued that November's big Democratic gains called for new leadership. Schumer becomes majority leader when the new Congress meets in January, with a first-100-days plan on health care and reversing tariffs.",
+          "source": "AP via MPR News; ABC News, 1 Dec"
+        }
+      ]
+    },
+    {
+      "heading": "World",
+      "items": [
+        {
+          "title": "Xi and Kim pledge closer ties, with no mention of nuclear weapons",
+          "body": "At their Beijing talks, Kim called closer ties with China his most steadfast strategic choice and Xi promised more practical cooperation, including cross-border infrastructure; neither side raised denuclearisation. Seoul's spy agency says Kim used the trip to pass a message to Washington; Xi is expected to meet Trump at the G20 in Miami in mid-December.",
+          "source": "ABC (Australia); SBS (Korea), 1-2 Dec"
+        },
+        {
+          "title": "Kushner reports progress in Ukraine talks as Russian strikes continue",
+          "body": "The US envoy spoke of 'very, very positive progress' in talks with European and Ukrainian officials, following Zelensky's weekend offer of a ceasefire along the current front line; meanwhile Russian drone and missile strikes on Kyiv and other cities killed five people.",
+          "source": "AFP via CTV News, 1 Dec; Just Security, 1 Dec"
+        }
+      ]
+    },
+    {
+      "heading": "Sweden",
+      "items": [
+        {
+          "title": "Reports of a reshuffle before Friday's new government",
+          "body": "According to TV4's sources, ministers including Johan Forsell (migration) and Elisabeth Lann (health) may leave or move, Ebba Busch could lose the deputy prime minister post to Centre leader Elisabeth Thand Ringqvist, and the Centre Party wants business, rural affairs and climate; nothing is decided until Kristersson names his ministers on Friday.",
+          "source": "TV4, 30 Nov"
+        },
+        {
+          "title": "Higher pay floor now applies to work-permit renewals",
+          "body": "From 1 December, foreign workers renewing a permit must earn at least 90 percent of the median wage, about 34,470 kronor a month, as the six-month grace period for people already in Sweden has ended; tech and life-science startups keep a lower 75 percent floor.",
+          "source": "Migrationsverket; The Local, 1 Dec"
+        }
+      ]
+    },
+    {
+      "heading": "Stockholm VC",
+      "items": [
+        {
+          "title": "Deals",
+          "bullets": [
+            "Hype Ventures — a low-profile fund backing about 20 Ukrainian defence-tech startups — raises 40 million kronor — backers include Pär Svärdson, Gustaf Rentzhog and Maria Rankka.",
+            "Klättermusen — Swedish outdoor-clothing maker — two major shareholders are competing to buy the whole company for close to one billion kronor, while main owner Scope talks to another buyer."
+          ],
+          "source": "Breakit, 1 Dec"
+        }
+      ]
+    },
+    {
+      "heading": "Week ahead",
+      "items": [
+        {
+          "title": "Scheduled",
+          "bullets": [
+            "Wednesday 2 December: NATO foreign ministers meet in Brussels, with Rubio pressing allies on burden-sharing.",
+            "Thursday 3 December: Jensen Huang testifies in public to the Senate Banking Committee on chip exports, 16:00 CET; Kim Jong Un expected back in Pyongyang.",
+            "Friday 4 December: Kristersson's government declaration, new ministers and change of government; US November jobs report, 14:30 CET; OECD Economic Outlook.",
+            "Sunday 6 December: Eisenkot's mandate to form a government runs out unless extended; NeurIPS opens in Sydney."
+          ],
+          "source": "RFE/RL; PBS; SVT; ABC (Australia); Al Jazeera; earlier editions"
+        }
+      ]
+    },
+    {
+      "heading": "Tech and AI",
+      "items": [
+        {
+          "title": "Nvidia to require tracking software for GPUs sold to foreign clouds",
+          "body": "All non-US 'neocloud' customers will have to run Nvidia's open-source Fleet Intelligence software, which produces data regulators can use to check where chips are; the move follows reports of banned Blackwell chips at a Megaspeed-linked data centre in China. Nvidia is also creating chief compliance and chief security officer posts.",
+          "source": "TechCrunch, 30 Nov"
+        },
+        {
+          "title": "Google lets users opt out of AI training but keep their search history",
+          "body": "After a backlash, a new setting separates the two: until now, the only way to keep Search, Maps and Shopping activity out of generative-AI training was to switch off search history entirely. It rolls out globally over the coming months.",
+          "source": "Google blog via Gizmodo, 30 Nov"
+        }
+      ]
+    },
+    {
+      "heading": "On the radar",
+      "items": [
+        {
+          "title": "Research pulse",
+          "bullets": [
+            "CellGemma (Google DeepMind): an open, workstation-sized model trained on 564 million cell states that predicts how cells change their gene activity under drugs, cytokines or gene edits; its screens picked drugs that let CAR T cells kill previously resistant thyroid-cancer cells in the lab (DeepMind blog and preprint, 1 Dec).",
+            "Platonic Reasoning (Balestriero and LeCun): lets a language model reason about data such as physics simulations or sleep EEG with only about ten paired examples, by training a small text model on Wikipedia to match a frozen encoder's embeddings; it beats fine-tuned open vision-language models (arXiv 2611.41696).",
+            "LoopTitan (Shanghai AI Lab): with properly matched controls, 'looped' mixture-of-experts models that reuse layers gain almost nothing from the reuse itself; the gains come from a deeper, narrower shape and from the optimiser, and switching to Muon alone beats the whole looped recipe (arXiv 2611.34821)."
+          ],
+          "source": "arXiv and Google DeepMind via alphaXiv, 25 Nov-1 Dec; Hugging Face daily papers"
+        }
+      ]
+    }
+  ],
+  "must_reads": [],
+  "must_read_backups": []
+}
