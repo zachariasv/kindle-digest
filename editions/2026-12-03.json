@@ -1,0 +1,119 @@
+{
+  "date": "2026-12-03",
+  "title": "Morning Digest, Thursday 3 December 2026",
+  "intro": "The NSA tells US security agencies to move to post-quantum encryption now after disclosures from AI companies, Nvidia is subpoenaed as Jensen Huang heads to the Senate, Rubio warns that the Ukraine war is spilling into NATO territory, Michael Caine has died, and Sweden's foreign minister is leaving politics.",
+  "sections": [
+    {
+      "heading": "Everyone's talking about",
+      "items": [
+        {
+          "title": "NSA urges an immediate switch to post-quantum encryption",
+          "body": "The agency told operators of US national-security systems to speed up their move to quantum-resistant algorithms, citing 'recent discoveries' that frontier AI companies disclosed to the government and that affect some cryptography in use today; it named neither the companies nor the algorithms. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle backed the call in a joint statement, and cryptographer Filippo Valsorda reads the advisory as a hint that widely used 256-bit elliptic-curve schemes may be weakened, which no one has confirmed.",
+          "source": "NSA; joint company statement (openai.com); Security Magazine; Filippo Valsorda's blog, 2 Dec"
+        },
+        {
+          "title": "Nvidia subpoenaed as Huang heads to the Senate",
+          "body": "The Justice Department has served Nvidia with subpoenas in its criminal probe of AI-chip smuggling to China, including the case against Singapore's Megaspeed; Nvidia is treated as a witness, not a target. Huang testifies in public to the Senate Banking Committee today, after Tuesday's closed House session about his affair with a former Megaspeed executive.",
+          "source": "ABC News, citing Bloomberg, 2 Dec; Senate Banking Committee"
+        },
+        {
+          "title": "Rubio: the Ukraine war is 'metastasising' into NATO",
+          "body": "At NATO's foreign ministers' meeting in Brussels, Rubio pointed to Russian missiles and drones entering allied airspace and to sabotage, and suggested Poland should be able to shoot down Russian missiles over Ukraine if Kyiv agrees; Rutte said the 32 allies have no consensus on that. Ukraine's foreign minister said a new round of US-mediated talks with Russia is being prepared, with Europeans taking part for the first time.",
+          "source": "ABC (Australia), 3 Dec; Reuters via Just Security, 2 Dec"
+        },
+        {
+          "title": "Michael Caine dies at 93",
+          "body": "The British actor died peacefully at home on Tuesday, his family said. Over seven decades he went from Zulu, Alfie and The Italian Job to Christopher Nolan's Batman films, Inception and Interstellar, winning two supporting-actor Oscars.",
+          "source": "Deadline via Yahoo Entertainment, 1 Dec"
+        }
+      ]
+    },
+    {
+      "heading": "World",
+      "items": [
+        {
+          "title": "Russian strikes on Kyiv damage the German embassy",
+          "body": "A daytime wave of drones killed at least nine people in Kyiv, and falling debris damaged the German embassy a day after shrapnel hit the British ambassador's residence; a strike on a bus station in Kharkiv killed six. Sweden and the Netherlands, whose embassies were damaged last month, have summoned Russia's ambassadors.",
+          "source": "Washington Post via Spokesman-Review; BBC, 2 Dec"
+        },
+        {
+          "title": "Trump says Turkey will give up its Russian S-400s to get F-35s",
+          "body": "The US expelled Turkey from the F-35 programme in 2019 over the Russian air-defence system; Ankara has not yet confirmed the deal, and Israel opposes Turkey getting the jets.",
+          "source": "Al Jazeera, 1 Dec"
+        },
+        {
+          "title": "House passes a second Epstein files bill, 419 to 4",
+          "body": "It would let victims, state attorneys general and members of Congress sue to force the Justice Department to release records it is still withholding; the Senate must pass it before it reaches Trump.",
+          "source": "PBS News, 1 Dec"
+        }
+      ]
+    },
+    {
+      "heading": "Sweden",
+      "items": [
+        {
+          "title": "Foreign Minister Malmer Stenergard leaves politics",
+          "body": "Arriving at what she called her last NATO meeting, Maria Malmer Stenergard (M) said the job had been very demanding, that she had given everything and now wants to try something new. Kristersson will therefore name a new foreign minister on Friday, when he presents his four-party government in the Riksdag at 09:00 before the formal change of government at the palace at 11:30.",
+          "source": "TT via Göteborgs-Posten, 2 Dec; Altinget"
+        },
+        {
+          "title": "Petrol and diesel about 3 kronor a litre dearer",
+          "body": "The temporary cut in fuel tax that began in July ended on 30 November, adding 2.40 kronor a litre in tax and about 3 kronor at the pump; a further small rise follows on 1 January unless the new government cuts taxes again.",
+          "source": "Ny Teknik, 1 Dec"
+        }
+      ]
+    },
+    {
+      "heading": "Week ahead",
+      "items": [
+        {
+          "title": "Scheduled",
+          "bullets": [
+            "Thursday 3 December: Jensen Huang testifies in public to the Senate Banking Committee on chip export controls, 16:00 CET.",
+            "Friday 4 December: Kristersson's government declaration and new ministers, Riksdag 09:00; change of government at the Royal Palace 11:30; US November jobs report, 14:30 CET.",
+            "Sunday 6 December: Eisenkot's mandate to form an Israeli government runs out unless extended.",
+            "Tuesday 8 December: NeurIPS main conference opens in Sydney (8-10 Dec), with satellite venues in Atlanta and Paris on 9-11 Dec.",
+            "Thursday 10 December: Nobel Prize ceremony at Stockholm Concert Hall; US November inflation figures, 14:30 CET."
+          ],
+          "source": "Senate Banking Committee; Altinget; BLS; NeurIPS; Nobel Prize Outreach; earlier editions"
+        }
+      ]
+    },
+    {
+      "heading": "Tech and AI",
+      "items": [
+        {
+          "title": "Jeff Dean's Discovery Loop raises a $1.2 billion seed round",
+          "body": "The former Google chief scientist left in August to found the public-benefit company with Sanjay Ghemawat, Quoc Le and Oriol Vinyals; it uses AI to run research experiments and has 43 staff. Radical Ventures and Khosla led, with Alphabet and angels including Hinton, LeCun and Fei-Fei Li.",
+          "source": "TechCrunch, 2 Dec"
+        },
+        {
+          "title": "Claude can now run inside customers' own data centres",
+          "body": "AWS will offer Anthropic's models on-premises for the first time through its AI Factories service, with new Nitro hardware that keeps prompts and outputs hidden from both Amazon and Anthropic, opening up banks, governments and other regulated buyers that have favoured self-hosted open models.",
+          "source": "TechCrunch, 2 Dec"
+        },
+        {
+          "title": "Perplexity says it repelled an autonomous AI attacker",
+          "body": "Its post-mortem describes a November campaign run with the open-source agent framework Cairn that harvested credentials and then tried to take over Perplexity's Amazon Bedrock account; at least two other companies were targeted in the same way, all for access to frontier-model accounts.",
+          "source": "TechCrunch, 2 Dec"
+        }
+      ]
+    },
+    {
+      "heading": "On the radar",
+      "items": [
+        {
+          "title": "Research pulse",
+          "bullets": [
+            "Freehand (Microsoft Research with Xi'an Jiaotong, Zhejiang and Fudan): an agent harness that gives the model only a shell, its own editable transcript and a cost meter beats Codex, Claude Code and Gemini CLI on their own models in all 11 settings tested, by about 5 points at half the cost, while weaker models still do better with the heavy harnesses (arXiv 2612.02442).",
+            "Lumine 2 (NTU Singapore and others): an open 9B agent playing from raw pixels to keyboard and mouse on one RTX 5090 finishes the full main stories of Cyberpunk 2077 and Spider-Man 2 in about a day each, including an expansion it never saw in training; weights and 8,788 hours of gameplay data are released (arXiv 2612.02332).",
+            "SealKV (Princeton, Tri Dao, Amazon): compresses the KV cache, the memory that dominates long-context serving, with trellis coding applied to completed blocks of tokens, staying near-lossless at 3-4 bits without calibration and raising vLLM decode throughput at 64K context to 2.8-3.4 times BF16 (arXiv 2612.02036)."
+          ],
+          "source": "arXiv via alphaXiv, 1 Dec; Hugging Face daily papers"
+        }
+      ]
+    }
+  ],
+  "must_reads": [],
+  "must_read_backups": []
+}

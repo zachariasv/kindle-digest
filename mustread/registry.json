@@ -299,6 +299,19 @@
    "added": "2026-12-02",
    "impact": 7,
    "minutes": 32
+  },
+  {
+   "url": "https://www.anthropic.com/research/claude-black-hole-physics",
+   "title": "Claude Fable 5.2 solves two open problems in the physics of black holes",
+   "source": "Anthropic",
+   "why": "Anthropic's own account of letting Claude agents work for six weeks on 22 open physics problems: they finished a 2003 calculation of the Hawking-Page transition in N=4 super Yang-Mills that had been too large to complete, and found an exact, Lean-verified ceiling on the mass of the lightest black hole in a toy model of 3D quantum gravity. A first-hand look at how AI research agents are run, cross-checked and verified on real frontier science, and where the human physicists still come in.",
+   "who": "",
+   "category": "ai-research",
+   "kind": "evergreen",
+   "published": "2026-11-17",
+   "added": "2026-12-03",
+   "impact": 8,
+   "minutes": 25
   }
  ],
  "history": [
