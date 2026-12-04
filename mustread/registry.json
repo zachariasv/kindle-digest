@@ -158,19 +158,6 @@
    "minutes": 20
   },
   {
-   "url": "https://arxiv.org/abs/2611.09822",
-   "title": "Discovering formally verified quantum programs with AI",
-   "source": "Google DeepMind and Google Quantum AI (Shirobokov, Jaderberg, Babbush, Kohli and others)",
-   "why": "A frontier lab's own account of putting Gemini 4 agents to work inside the Lean theorem prover: the team built a formal library for quantum programs so that an agent's proposed circuit is machine-checked for both correctness and cost, which lets agents design algorithms on thousands of qubits that no classical computer could test. The paper describes the workflow in unusual detail, including teams of agents that share verified results through a wiki and trade unproven ideas at scheduled internal conferences, and tracks where each saving came from (61 percent from within a team, 24 percent from the conferences). The results are concrete: 290 times less spacetime cost for a fixed-point arcsin circuit, 2.57 times fewer oracle rounds for parallel Grover search, and 11.8, 8.2 and 2.5 times cheaper simulations for fusion stopping power, non-Born-Oppenheimer dynamics and the drug-metabolising enzyme cytochrome P450. AI as the actor in another field, with proofs instead of benchmarks.",
-   "who": "",
-   "category": "ai-research",
-   "kind": "fresh",
-   "published": "2026-11-17",
-   "added": "2026-11-25",
-   "impact": 8,
-   "minutes": 30
-  },
-  {
    "url": "https://arxiv.org/abs/2609.40324",
    "title": "Cogentic: Multi-Agent Orchestration for Automated Proof Discovery",
    "source": "Google Research (arXiv)",
@@ -312,6 +299,32 @@
    "added": "2026-12-03",
    "impact": 8,
    "minutes": 25
+  },
+  {
+   "url": "https://www.anthropic.com/research/wellbeing-ai-use",
+   "title": "Wellbeing and AI use: a study of 2,000 Claude users",
+   "source": "Anthropic",
+   "why": "Anthropic's own six-month study of how heavy AI use relates to life satisfaction and to people's sense of their own abilities: users look like the general public overall, intentional use and feeling 'augmented' track with higher wellbeing, resignation with lower, and self-rated capability dipped most among 18-24-year-olds. First-hand data on a question usually argued in slogans, with honest limits (observational, self-selected sample).",
+   "who": "",
+   "category": "ai-research",
+   "kind": "evergreen",
+   "published": "2026-12-02",
+   "added": "2026-12-04",
+   "impact": 6,
+   "minutes": 18
+  },
+  {
+   "url": "https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/",
+   "title": "With a Counterexample, Mathematicians Show That It's an Unfair World",
+   "source": "Quanta Magazine",
+   "why": "Accessible maths with a concrete picture: whether indivisible goods can always be split so that envy vanishes once one item is removed (EFX). A SAT solver found a counterexample with three people and eight goods, and ChatGPT later helped find a simpler one; a neat case of machines settling a question experts expected to go the other way.",
+   "who": "",
+   "category": "science",
+   "kind": "evergreen",
+   "published": "2026-12-02",
+   "added": "2026-12-04",
+   "impact": 6,
+   "minutes": 10
   }
  ],
  "history": [

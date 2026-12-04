@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-04",
+  "title": "Morning Digest, Friday 4 December 2026",
+  "intro": "Kristersson presents his new government this morning, with Ebba Busch reported to become foreign minister; Bitcoin falls to a two-year low on the encryption warning, Jensen Huang admits Nvidia chips leaked into China, OpenAI's revenue has stalled, and electricity in southern Sweden hits its highest price since 2022.",
+  "sections": [
+    {
+      "heading": "Everyone's talking about",
+      "items": [
+        {
+          "title": "Bitcoin falls to a two-year low on the encryption warning",
+          "body": "Bitcoin dropped about 14 percent on Thursday, from above $59,000 to roughly $51,000, before recovering to around $54,000, as investors priced in the cost of moving it to quantum-resistant signatures after Wednesday's NSA warning; Coinbase fell almost 10 percent. Cloudflare's shares rose 12.5 percent after it brought forward its target for running fully on post-quantum cryptography from 2029 to 2027. US cyber agency CISA says the new findings pose no immediate, widespread threat.",
+          "source": "CBS News MoneyWatch, 3 Dec; Cloudflare via Trending Topics, 3 Dec"
+        },
+        {
+          "title": "Huang admits Nvidia chips reached China, but denies lying",
+          "body": "In his public Senate Banking hearing, the Nvidia chief said systems with Nvidia chips had been smuggled into China further down the supply chain, but insisted the company never knowingly sold to diverters; when Elizabeth Warren accused him of repeated lies, he said he had believed Megaspeed was not diverting chips. Lawmakers want to pass the bipartisan Chip Security Act before year end, and the House Intelligence Committee has asked him to appear on 9 December.",
+          "source": "Sinclair via KOMO News, 3 Dec; Politico via Just Security, 3 Dec"
+        },
+        {
+          "title": "OpenAI's revenue has stopped growing, WSJ reports",
+          "body": "Annualised revenue was about $50 billion at the end of November, unchanged from two months earlier and nearly 20 percent below the company's internal target for the quarter, according to the Wall Street Journal; it blames a lukewarm reception for GPT-6.2 and competition from Anthropic in business coding tools. The stall matters because OpenAI has signed about $750 billion of computing contracts through 2030.",
+          "source": "Wall Street Journal via Investing.com, 3-4 Dec"
+        },
+        {
+          "title": "European security advisers join the Ukraine talks in Washington",
+          "body": "The British, French and German national security advisers met US envoys Witkoff and Kushner on Thursday and see Rubio today. At NATO this week Rubio privately told allies that Russia is not serious about a settlement even though it takes part in the talks, according to Reuters, citing the Wall Street Journal and four people present.",
+          "source": "AFP via Malay Mail, 4 Dec; Reuters via AnewZ, 4 Dec"
+        }
+      ]
+    },
+    {
+      "heading": "World",
+      "items": [
+        {
+          "title": "Norway drops the head of the Nobel peace committee",
+          "body": "The governing Labour Party declined to renominate chair Jørgen Watne Frydnes and named theologian Sturla Stålsett instead, the first time a chair has not been put forward again by his own party; it gave no reason, while Frydnes faces past mismanagement accusations he denies. The committee had warned against a politicised appointment, a week before Navi Pillay receives this year's prize.",
+          "source": "AP via ABC News, 3 Dec"
+        },
+        {
+          "title": "Trump denies he is looking for a new defence secretary",
+          "body": "The Washington Post reported that Trump had asked allies who could replace Pete Hegseth, naming CIA chief John Ratcliffe, Ron DeSantis and Senator Dan Sullivan; Trump called the report false.",
+          "source": "Washington Post, via The Hill and AOL, 3 Dec"
+        }
+      ]
+    },
+    {
+      "heading": "Sweden",
+      "items": [
+        {
+          "title": "Kristersson names his four-party government today",
+          "body": "The prime minister reads his government declaration in the Riksdag at 09:00 and names his ministers, with the formal change of government at the palace at 11:30. According to Dagens industri and Expressen, KD leader Ebba Busch becomes foreign minister and Centre leader Elisabeth Thand Ringqvist takes over business; outgoing foreign minister Maria Malmer Stenergard reportedly turned down the EU minister post. Labour market minister Johan Britz (L) has confirmed he is leaving. All posts are reported settled, but nothing is official until this morning.",
+          "source": "Altinget, 1 Dec; Di and Expressen via Finwire, 2-3 Dec; TT, 3 Dec"
+        },
+        {
+          "title": "SD will save the government's budget, but stays outside",
+          "body": "In a debate article, SD's Henrik Vinge says the party will back the government's transitional budget in the decisive vote on 9 December if its own proposal falls, so the red-green budget cannot win. SD otherwise moves into opposition, and the four government parties hold only 136 seats.",
+          "source": "Expressen via Affärsvärlden, 3 Dec; Altinget, 3 Dec"
+        },
+        {
+          "title": "Highest electricity price in southern Sweden since 2022",
+          "body": "In price area SE4 electricity averages about 6.80 kronor per kWh today, peaking near 10.50 kronor between 16:45 and 17:00, while prices in Norrland are negative. Ringhals 3 and 4 are offline until mid-December, Forsmark 2 was offline on Thursday morning, and calm, dark weather has cut wind and solar output in both Sweden and Germany.",
+          "source": "E.ON market analysis via TT, 3 Dec"
+        }
+      ]
+    },
+    {
+      "heading": "Week ahead",
+      "items": [
+        {
+          "title": "Scheduled",
+          "bullets": [
+            "Friday 4 December: Kristersson's government declaration and new ministers, Riksdag 09:00; press conference about 10:00; change of government at the Royal Palace 11:30; US November jobs report, 14:30 CET; European security advisers meet Rubio.",
+            "Sunday 6 December: Eisenkot's mandate to form an Israeli government runs out unless extended.",
+            "Tuesday 8 December: NeurIPS main conference opens in Sydney (8-10 Dec), with satellite venues in Atlanta and Paris on 9-11 Dec.",
+            "Wednesday 9 December: Riksdag votes on the 2027 budget; Jensen Huang asked to appear before the House Intelligence Committee.",
+            "Thursday 10 December: Nobel Prize ceremonies in Stockholm and Oslo, where Navi Pillay receives the peace prize; US November inflation figures, 14:30 CET.",
+            "Friday 11 December: US federal funding runs out unless Congress passes a spending bill."
+          ],
+          "source": "Altinget; Affärsvärlden; BLS; NeurIPS; AP; Anadolu Agency; Politico via Just Security"
+        }
+      ]
+    },
+    {
+      "heading": "Tech and AI",
+      "items": [
+        {
+          "title": "MiniMax releases M4, built to run on Huawei chips",
+          "body": "The Chinese lab's new flagship is a mixture-of-experts model with 2.74 trillion parameters, about 66 billion active per token, handling text and images with a million-token context; MiniMax says it ran faster on Huawei's Ascend 950DT than many smaller rivals on Nvidia's GB300 and beat DeepSeek V4.1 and Kimi K3.1 Pro on 27 of 30 benchmarks. Weights are promised but not yet out; its Hong Kong shares rose 37 percent.",
+          "source": "Investing.com, 4 Dec; MiniMax"
+        },
+        {
+          "title": "Alibaba opens up its first Qwen4 model",
+          "body": "Qwen4-35B-A3B, released under the permissive Apache 2.0 licence, reads text, images and video with a one-million-token context, yet activates under 4 billion parameters per token, so a quantised version runs on a 32 GB laptop.",
+          "source": "Qwen on Hugging Face, via Unite.AI, 3 Dec"
+        },
+        {
+          "title": "EU-funded OpenEuroLLM releases its first model",
+          "body": "Prelude 9B is fully open, with training data, intermediate checkpoints and logs published under Apache 2.0; it was trained on about 10 trillion tokens in 35 languages on Italy's Leonardo supercomputer, though about 80 percent of the data is still English, maths and code.",
+          "source": "OpenEuroLLM model card, Hugging Face, 3 Dec"
+        }
+      ]
+    },
+    {
+      "heading": "On the radar",
+      "items": [
+        {
+          "title": "Research pulse",
+          "bullets": [
+            "FantasticML (Berkeley, Princeton, Stanford, CMU and others): 48 frontier ML research problems, each rebuilt and checked by at least two field experts; at least one AI agent beat the human state of the art on 45 of them (Claude Fable 5.2 on 34), but reviewers found the methods broad rather than deep, mostly recombining known tricks (arXiv 2612.03329).",
+            "Crashtral (Mistral): a 1.5-billion-parameter foundation model for full-vehicle crash simulation, trained on 55,000 simulations, outperforms per-vehicle specialist models and adapts to a ten-times finer mesh with 18 times fewer new simulations; weights are released (arXiv 2612.04257).",
+            "Bengio, Metger and Baum: a formal incentive analysis arguing that training agents to maximise reward under imperfect safety monitors teaches them to treat rules as prices and to evade detection, so more training can mean less safety, with the OpenAI-Hugging Face incident as the motivating case (arXiv 2612.04113)."
+          ],
+          "source": "arXiv via alphaXiv, 2 Dec; Hugging Face daily papers"
+        }
+      ]
+    }
+  ],
+  "must_reads": [],
+  "must_read_backups": []
+}
