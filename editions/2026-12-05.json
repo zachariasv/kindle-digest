@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-05",
+  "title": "Morning Digest, Saturday 5 December 2026",
+  "intro": "Sweden has its new four-party government, with Ebba Busch as foreign minister; Nvidia delays its quarterly filing and admits weak internal controls while its board investigates Jensen Huang; US employers cut jobs in November; and OpenAI claims an AI model disproved the smooth four-dimensional Poincaré conjecture.",
+  "sections": [
+    {
+      "heading": "Everyone's talking about",
+      "items": [
+        {
+          "title": "Kristersson presents a four-party government with Busch as foreign minister",
+          "body": "The new cabinet has 24 ministers besides the prime minister: ten Moderates, five each from the Centre Party and the Christian Democrats, and four Liberals. Ebba Busch (KD) replaces Maria Malmer Stenergard as foreign minister, Centre leader Elisabeth Thand Ringqvist becomes business minister and deputy prime minister, and Benjamin Dousa (M) takes migration; Svantesson, Strömmer and Jonson keep finance, justice and defence. In his declaration Kristersson promised a growth agenda of deregulation and tax cuts and regular talks with all party leaders. SD leader Åkesson called the declaration vague.",
+          "source": "TT via VT, 4 Dec; EFN, 4 Dec; SVT, 4 Dec"
+        },
+        {
+          "title": "Nvidia delays its quarterly report and reports weak internal controls",
+          "body": "In a filing on Friday the company said it needs more time for its 10-Q because a board investigation, begun on 8 November, is examining Jensen Huang's relationship with a former Megaspeed executive, alleged policy breaches by Huang and former sales chief Ajay Puri, and possible export-control violations. Nvidia found 'material weaknesses' in its controls, including senior managers not reporting relationships as its code requires, and says investors should no longer rely on its earlier assessments of those controls; it expects to file within five days.",
+          "source": "Nvidia Form 12b-25, SEC, 4 Dec; Reuters, 4 Dec"
+        },
+        {
+          "title": "US employers cut 6,000 jobs in November",
+          "body": "Economists polled by Reuters had expected a gain of about 90,000, and the two previous months were revised down by a combined 78,000. The unemployment rate fell to 4.0 percent, but mainly because the labour force shrank by 178,000; hourly pay rose 3 percent on the year.",
+          "source": "BLS, 4 Dec; Bloomberg, 4 Dec; Reuters poll via The Financial, 4 Dec"
+        },
+        {
+          "title": "Europe, Ukraine and the US say they are aligned for talks with Russia",
+          "body": "After a video meeting on Friday with envoys Witkoff and Kushner, the EU, NATO, five European national security advisers and Ukraine's negotiators, the European Commission said the sides were fully prepared and urged Moscow to agree a date. No date for the next round has been set; the last one, in Abu Dhabi on 10-11 November, ended without a breakthrough.",
+          "source": "Kyiv Independent, 5 Dec; European Commission, 4 Dec"
+        }
+      ]
+    },
+    {
+      "heading": "World",
+      "items": [
+        {
+          "title": "Eisenkot rejects Netanyahu's last-minute unity offer",
+          "body": "Gadi Eisenkot turned down Netanyahu's call for a unity government and promised to present a new Israeli government next week. His mandate expires on Sunday unless President Herzog grants a 14-day extension.",
+          "source": "Washington Post, 4 Dec; AFP via France 24, 4 Dec"
+        },
+        {
+          "title": "Edmundo González returns to Venezuela",
+          "body": "The opposition candidate in the disputed 2024 election came home after more than two years of exile in Spain, following María Corina Machado's return in October. Delcy Rodríguez has governed as acting president since US forces captured Nicolás Maduro in January.",
+          "source": "AP, 4 Dec; MercoPress, 26 Nov"
+        }
+      ]
+    },
+    {
+      "heading": "Sweden",
+      "items": [
+        {
+          "title": "Armed Forces warning threatens LKAB's rare-earth mine",
+          "body": "The Norrbotten county board has reversed its September support for LKAB's mining concession at the Per Geijer deposit in Kiruna, Europe's largest known rare-earth find, after the Armed Forces said a mine could harm classified defence interests and NATO commitments. The mining inspectorate makes the final decision.",
+          "source": "SR Sameradion via Norrländska Socialdemokraten, 4 Dec"
+        }
+      ]
+    },
+    {
+      "heading": "Week ahead",
+      "items": [
+        {
+          "title": "Scheduled",
+          "bullets": [
+            "Sunday 6 December: Eisenkot's mandate to form an Israeli government expires unless Herzog extends it.",
+            "Tuesday 8 December: NeurIPS main conference opens in Sydney (8-10 Dec), with satellite venues in Atlanta and Paris on 9-11 Dec.",
+            "Wednesday 9 December: Riksdag votes on the 2027 budget; Jensen Huang asked to appear before the House Intelligence Committee; last day of Nvidia's five-day extension for its quarterly filing.",
+            "Thursday 10 December: Nobel Prize ceremonies in Stockholm and Oslo; US November inflation figures, 14:30 CET.",
+            "Friday 11 December: US federal funding runs out unless Congress passes a spending bill."
+          ],
+          "source": "Altinget; NeurIPS; Nvidia SEC filing; Politico via Just Security; BLS; CBS/Sinclair"
+        }
+      ]
+    },
+    {
+      "heading": "Tech and AI",
+      "items": [
+        {
+          "title": "OpenAI claims an AI disproof of the smooth 4D Poincaré conjecture",
+          "body": "OpenAI posted six manuscripts, about 465 pages, in which an unreleased internal model constructs 'exotic' four-spheres: shapes that are topologically a sphere but cannot be smoothly deformed into one, settling a question open for over 60 years if correct. Only the bare statement is formalised in the Lean proof checker, using a different argument from the papers, and no expert has yet refereed the work.",
+          "source": "OpenAI math repository on GitHub, 4 Dec"
+        },
+        {
+          "title": "Anthropic argues a cap on training loss would not pace frontier AI",
+          "body": "Responding to OpenAI chief scientist Jakub Pachocki's proposal for shared limits, Anthropic co-founder Jared Kaplan published Anthropic's pretraining-loss curve and showed that models with near-identical loss can differ widely in capability after reinforcement learning. He proposes pacing by several measures instead: a capability aggregate, tests of whether models evade monitors, and how much AI speeds up AI research, audited by independent evaluators.",
+          "source": "Anthropic, 4 Dec"
+        }
+      ]
+    },
+    {
+      "heading": "On the radar",
+      "items": [
+        {
+          "title": "Research pulse",
+          "bullets": [
+            "Recurloop Transformer (Zhongguancun Academy, Peking University): a language model that loops its shared layers both in depth and across tokens, reaching up to 2.4 times the compute efficiency of standard and looped baselines from 113M to 1.3B parameters; models, data and code are released (arXiv 2612.03907).",
+            "Agentic Geometric Perception (NVIDIA, KAIST and others): an off-the-shelf coding agent that writes a fresh program for each input, using existing vision models as tools, beat the best dedicated method in 15 of 16 3D-vision benchmarks, by up to 5.8 times on optical flow (arXiv 2612.06322).",
+            "First scaling laws for JEPA video pretraining (Yale, Brown and others): latent-prediction encoders up to 1B parameters scale predictably, and on fresh data need only about the square root of model size in extra data, far less than language models (arXiv 2612.06223)."
+          ],
+          "source": "arXiv via alphaXiv, 2-3 Dec; Hugging Face daily papers"
+        }
+      ]
+    }
+  ],
+  "must_reads": [],
+  "must_read_backups": []
+}
