@@ -113,7 +113,7 @@ A job in the private repo extracts the winner's full text and figures and falls 
 
 ### Classics
 
-`mustread/classics.json` is a reading list of landmark papers from roughly the last decade, mostly AI and ML plus general science and maths, in priority order. `pick.py` sprinkles them in automatically as every 8th pick (seven regular weekly picks, then one classic, so roughly one every two months), deferred by a week if a fresh piece scores 9+. They alternate roughly two AI papers to one science paper. Papers marked `"status": "read"` are skipped. You can append further landmark papers to the end of the list (ar5iv or arXiv HTML URLs read best), but don't reorder or remove entries.
+`mustread/classics.json` is a reading list of landmark papers from roughly the last decade, mostly AI and ML plus general science and maths, in priority order. `pick.py` sprinkles them in automatically as every 8th pick (seven regular weekly picks, then one classic, so roughly one every two months), deferred by a week if a fresh piece scores 9+. They alternate roughly two AI papers to one science paper. Papers marked `"status": "read"` are skipped, and so are papers marked `"status": "no-fulltext"`, whose link leads only to an abstract page (ar5iv silently redirects papers it cannot render). Before adding a paper, check that its URL opens the full text. If a classic fails to deliver, mark it `no-fulltext` and rerun `python pick.py YYYY-MM-DD --defer-classic` so the best fresh candidate goes out that day; the classic stays due for the next Sunday. You can append further landmark papers to the end of the list (ar5iv or arXiv HTML URLs read best), but don't reorder or remove entries.
 
 ## Length
 

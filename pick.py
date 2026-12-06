@@ -1,6 +1,6 @@
 """Pick today's must-read from the candidate registry and write it into the edition.
 
-Usage: python pick.py YYYY-MM-DD
+Usage: python pick.py YYYY-MM-DD [--defer-classic]
 
 The registry (mustread/registry.json) holds candidates the daily job has found:
   {"candidates": [{url, title, source, why, category, kind, published, added, impact, minutes}],
@@ -62,7 +62,7 @@ def score(c, history, today):
     return round(c["impact"] + bonus - penalty, 2), round(bonus, 2), round(penalty, 2)
 
 
-def main(day):
+def main(day, defer_classic=False):
     today = d(day)
     reg = json.loads(REGISTRY.read_text(encoding="utf-8"))
     history = [h for h in reg["history"] if h["date"] != day]  # re-running a day replaces its pick
@@ -105,7 +105,9 @@ def main(day):
         print(f"{s:5.2f}  impact {c['impact']:>2}  +{b} -{p}  [{c['category']}] {c['title'][:70]}")
 
     top_impact = max((c["impact"] for c in ranked), default=0)  # raw impact, without variety bonus
-    classic = next_classic(history, today, top_impact)
+    # --defer-classic: skip the classic for this run (e.g. after a classic failed to deliver);
+    # it stays due, so it goes out next Sunday instead
+    classic = None if defer_classic else next_classic(history, today, top_impact)
     if classic:
         pick = {"url": classic["url"], "title": classic["title"], "source": classic["source"],
                 "why": classic["why"], "who": classic.get("who", ""), "category": "classic",
@@ -157,4 +159,4 @@ def next_classic(history, today, top_impact):
 
 
 if __name__ == "__main__":
-    sys.exit(main(sys.argv[1]))
+    sys.exit(main(sys.argv[1], defer_classic="--defer-classic" in sys.argv[2:]))

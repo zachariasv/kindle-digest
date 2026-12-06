@@ -480,11 +480,10 @@
   },
   {
    "date": "2026-12-06",
-   "url": "https://ar5iv.labs.arxiv.org/html/1602.03837",
-   "title": "Observation of Gravitational Waves from a Binary Black Hole Merger",
-   "category": "classic",
-   "minutes": 30,
-   "field": "science"
+   "url": "https://www.anthropic.com/research/claude-black-hole-physics",
+   "title": "Claude Fable 5.2 solves two open problems in the physics of black holes",
+   "category": "ai-research",
+   "minutes": 25
   }
  ]
 }

@@ -46,7 +46,8 @@
    "source": "LIGO and Virgo, 2016",
    "why": "The first direct detection of gravitational waves, a century after Einstein predicted them.",
    "minutes": 30,
-   "status": "unread"
+   "status": "no-fulltext",
+   "note": "ar5iv has no rendering and redirects to the arXiv abstract page (found 2026-12-06); needs a working full-text HTML URL before it can be sent"
   },
   {
    "id": "scaling-laws",
@@ -262,7 +263,8 @@
    "source": "EHT Collaboration, 2019",
    "why": "The first image of a black hole, from a planet-sized telescope.",
    "minutes": 35,
-   "status": "unread"
+   "status": "no-fulltext",
+   "note": "ar5iv has no rendering and redirects to the arXiv abstract page (found 2026-12-06); needs a working full-text HTML URL before it can be sent"
   },
   {
    "id": "flashattention",

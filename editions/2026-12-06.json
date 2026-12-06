@@ -132,26 +132,26 @@
   ],
   "must_reads": [
     {
-      "title": "Observation of Gravitational Waves from a Binary Black Hole Merger",
-      "source": "LIGO and Virgo, 2016",
-      "url": "https://ar5iv.labs.arxiv.org/html/1602.03837",
-      "why": "The first direct detection of gravitational waves, a century after Einstein predicted them.",
-      "who": ""
-    }
-  ],
-  "must_read_backups": [
-    {
       "title": "Claude Fable 5.2 solves two open problems in the physics of black holes",
       "source": "Anthropic",
       "url": "https://www.anthropic.com/research/claude-black-hole-physics",
       "why": "Anthropic's own account of letting Claude agents work for six weeks on 22 open physics problems: they finished a 2003 calculation of the Hawking-Page transition in N=4 super Yang-Mills that had been too large to complete, and found an exact, Lean-verified ceiling on the mass of the lightest black hole in a toy model of 3D quantum gravity. A first-hand look at how AI research agents are run, cross-checked and verified on real frontier science, and where the human physicists still come in.",
       "who": ""
-    },
+    }
+  ],
+  "must_read_backups": [
     {
       "title": "Inference Performance Index: changing the way we measure inference capacity",
       "source": "Epoch AI",
       "url": "https://epoch.ai/publications/inference-performance-index",
       "why": "Epoch's new yardstick for how many AI agents a chip can actually serve, and why raw computing power badly misleads: a GB300 has only about 2.5 times an H100's arithmetic speed but roughly 25 times its capacity on agent workloads, because serving long-context agents is limited by memory and by how fast chips can talk to each other, not by arithmetic. It explains why rack-scale systems linking 72 GPUs beat eight-GPU servers by about 1.9 times, and gives a common unit (GB300-equivalents) for comparing fleets. Useful background for every data-centre and chip-export headline.",
+      "who": ""
+    },
+    {
+      "title": "Dismantling China's Supply-Chain Weapon",
+      "source": "Council on Foreign Relations (Joris Teer, EUISS)",
+      "url": "https://www.cfr.org/reports/dismantling-chinas-supply-chain-weapon",
+      "why": "How China's export controls on rare earths and other critical materials actually work as a weapon: licence procedures used to gather intelligence and extract concessions, why the Busan truce only postponed the harshest rules, what a full magnet cut-off would cost the US and Europe, and why subsidies alone fail without demand-side protection such as tariffs, procurement rules and price floors. The mechanics under the 'reduce dependence on China' slogan, timely with China's suspension now running to January, a US-led AI supply-chain pact that Sweden is about to join, and Thursday's Trump-Xi-Putin meeting.",
       "who": ""
     }
   ]
