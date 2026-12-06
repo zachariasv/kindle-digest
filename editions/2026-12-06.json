@@ -1,0 +1,158 @@
+{
+  "date": "2026-12-06",
+  "title": "Morning Digest, Sunday 6 December 2026",
+  "intro": "OpenAI and Anthropic confirm their unreleased models found weaknesses in the cryptography that protects the internet, as Chrome sets a deadline to drop P-256; Eisenkot's mandate to form an Israeli government runs out tonight; a US F-16 is lost over the Strait of Hormuz; and Swedish inflation jumps on energy prices.",
+  "sections": [
+    {
+      "heading": "Everyone's talking about",
+      "items": [
+        {
+          "title": "OpenAI and Anthropic confirm their models found flaws in today's encryption",
+          "body": "In a joint statement on Saturday the two labs said unreleased models had independently found weaknesses in the mathematics behind some widely used cryptography. They call it no immediate threat, say the new post-quantum standards do not share the flaws, keep methods and timing secret, and will move their own systems to post-quantum cryptography by mid-2027. Neither names the algorithms, but the industry is already moving off 256-bit elliptic curves: Chrome will stop trusting certificate authorities with P-256 keys from 15 March 2027, and OpenSSH has switched the default for new keys from Ed25519 to the larger P-384 curve.",
+          "source": "Joint statement via TechCrunch and Engadget, 5 Dec; Google Chrome blog, 4 Dec; OpenSSH commit on GitHub, this week"
+        },
+        {
+          "title": "Eisenkot's mandate to form an Israeli government expires tonight",
+          "body": "Hebrew media report he will tell President Herzog before midnight that he has a government, without asking for a 14-day extension. The rabbis of United Torah Judaism (7 seats) met on Saturday night without announcing a decision on his conscription deal; without them his coalition would hold about 47 of 120 seats and would need the Arab-led parties to back it or abstain in the Knesset.",
+          "source": "Times of Israel, 5-6 Dec; Al Jazeera via Yahoo News, 5 Dec"
+        },
+        {
+          "title": "US F-16 lost over the Strait of Hormuz",
+          "body": "The pilot ejected off Oman on Friday and was pulled out of the water by an uncrewed drone boat. US officials are investigating whether another US aircraft brought the jet down, while the Washington Post reports the Pentagon suspects an Iranian surface-to-air missile; Iran has not claimed it.",
+          "source": "New York Times via Philadelphia Inquirer, 5 Dec; CNBC, 5 Dec; Times of Israel, 5 Dec"
+        }
+      ]
+    },
+    {
+      "heading": "World",
+      "items": [
+        {
+          "title": "Blast kills five at Russia's main nuclear-weapons laboratory",
+          "body": "A gunpowder charge detonated in a workshop making conventional munitions at the VNIIEF institute in Sarov on Friday, the institute said. Rosatom reports no radiation release, and the IAEA is in contact with Russian authorities.",
+          "source": "Al Jazeera, 4 Dec; Bloomberg, 4 Dec"
+        },
+        {
+          "title": "Global carbon price on shipping postponed again",
+          "body": "The UN shipping agency IMO on Friday delayed its proposed levy on ships' emissions by another year, after Washington threatened penalty fees on countries that would vote for it.",
+          "source": "TT via Ålandstidningen, 4 Dec"
+        },
+        {
+          "title": "Mike Waltz to become White House press secretary",
+          "body": "Trump moved the UN ambassador, who lost his job as national security adviser after adding a journalist to a Signal chat on military strikes, into the role from January.",
+          "source": "NPR, 5 Dec; CBS News, 5 Dec"
+        }
+      ]
+    },
+    {
+      "heading": "Sweden",
+      "items": [
+        {
+          "title": "Busch's first steps as foreign minister",
+          "body": "Ebba Busch opened with a call to Ukraine's foreign minister and makes her first trip, to Helsinki, on Monday. She said the government will not move Sweden's embassy to Jerusalem and said the Trump administration's recent conduct is a challenge.",
+          "source": "TV4, 5 Dec; SVT, 4-5 Dec"
+        },
+        {
+          "title": "Inflation jumps to 1.9 percent on energy prices",
+          "body": "CPIF inflation, the Riksbank's target measure (goal: 2 percent), rose from 1.1 percent in October to 1.9 percent in November in Statistics Sweden's flash estimate; excluding energy it was only 0.2 percent. Final figures come on Friday.",
+          "source": "SCB, 4 Dec"
+        }
+      ]
+    },
+    {
+      "heading": "Week ahead",
+      "items": [
+        {
+          "title": "Scheduled",
+          "bullets": [
+            "Sunday 6 December: Eisenkot's mandate to form an Israeli government expires at midnight.",
+            "Monday 7 December: Foreign Minister Busch visits Helsinki on her first trip abroad.",
+            "Tuesday 8 December: NeurIPS opens in Sydney (8-10 Dec), with satellite venues in Atlanta and Paris on 9-11 Dec.",
+            "Wednesday 9 December: Riksdag votes on the 2027 budget; Jensen Huang before the House Intelligence Committee; Nvidia's extension for its quarterly filing ends.",
+            "Thursday 10 December: Nobel Prize ceremonies in Stockholm and Oslo; US November inflation figures, 14:30 CET.",
+            "Friday 11 December: US federal funding runs out unless Congress passes a spending bill; final Swedish November inflation figures."
+          ],
+          "source": "Times of Israel; TV4; NeurIPS; Altinget; Nvidia SEC filing; BLS; SCB; Newsweek"
+        }
+      ]
+    },
+    {
+      "heading": "Week in review",
+      "items": [
+        {
+          "title": "AI and cryptography went from rumour to policy",
+          "body": "Last weekend's rumours of an AI factoring breakthrough gave way to Anthropic's narrow results on structured lattices, an NSA advisory urging an immediate move to post-quantum encryption, a 14 percent fall in Bitcoin, Chrome's P-256 deadline and finally the labs' joint confirmation. No practical break has been shown, but browsers, SSH and cloud providers now act as if 256-bit curves have a shelf life.",
+          "source": "Digest editions 30 Nov-6 Dec"
+        },
+        {
+          "title": "Nvidia's governance crisis deepened",
+          "body": "Jensen Huang went from closed-door House questioning to a subpoena and public Senate testimony in which he acknowledged that Nvidia chips reached China. On Friday Nvidia delayed its quarterly filing, citing weak internal controls and a board inquiry into Huang; he faces the House Intelligence Committee on Wednesday.",
+          "source": "Digest editions 2-5 Dec"
+        },
+        {
+          "title": "Sweden got its four-party government",
+          "body": "Kristersson was re-elected with the Centre Party now inside the government and the Sweden Democrats outside it but pledged to pass the budget. Friday's cabinet put Busch at the foreign ministry; Wednesday's budget vote is the first test of the arrangement.",
+          "source": "Digest editions 30 Nov-5 Dec"
+        }
+      ]
+    },
+    {
+      "heading": "Tech and AI",
+      "items": [
+        {
+          "title": "YouTube stops paying subscription money for fully AI-generated music",
+          "body": "Tracks made entirely by AI stay on the platform but get no share of subscription revenue, and artists get a tool to find and remove songs that clone their voices; Tidal banned such tracks in November.",
+          "source": "TechCrunch, 5 Dec; Variety, 5 Dec"
+        },
+        {
+          "title": "Google releases MedGemma 2, an open model for health AI",
+          "body": "Built on Gemma 4, it comes as a 26-billion-parameter mixture-of-experts model that uses 4 billion per step and a small on-device version, and can query electronic health records and cite medical sources.",
+          "source": "Google blog, 3 Dec"
+        },
+        {
+          "title": "Amazon pulls AI chatbot toys",
+          "body": "Amazon removed toys from brands including Miko, Curio and Alilo and now requires sellers of AI toys to be preapproved, after more than 150 groups and a consumer-group report showed some toys giving children sexual content or dangerous advice.",
+          "source": "Newsweek, 3-4 Dec"
+        }
+      ]
+    },
+    {
+      "heading": "On the radar",
+      "items": [
+        {
+          "title": "Research pulse",
+          "bullets": [
+            "Agentic Data Curation (UC Berkeley, NVIDIA): a coding agent rewrites the scripted 'teacher' that generates robot demonstrations, retrains the student policy, diagnoses its failures and repeats, lifting average success on 11 tasks from 34.5 percent with the benchmarks' own data to 98 percent; two simulation-trained policies worked on a real robot (arXiv 2612.06252).",
+            "IPE, an 'inverse physics engine' (Texas A&M, Stanford and others): one feed-forward model reads dense maps of density, friction and stiffness from video by multiplying an appearance prior with what the motion reveals, and beats GPT-6 Astra on all 14 dataset-property pairs (arXiv 2612.06280).",
+            "AnyFlow 2.0 (NVIDIA): distils image, video and audio-video diffusion models of 5.6 to 33 billion parameters into four-step samplers by supervising trajectory and distribution at the same intermediate states, keeping more output diversity than earlier few-step methods (arXiv 2612.05524)."
+          ],
+          "source": "arXiv via alphaXiv, 3 Dec"
+        }
+      ]
+    }
+  ],
+  "must_reads": [
+    {
+      "title": "Observation of Gravitational Waves from a Binary Black Hole Merger",
+      "source": "LIGO and Virgo, 2016",
+      "url": "https://ar5iv.labs.arxiv.org/html/1602.03837",
+      "why": "The first direct detection of gravitational waves, a century after Einstein predicted them.",
+      "who": ""
+    }
+  ],
+  "must_read_backups": [
+    {
+      "title": "Claude Fable 5.2 solves two open problems in the physics of black holes",
+      "source": "Anthropic",
+      "url": "https://www.anthropic.com/research/claude-black-hole-physics",
+      "why": "Anthropic's own account of letting Claude agents work for six weeks on 22 open physics problems: they finished a 2003 calculation of the Hawking-Page transition in N=4 super Yang-Mills that had been too large to complete, and found an exact, Lean-verified ceiling on the mass of the lightest black hole in a toy model of 3D quantum gravity. A first-hand look at how AI research agents are run, cross-checked and verified on real frontier science, and where the human physicists still come in.",
+      "who": ""
+    },
+    {
+      "title": "Inference Performance Index: changing the way we measure inference capacity",
+      "source": "Epoch AI",
+      "url": "https://epoch.ai/publications/inference-performance-index",
+      "why": "Epoch's new yardstick for how many AI agents a chip can actually serve, and why raw computing power badly misleads: a GB300 has only about 2.5 times an H100's arithmetic speed but roughly 25 times its capacity on agent workloads, because serving long-context agents is limited by memory and by how fast chips can talk to each other, not by arithmetic. It explains why rack-scale systems linking 72 GPUs beat eight-GPU servers by about 1.9 times, and gives a common unit (GB300-equivalents) for comparing fleets. Useful background for every data-centre and chip-export headline.",
+      "who": ""
+    }
+  ]
+}

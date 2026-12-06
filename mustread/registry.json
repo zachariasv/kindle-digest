@@ -158,19 +158,6 @@
    "minutes": 20
   },
   {
-   "url": "https://www.anthropic.com/research/working-with-ai",
-   "title": "Working with AI",
-   "source": "Anthropic (Economics team)",
-   "why": "Anthropic's economists interviewed 58 enterprise customers about what AI has actually done to their work, and the numbers are concrete: only two companies saw AI eliminate a whole position, yet two-thirds now hire less, one cut planned reviewer hiring by over 90 percent, and one startup spends 90 percent of its operating budget on tokens and 10 percent on people. It then compares top-down automation, bottom-up experimentation and redesigning roles around AI, and argues the real value comes from the last. First-hand evidence on AI's labour economics rather than forecasts.",
-   "who": "",
-   "category": "ai-economics",
-   "kind": "fresh",
-   "published": "2026-11-23",
-   "added": "2026-11-27",
-   "impact": 7,
-   "minutes": 38
-  },
-  {
    "url": "https://www.anthropic.com/research/migrating-api-to-rust",
    "title": "Migrating our Messages API to Rust",
    "source": "Anthropic (Engineering)",
@@ -312,6 +299,19 @@
    "added": "2026-12-04",
    "impact": 6,
    "minutes": 10
+  },
+  {
+   "url": "https://unmitigatedrisk.com/2026/12/why-your-ca-is-about-to-have-a-busy-december/",
+   "title": "Why your CA is about to have a busy December",
+   "source": "Ryan Hurst (unmitigatedrisk.com)",
+   "why": "A first-hand explainer from a veteran of the web's certificate system on what Chrome's sudden distrust of P-256 certificate authorities means: how the chain of trust from browser to website works, which 340 CA certificates and roughly a quarter of web certificates are affected, and the timeline to March 2027. The mechanics under this week's 'AI weakened encryption' headlines.",
+   "who": "",
+   "category": "blind-spot",
+   "kind": "fresh",
+   "published": "2026-12-04",
+   "added": "2026-12-06",
+   "impact": 6,
+   "minutes": 16
   }
  ],
  "history": [
@@ -477,6 +477,14 @@
    "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
    "category": "ai-research",
    "minutes": 18
+  },
+  {
+   "date": "2026-12-06",
+   "url": "https://ar5iv.labs.arxiv.org/html/1602.03837",
+   "title": "Observation of Gravitational Waves from a Binary Black Hole Merger",
+   "category": "classic",
+   "minutes": 30,
+   "field": "science"
   }
  ]
 }
