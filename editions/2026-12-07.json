@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-07",
+  "title": "Morning Digest, Monday 7 December 2026",
+  "intro": "Eisenkot tells Herzog he has a government, the Pentagon says a US jet shot down its own F-16, Chuck Schumer will retire in 2028, and Reuters reports the NSA wants to restrict AI-driven codebreaking research.",
+  "sections": [
+    {
+      "heading": "Everyone's talking about",
+      "items": [
+        {
+          "title": "Eisenkot says he has formed an Israeli government",
+          "body": "With under three hours left on his mandate on Sunday, Gadi Eisenkot told President Herzog he has a minority coalition of about 47 of 120 seats, which would rely on the Arab-led Ra'am and Joint List (19 seats) backing it from outside. Talks with United Torah Judaism ended without a deal. The Knesset must hold a confidence vote within seven days of the Speaker's notice; if it passes, Netanyahu is out.",
+          "source": "AP, 6 Dec; Time, 6 Dec; Times of Israel, 6 Dec"
+        },
+        {
+          "title": "US says another American jet shot down its F-16",
+          "body": "Central Command now says Friday's loss over the Strait of Hormuz followed 'incorrect targeting' by another US aircraft during drone and missile threats from Iran's Revolutionary Guard; the pilot is in good condition and an investigation continues.",
+          "source": "AP, 6 Dec; Air & Space Forces Magazine, 5-6 Dec"
+        },
+        {
+          "title": "Chuck Schumer will not seek re-election in 2028",
+          "body": "The 76-year-old Senate Democratic leader, re-elected leader by 38 to 12 only last week, says he will serve out his term and lead the party through 2028. The decision opens contests for the next Democratic leader and for his New York seat, where Alexandria Ocasio-Cortez is seen as a possible candidate.",
+          "source": "CBS News, 6 Dec; AP, 6 Dec; Washington Post, 6 Dec"
+        },
+        {
+          "title": "NSA weighs curbs on AI codebreaking research",
+          "body": "Reuters reports the agency is considering requiring security clearances for AI-company staff doing sensitive cryptography work, limits on customers using AI to probe encryption algorithms, and an early look at major findings; Google, OpenAI and Anthropic have already paused such work at its request. It would be the tightest US control on cryptography since the 1990s; how it would be imposed is unclear.",
+          "source": "Reuters via Spokesman-Review, 6 Dec"
+        }
+      ]
+    },
+    {
+      "heading": "World",
+      "items": [
+        {
+          "title": "Europe drafts its terms for Russia talks",
+          "body": "Ukraine's European allies have agreed a framework that would lift sanctions on Russia step by step as it complies with a peace deal, with a mechanism to snap them back, Politico reports. Separately, Zelensky said Ukraine was not invited to the G20 in Miami next week although Putin was; Putin declined and sends Lavrov.",
+          "source": "Politico via Kyiv Independent, 6-7 Dec; Kyiv Independent, 6 Dec"
+        },
+        {
+          "title": "Israel kills Hamas's military chief",
+          "body": "An airstrike on a Gaza City apartment block killed Nafiz Sobaih and three senior commanders, hospital officials said; six people died in total.",
+          "source": "AP, 6 Dec"
+        },
+        {
+          "title": "Gambia's Barrow wins a third term",
+          "body": "President Adama Barrow took about 39 percent against 34 percent for Ousainou Darboe, despite having once promised to serve only two terms.",
+          "source": "AP, 6 Dec"
+        },
+        {
+          "title": "US stock exchanges open overnight",
+          "body": "From Sunday night, Nasdaq and NYSE Arca extend trading into the overnight hours, mainly to serve investors in Asia and Europe.",
+          "source": "AP, 6 Dec"
+        }
+      ]
+    },
+    {
+      "heading": "Sweden",
+      "items": [
+        {
+          "title": "First stretch of Förbifart Stockholm opens",
+          "body": "The 3.5-kilometre Häggvik-Hjulsta section, half of it in tunnel, opened on Sunday, linking the E4 north of the city with Hjulsta. The full western bypass, meant to relieve Essingeleden, is due in 2030; Trafikverket warns of queues while drivers adjust.",
+          "source": "Trafikverket, 6 Dec"
+        }
+      ]
+    },
+    {
+      "heading": "Week ahead",
+      "items": [
+        {
+          "title": "Scheduled",
+          "bullets": [
+            "Monday 7 December: Foreign Minister Busch in Helsinki on her first trip abroad; Sweden's Financial Stability Council meets.",
+            "This week: Knesset confidence vote on Eisenkot's government, within seven days of the Speaker's notice.",
+            "Tuesday 8 December: NeurIPS opens in Sydney (8-10 Dec), with satellite venues in Atlanta and Paris on 9-11 Dec.",
+            "Wednesday 9 December: Riksdag votes on the 2027 budget, the new government's first test; Jensen Huang before the House Intelligence Committee.",
+            "Thursday 10 December: Nobel Prize ceremonies in Stockholm and Oslo; US November inflation figures, 14:30 CET.",
+            "Friday 11 December: US federal funding runs out unless Congress passes a spending bill; final Swedish November inflation figures.",
+            "Monday-Tuesday 14-15 December: G20 summit in Miami."
+          ],
+          "source": "TV4; Regeringen.se; Time; NeurIPS; Altinget; Nvidia SEC filing; BLS; SCB; Kyiv Independent"
+        }
+      ]
+    },
+    {
+      "heading": "Tech and AI",
+      "items": [
+        {
+          "title": "Clay Institute will not pay for the Riemann proof yet",
+          "body": "Responding to Levent Alpöge's Claude-made, machine-checked proof, the institute called it a moment of enormous historic significance but says its rules still apply: the result must reach rigorous human understanding, appear in a peer-reviewed venue and then survive two years of scrutiny before the $1 million prize is considered.",
+          "source": "Clay Mathematics Institute statement, 4 Dec"
+        },
+        {
+          "title": "Tencent says its open model solved 65 open maths problems",
+          "body": "Tencent claims its open-weight Hy4 and a new open-source multi-agent prover settled 65 of 140 problems in its own benchmark of unsolved questions, including a 1961 question on how many X-ray images determine a convex body. The proofs were checked by another AI model and unnamed experts, not formally verified; independent review is pending.",
+          "source": "Tencent Hy research blog, 6 Dec; Tencent Hy4 model card on Hugging Face"
+        },
+        {
+          "title": "Claude models less safe in a robot body than in text",
+          "body": "An Anthropic study ran five Claude models through the same everyday scenarios as chat and as a simulated robot: near-flawless in text, they brought a toddler a knife, ran an unbalanced centrifuge or let a pan catch fire in many robot runs, mostly because they misread the scene.",
+          "source": "Anthropic Alignment Science blog, December"
+        }
+      ]
+    },
+    {
+      "heading": "On the radar",
+      "items": [
+        {
+          "title": "Research pulse",
+          "bullets": [
+            "MiniMax Sparse Attention 2: the attention design inside the 2.74-trillion-parameter MiniMax-M4 lets all 128 query heads share one cached vector as both key and value and picks relevant 16-token blocks without costly exponentials, cutting the memory cache per token by 4x and running sparse attention up to 8x faster than its predecessor in FP8 decoding; top of Hugging Face's daily papers (arXiv 2612.07395).",
+            "Scaling laws for video JEPA (Yale, Mila, Brown): the first systematic scaling study of a model that learns by predicting in representation space finds it far more data-efficient than language models, with compute-optimal data growing only as the square root of model size versus slightly faster than linear for Chinchilla, a hint that scarce video data matters less than parameters (arXiv 2612.06223).",
+            "Agentic Geometric Perception (NVIDIA): an off-the-shelf coding agent given existing 3D-vision tools writes a custom program for each image or video and beats the best dedicated method on 15 of 16 benchmarks, by up to 5.8x on optical flow, with no task-specific training (arXiv 2612.06322)."
+          ],
+          "source": "arXiv via alphaXiv, 3-4 Dec; Hugging Face daily papers"
+        }
+      ]
+    }
+  ],
+  "must_reads": [],
+  "must_read_backups": []
+}

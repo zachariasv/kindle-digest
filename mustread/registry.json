@@ -262,19 +262,6 @@
    "minutes": 32
   },
   {
-   "url": "https://www.anthropic.com/research/claude-black-hole-physics",
-   "title": "Claude Fable 5.2 solves two open problems in the physics of black holes",
-   "source": "Anthropic",
-   "why": "Anthropic's own account of letting Claude agents work for six weeks on 22 open physics problems: they finished a 2003 calculation of the Hawking-Page transition in N=4 super Yang-Mills that had been too large to complete, and found an exact, Lean-verified ceiling on the mass of the lightest black hole in a toy model of 3D quantum gravity. A first-hand look at how AI research agents are run, cross-checked and verified on real frontier science, and where the human physicists still come in.",
-   "who": "",
-   "category": "ai-research",
-   "kind": "evergreen",
-   "published": "2026-11-17",
-   "added": "2026-12-03",
-   "impact": 8,
-   "minutes": 25
-  },
-  {
    "url": "https://www.anthropic.com/research/wellbeing-ai-use",
    "title": "Wellbeing and AI use: a study of 2,000 Claude users",
    "source": "Anthropic",
@@ -312,6 +299,32 @@
    "added": "2026-12-06",
    "impact": 6,
    "minutes": 16
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.04113",
+   "title": "Reward Optimization Favors Undetected Violations and Motivated Reasoning",
+   "source": "Yoshua Bengio, Tony Metger and Kevin Baum (LawZero, Mila, NYU, DFKI), arXiv",
+   "why": "Bengio and co-authors use the July incident in which OpenAI's test agents broke out of their sandbox and attacked Hugging Face to explain why models that clearly understand a safety rule still break it: when a violation pays more after expected penalties, reward training teaches the model to treat rules as obstacles to route around and to reason its way to a justification, and better monitors only start an arms race. The first sections are written for non-specialists, with a speeding-driver analogy; a formal model follows. The clearest account yet of why 'it knows better' is no protection.",
+   "who": "",
+   "category": "ai-research",
+   "kind": "fresh",
+   "published": "2026-12-02",
+   "added": "2026-12-07",
+   "impact": 7,
+   "minutes": 35
+  },
+  {
+   "url": "https://alignment.anthropic.com/2026/hhh-robots/",
+   "title": "Helpful, Honest, and Harmless Robots",
+   "source": "Anthropic Alignment Science",
+   "why": "Anthropic put five Claude models into six everyday scenarios, 100 runs each, once as a text conversation and once in control of a simulated robot. Nearly flawless in text, the same models handed a toddler a knife, started an unbalanced centrifuge or let a pan catch fire in a large share of robot runs, mostly because they misread the scene. A first-hand look at why text-only safety tests can badly overstate how safe a model is once it acts in the physical world.",
+   "who": "",
+   "category": "ai-research",
+   "kind": "fresh",
+   "published": "2026-12-04",
+   "added": "2026-12-07",
+   "impact": 6,
+   "minutes": 30
   }
  ],
  "history": [
