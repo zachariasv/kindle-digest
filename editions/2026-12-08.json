@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-08",
+  "title": "Morning Digest, Tuesday 8 December 2026",
+  "intro": "The Pentagon has drafted a plan to cut off Ukraine and pull troops from Europe if the US government shuts down on Friday, Tesla and SpaceX have dropped their merger, and the ARC-AGI-2 grand prize has finally been won.",
+  "sections": [
+    {
+      "heading": "Everyone's talking about",
+      "items": [
+        {
+          "title": "Pentagon readies Ukraine cut-off and Europe drawdown if the government shuts down",
+          "body": "An unsigned draft memo from Defense Secretary Hegseth would halt all US support to Ukraine, including intelligence sharing and logistics, and start moving troops out of Europe if federal funding lapses after Friday; it does not say how many of the roughly 80,000 US personnel there would go. Trump said on Monday a shutdown would leave no money for Ukraine 'or anybody else' and would affect US forces in Japan and South Korea. The plan appears designed to pressure Congress, where Democrats are split over funding the Iran war.",
+          "source": "Wall Street Journal via Reuters, 7 Dec; Kyiv Independent, 8 Dec; Yahoo News, 4 Dec"
+        },
+        {
+          "title": "Tesla and SpaceX call off their merger",
+          "body": "Special committees of the two boards said in filings on Monday that they could not agree terms, including how to value the combined company, and have been dissolved. The deal, pushed by Elon Musk, would have been the largest merger on record, at about $3.4 trillion; Tesla shares fell sharply on the news.",
+          "source": "Tesla and SpaceX SEC filings, 7 Dec; Bloomberg, 7 Dec; Euronews, 7 Dec"
+        },
+        {
+          "title": "US says China fired a weapon from orbit at a missile",
+          "body": "Admiral Samuel Paparo, head of US forces in the Pacific, said China used a weapon in space to try to intercept a ground-launched missile for the first time, reportedly from the Shiyan-33 satellite in October. China has not commented and Reuters' sources say it is unclear whether the test succeeded.",
+          "source": "CNBC, 7 Dec; Reuters via The War Zone, 5 Dec"
+        },
+        {
+          "title": "Killing of a Brooklyn chef sparks marches across the US",
+          "body": "Liang Jie Cai, a 42-year-old Chinese immigrant, died on 4 December after three people aged 12 to 17 beat him on a subway train. Thousands have marched demanding a hate-crime investigation, and China's consulate has urged severe punishment.",
+          "source": "AP, 5 Dec; Euronews, 7 Dec"
+        }
+      ]
+    },
+    {
+      "heading": "World",
+      "items": [
+        {
+          "title": "UK to send Ukraine more Storm Shadow missiles",
+          "body": "Prime Minister Andy Burnham told Zelensky at Downing Street that a 'significant' new batch of the long-range missiles will arrive from January.",
+          "source": "UK government, 7 Dec"
+        },
+        {
+          "title": "EU countries move to loosen the 2035 car rules",
+          "body": "A Council compromise keeps the 90 percent CO2 cut for new cars but drops the requirement to offset the rest with green fuels or low-carbon steel, so petrol and diesel cars could still be sold after 2035; Sweden, Denmark and four others oppose it. Ambassadors vote on Wednesday.",
+          "source": "Euronews, 7 Dec"
+        }
+      ]
+    },
+    {
+      "heading": "Sweden",
+      "items": [
+        {
+          "title": "Man broke into Foreign Minister Busch's home",
+          "body": "An intruder entered Ebba Busch's house outside Uppsala on Saturday evening while she was home with her children; Aftonbladet reports her Säpo bodyguards were briefly away and she used her personal alarm. A suspect was detained and later released, and a prosecutor is leading the inquiry.",
+          "source": "TV4, 7 Dec; 8 Sidor, 7 Dec"
+        },
+        {
+          "title": "Social Democrat faction demands Andersson step down",
+          "body": "Reformisterna, the party's largest internal association, wants Magdalena Andersson and the whole leadership replaced at an extraordinary congress next year and a more left-leaning platform.",
+          "source": "SVT Agenda, 6 Dec"
+        },
+        {
+          "title": "Boy, 15, shot dead in Jordbro",
+          "body": "The shooting south of Stockholm happened on Sunday evening.",
+          "source": "SVT Text, 7 Dec; 8 Sidor, 7 Dec"
+        }
+      ]
+    },
+    {
+      "heading": "Week ahead",
+      "items": [
+        {
+          "title": "Scheduled",
+          "bullets": [
+            "Tuesday 8 December: NeurIPS opens in Sydney (8-10 Dec), with satellite venues in Atlanta and Paris on 9-11 Dec.",
+            "Wednesday 9 December: Riksdag votes on the 2027 budget, the four-party government's first test; EU ambassadors vote on the car-emissions compromise.",
+            "Thursday 10 December: Nobel Prize ceremonies in Stockholm and Oslo; Jensen Huang before the House Intelligence Committee; US November inflation figures, 14:30 CET.",
+            "By Monday 14 December: Knesset vote on Eisenkot's minority government; Israeli media expect it no earlier than Thursday.",
+            "Friday 11 December: US federal funding runs out at midnight; EU environment ministers meet in Brussels, aiming for a deal on the car rules.",
+            "Monday-Tuesday 14-15 December: G20 summit in Miami."
+          ],
+          "source": "NeurIPS; Altinget; Euronews; Politico via Just Security; BLS; Times of Israel; Haaretz; Reuters"
+        }
+      ]
+    },
+    {
+      "heading": "Tech and AI",
+      "items": [
+        {
+          "title": "ARC-AGI-2 grand prize is won",
+          "body": "Four teams cleared the 85 percent threshold on the hidden test of abstract visual puzzles, which were designed to be easy for people and hard for AI. Winner Yi-Chia Chen scored 91.25 percent with a small open Qwen model running coding agents on four modest Nvidia L4 chips for 12 hours. The harder, game-based ARC-AGI-3 prize is unclaimed, with a top score of 72.56 percent.",
+          "source": "ARC Prize results and analysis, 4 Dec"
+        },
+        {
+          "title": "Cohere releases Transcribe 2, an open speech-recognition model",
+          "body": "The 2-billion-parameter update adds word timestamps, language detection and a 'clean' mode that drops filler words, alongside a 450-million-parameter Nano version that runs on a laptop. Cohere says it tops Hugging Face's open speech leaderboard.",
+          "source": "TechCrunch, 7 Dec"
+        },
+        {
+          "title": "Amazon's Chronos-3 forecasts can be steered with plain text",
+          "body": "The open forecasting models, from 25 million to 1.5 billion parameters under Apache 2.0, take a written description of upcoming events, such as a promotion or a holiday, and adjust the forecast; Amazon reports clear accuracy gains over Chronos-2 on three public benchmarks.",
+          "source": "Amazon Chronos-3 model card on Hugging Face, December"
+        }
+      ]
+    },
+    {
+      "heading": "On the radar",
+      "items": [
+        {
+          "title": "Research pulse",
+          "bullets": [
+            "Agentic Data Curation (UC Berkeley, NVIDIA): a coding agent rewrites the scripted 'teacher' that generates robot demonstrations, retrains the policy and studies its failures in a loop, fixing flaws like pauses and inconsistent strategies; average success on 11 simulated tasks rises from 34.5 to 98 percent (arXiv 2612.06252).",
+            "DOLA (NYU, Yann LeCun's AMI Labs): learns robot actions from unlabelled video by defining an action as the difference between consecutive image embeddings, matching larger baselines with under 7 percent of their parameters and executing generated video plans zero-shot on a real arm (arXiv 2612.06391).",
+            "Energy Minimization Search (UT Dallas, Harvard): trains one fixed energy landscape per task and solves reasoning and planning problems by searching it, letting extra compute buy more refinement with far fewer function evaluations and 33-40 percent fewer parameters than diffusion-based rivals; a NeurIPS 2026 paper (arXiv 2612.07853)."
+          ],
+          "source": "arXiv via alphaXiv, 3-4 Dec; Hugging Face daily papers"
+        }
+      ]
+    }
+  ],
+  "must_reads": [],
+  "must_read_backups": []
+}

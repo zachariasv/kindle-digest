@@ -184,19 +184,6 @@
    "minutes": 28
   },
   {
-   "url": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/",
-   "title": "What defenders need to know about ARTEX, the agentic AI framework threat actors abuse",
-   "source": "Microsoft Threat Intelligence",
-   "why": "Microsoft's threat-intelligence team describes how state hackers and criminal groups are running ARTEX, an openly published multi-agent penetration-testing framework with planner, worker and reporter agents that can sit on models with their safeguards removed. It gives concrete numbers from real campaigns, such as one password-spraying run peaking at 2,900 sign-in attempts a minute and privileged access reached in under three hours. First-hand evidence that offensive AI agents are now routine tools; the narrative reads in about 15-18 minutes, the rest is detection queries.",
-   "who": "",
-   "category": "ai-research",
-   "kind": "fresh",
-   "published": "2026-11-25",
-   "added": "2026-11-29",
-   "impact": 6,
-   "minutes": 20
-  },
-  {
    "url": "https://huggingface.co/blog/training-swarms",
    "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
    "source": "Hugging Face blog",
@@ -325,6 +312,19 @@
    "added": "2026-12-07",
    "impact": 6,
    "minutes": 30
+  },
+  {
+   "url": "https://arcprize.org/blog/arc-prize-2026-results-analysis",
+   "title": "ARC Prize 2026 Results and Analysis",
+   "source": "ARC Prize",
+   "why": "First-hand account of how the ARC-AGI-2 grand prize was finally won: small open models running coding agents on modest GPUs, symbolic emulators and code verification, and why the game-based ARC-AGI-3 still resists. A compact picture of what currently works for abstract reasoning.",
+   "who": "",
+   "category": "ai-research",
+   "kind": "fresh",
+   "published": "2026-12-04",
+   "added": "2026-12-08",
+   "impact": 6,
+   "minutes": 10
   }
  ],
  "history": [
