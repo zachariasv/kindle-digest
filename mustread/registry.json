@@ -325,6 +325,19 @@
    "added": "2026-12-08",
    "impact": 6,
    "minutes": 10
+  },
+  {
+   "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+   "title": "Commitment tuning: Training reasoning models without annotated rationales",
+   "source": "Google Research",
+   "why": "Google's own account of a single loss with one 'commitment' knob that slides between reinforcement learning and supervised training, letting reasoning models learn from bare question-answer pairs where plain GRPO gets stuck at zero, and making training robust to noisy labels. A clean first-hand look at a live question in RL post-training.",
+   "who": "",
+   "category": "ai-research",
+   "kind": "fresh",
+   "published": "2026-12-04",
+   "added": "2026-12-09",
+   "impact": 6,
+   "minutes": 10
   }
  ],
  "history": [
