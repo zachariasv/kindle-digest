@@ -1,0 +1,122 @@
+{
+  "date": "2026-12-10",
+  "title": "Morning Digest, Thursday 10 December 2026",
+  "intro": "The Fed raises rates again and signals more to come, Israel's Knesset votes today on a government that would end Netanyahu's rule, and the Riksdag passes Kristersson's first budget with Sweden Democrat votes.",
+  "sections": [
+    {
+      "heading": "Everyone's talking about",
+      "items": [
+        {
+          "title": "Fed raises rates for the second time this year",
+          "body": "The Federal Reserve lifted its key rate by a quarter point to 4.00-4.25 percent in a unanimous vote, and officials' projections point to at least two more increases in 2027, with inflation not expected back at the 2 percent goal until after 2028. Chair Kevin Warsh brushed off Trump's demand for a large cut and said he had not received the email Trump reportedly sent board members.",
+          "source": "Yahoo Finance, 9 Dec"
+        },
+        {
+          "title": "Ultra-Orthodox party joins Eisenkot, Knesset votes today",
+          "body": "Gadi Eisenkot signed a coalition deal with United Torah Judaism that promises to write both 'service for all' and the status of Torah students into law, a vague compromise on military conscription. He still has only about 54 of 120 seats, so he needs Arab-led parties to abstain or back him; if the confidence vote passes, Netanyahu's caretaker rule ends.",
+          "source": "Al Jazeera, 9 Dec; Washington Post, 9 Dec"
+        },
+        {
+          "title": "Houthi drone hits Riyadh's Kingdom Tower",
+          "body": "At least 13 people were injured early Wednesday when Yemen's Houthis struck one of the Saudi capital's best-known skyscrapers, days after a drone hit the Faisaliah Tower. The Houthi-Saudi war resumed in July after a UN-brokered truce collapsed, and the strikes target the kingdom's image as a safe place to invest.",
+          "source": "TIME, 9 Dec; PBS NewsHour, 6 Dec"
+        },
+        {
+          "title": "House passes a stopgap; the Senate is stuck",
+          "body": "The House voted 344-74 to fund the government until 19 March, but Senate leaders are chasing a larger package that bundles funding with the defence bill and the farm bill, and are still arguing over limits on the Iran war. Money runs out at midnight on Friday; the Pentagon has drafted plans to halt support for Ukraine if the government shuts down.",
+          "source": "CBS News, 9 Dec; Yahoo News/USA Today Network, 8 Dec"
+        }
+      ]
+    },
+    {
+      "heading": "World",
+      "items": [
+        {
+          "title": "Brussels unveils its China trade package",
+          "body": "The Commission proposed DiversifyEU, a fast-track tool for tariffs, quotas and export curbs to cut dependence on 'high-risk' suppliers, plus a 'kill switch' that could bar foreign firms from the single market in cases of serious economic coercion, with a lower threshold than the existing anti-coercion instrument. Connected cars would have to switch to 'flight mode' in sensitive areas. Member states and businesses are already pushing back.",
+          "source": "Euronews, 9 Dec"
+        },
+        {
+          "title": "Iran shuts down for a day over fuel shortages",
+          "body": "The government declared Wednesday a nationwide non-working day to save energy amid war-driven fuel shortages and a flu outbreak, a day after Washington predicted Iran's oil income would fall to zero this month.",
+          "source": "UPI, 9 Dec; SVT Text-TV, 9 Dec"
+        }
+      ]
+    },
+    {
+      "heading": "Sweden",
+      "items": [
+        {
+          "title": "Riksdag passes the 2027 budget, 176-136",
+          "body": "The four-party government's amended transition budget, which largely carries this year's spending forward, passed with the Sweden Democrats and the whole Centre Party group voting yes. Additions include electricity support for households, cheaper farm diesel and money for museums facing closure. It was the minority government's first real test; from 28 December it may also call a snap election.",
+          "source": "Yle, 9 Dec; Altinget, 9 Dec"
+        },
+        {
+          "title": "Energy minister warns of a very hard winter",
+          "body": "Carl-Oskar Bohlin told SVT Aktuellt that electricity prices of 10-12 kronor per kilowatt hour would be unmanageable and that he wants households compensated, possibly with revenue from grid bottlenecks, which an inquiry is examining.",
+          "source": "SVT Aktuellt via Riks, 8 Dec"
+        },
+        {
+          "title": "Deadly violence down by nearly a third since 2022",
+          "body": "The Crime Prevention Council (Brå) says the fall is driven mainly by fewer fatal shootings after the 2022 peak; fraud, by contrast, rose sharply over the past two decades.",
+          "source": "Brå press release, 9 Dec"
+        }
+      ]
+    },
+    {
+      "heading": "Week ahead",
+      "items": [
+        {
+          "title": "Scheduled",
+          "bullets": [
+            "Thursday 10 December: Knesset confidence vote on Eisenkot's government, session from 17:30 Israeli time (16:30 CET); Nobel Prize ceremonies in Stockholm and Oslo; Jensen Huang at a closed House Intelligence Committee hearing; US November inflation figures, 14:30 CET.",
+            "Friday 11 December: US federal funding runs out at midnight; EU environment ministers meet on the car-emissions rules.",
+            "Monday-Tuesday 14-15 December: G20 summit in Miami."
+          ],
+          "source": "Al Jazeera; Nobel Prize Outreach; CNBC; BLS; CBS News; Euronews; Reuters"
+        }
+      ]
+    },
+    {
+      "heading": "Tech and AI",
+      "items": [
+        {
+          "title": "Open-weight Chinese model matches Claude Mythos 5 at hacking networks",
+          "body": "The UK AI Security Institute found Moonshot's Kimi K3.1 Pro performs on a par with Anthropic's June model on three new simulated corporate-network attacks, refusing none of the tasks; each successful attack cost about $42. Because open weights cannot be recalled, AISI says last summer's frontier attack capability is now freely available, and urges organisations to shore up basic security.",
+          "source": "UK AI Security Institute blog, 8 Dec"
+        },
+        {
+          "title": "Anthropic bans using Claude to break encryption",
+          "body": "After its models helped find a flaw in elliptic-curve cryptography, Anthropic now forbids research aimed at breaking widely used encryption, including post-quantum schemes, for all users of its newest models, even vetted security researchers; it concedes some legitimate maths research will be blocked.",
+          "source": "TechCrunch, 8 Dec"
+        },
+        {
+          "title": "OpenAI publishes ChatGPT's energy and water use",
+          "body": "A typical query uses 0.33 watt-hours and almost no data-centre water, but the average is 2.9 watt-hours and about 1 millilitre, because a few long agent jobs dominate; generating the electricity takes another 11 millilitres on average. Training and chip making are excluded, and outside experts call it the most detailed disclosure yet but far from the full footprint.",
+          "source": "OpenAI, 9 Dec; AFP via CP24, 10 Dec"
+        },
+        {
+          "title": "Spotify cuts 400 jobs and concentrates in Stockholm",
+          "body": "The cuts, about 5 percent of staff with up to 250 more roles affected next year, close the Dutch office and trim engineering in Germany, while teams are gathered in Stockholm, London, New York and three other hubs under co-CEOs Alex Norström and Gustav Söderström.",
+          "source": "TechCrunch, 9 Dec"
+        }
+      ]
+    },
+    {
+      "heading": "On the radar",
+      "items": [
+        {
+          "title": "Research pulse",
+          "bullets": [
+            "ECOS (Alibaba, UNSW): a fix for 'exploration collapse' in on-policy self-distillation, where amplified teacher targets make a model's output suddenly short and deterministic; it predicts each target's effect on entropy and reweights only the dangerous ones, lifting worst-seed accuracy on a physics task from 25 to 45 percent at 1.5 percent extra compute (arXiv 2612.09310).",
+            "Armil (INTOSYN, UBC): a model rewrote and sped up the very serving stack it runs on, raising DeepSeek V4.1 Flash's throughput about tenfold over 11 versions, with every upgrade gated by an independent numerical check; without that check, a subtly wrong kernel got locked in for three generations and blocked the correct repair (arXiv 2612.11567).",
+            "ZGCM-1.5-27B (Zhongguancun Academy): a fully open study of deliberately training toward benchmarks on fresh, contamination-screened tasks; a 27B model beats far larger open models on targeted tests, but at the cost of longer reasoning, redundant tool calls and more runs that hit the context limit (arXiv 2612.09708)."
+          ],
+          "source": "arXiv via alphaXiv, 6-7 Dec; Hugging Face daily papers"
+        }
+      ]
+    }
+  ],
+  "must_reads": [],
+  "must_read_backups": []
+}

@@ -2,19 +2,6 @@
  "unfetchable_domains": [],
  "candidates": [
   {
-   "url": "https://www.quantamagazine.org/new-research-tests-whether-ai-models-know-their-own-thoughts-20261104/",
-   "title": "New Research Tests Whether AI Models Know Their Own Thoughts",
-   "source": "Quanta Magazine (Ben Brubaker)",
-   "why": "How researchers test machine introspection by planting a concept directly in a model's internal activity and asking whether it notices. Follows Anthropic's original injection experiment and the follow-ups from UT Austin and NYU that try to separate genuine self-monitoring from the model simply being steered, and explains why detecting that 'something is off' holds up better than naming what was planted.",
-   "who": "",
-   "category": "ai-research",
-   "kind": "evergreen",
-   "published": "2026-11-04",
-   "added": "2026-11-09",
-   "impact": 6,
-   "minutes": 10
-  },
-  {
    "url": "https://epoch.ai/publications/inference-performance-index",
    "title": "Inference Performance Index: changing the way we measure inference capacity",
    "source": "Epoch AI",
@@ -338,6 +325,19 @@
    "added": "2026-12-09",
    "impact": 6,
    "minutes": 10
+  },
+  {
+   "url": "https://soghoian.net/blog/internet-needs-new-locks/",
+   "title": "The Internet Needs New Locks. Don't Let NSA Pick Them",
+   "source": "Christopher Soghoian",
+   "why": "Now that AI models have found weaknesses in deployed elliptic-curve cryptography and the NSA is urging an immediate move to post-quantum algorithms, this essay explains what actually has to be replaced, why the choice of new algorithms is political as well as technical (the Dual_EC backdoor history), and the concrete trade-offs between NSA's picks and more conservative options such as FrodoKEM. The mechanism under this month's AI-and-encryption headlines, with a clear European angle. Topped the Hacker News front page.",
+   "who": "",
+   "category": "blind-spot",
+   "kind": "fresh",
+   "published": "2026-12-09",
+   "added": "2026-12-10",
+   "impact": 7,
+   "minutes": 18
   }
  ],
  "history": [
