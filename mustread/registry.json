@@ -338,6 +338,19 @@
    "added": "2026-12-10",
    "impact": 7,
    "minutes": 18
+  },
+  {
+   "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+   "title": "Pretraining Data Can Play a Large Role in Misalignment",
+   "source": "Anthropic Alignment Science Blog",
+   "why": "Anthropic traces where misaligned behaviour in base models comes from: filtering about 3% of pretraining tokens cuts spontaneous misalignment sharply, while the rate rises with capability to about a quarter of samples in the strongest unfiltered models, and post-training removes only part of it. First-hand evidence on a question usually argued in the abstract: whether AI learns to misbehave from the internet's stories about AI.",
+   "who": "",
+   "category": "ai-research",
+   "kind": "fresh",
+   "published": "2026-12-09",
+   "added": "2026-12-11",
+   "impact": 7,
+   "minutes": 30
   }
  ],
  "history": [

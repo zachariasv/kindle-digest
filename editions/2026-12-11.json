@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-11",
+  "title": "Morning Digest, Friday 11 December 2026",
+  "intro": "Gadi Eisenkot is sworn in as Israel's prime minister, ending the Netanyahu era; Jensen Huang tells Congress that Nvidia chips were diverted to China; and the Senate looks set to avert a shutdown tonight.",
+  "sections": [
+    {
+      "heading": "Everyone's talking about",
+      "items": [
+        {
+          "title": "Eisenkot sworn in; Netanyahu's rule ends",
+          "body": "The Knesset backed Gadi Eisenkot's minority government 58-50, with 12 members abstaining or absent, and he was sworn in on Thursday night with Yair Lapid as foreign minister. His first pledges are a state inquiry into the 7 October attack, repairing ties with Washington and widening military service. Netanyahu, now opposition leader, called the government 'evil and dangerous' and vowed to topple it quickly; most of his bloc walked out before the swearing-in.",
+          "source": "Times of Israel, 10 Dec; AP via GV Wire, 10 Dec"
+        },
+        {
+          "title": "Huang admits 'poor judgment' and says Nvidia chips reached China",
+          "body": "In a closed House Intelligence hearing, the Nvidia chief acknowledged an affair with a former executive of Megaspeed, a one-time customer under US and Singaporean investigation for smuggling, saying it reflected poor judgment about security, and his prepared statement concedes that Nvidia chips 'have been diverted to China'. He promised physical inspections and that Nvidia will keep ownership of chips supplied to regional cloud firms; the committee's top Democrat, Jim Himes, called it a counterintelligence failure.",
+          "source": "Reuters via GV Wire, 10 Dec; Forbes, 10 Dec"
+        },
+        {
+          "title": "Senate set to pass the stopgap tonight",
+          "body": "Majority Leader John Thune scheduled a Friday evening vote on the House bill that funds the government until 19 March, after Democrats blocked a larger package over a ban on using Pentagon money for offensive operations against Iran. Funding runs out at midnight Washington time (06:00 Saturday in Stockholm); Trump says he expects a shutdown to be avoided.",
+          "source": "CBS News, 10 Dec; Yahoo News, 10 Dec"
+        },
+        {
+          "title": "Cyberattacks hit unemployment systems in 17 US states",
+          "body": "Over six days attackers filed claims in the names of dead people and changed claimants' email and bank details, and at least seven states, including Wisconsin, took their benefit portals offline. An official told AP the attacks were AI-assisted, but how AI was used has not been documented and nobody has been identified as responsible.",
+          "source": "AP via WCVB, 9-10 Dec"
+        }
+      ]
+    },
+    {
+      "heading": "World",
+      "items": [
+        {
+          "title": "Trump says the China trade truce will be extended",
+          "body": "The tariff truce expiring on 10 January will be extended, Trump said, without giving a length, ahead of his fourth meeting with Xi Jinping this year at the G20 summit he hosts in Doral, Florida, next week.",
+          "source": "AP via News4Jax, 10 Dec"
+        },
+        {
+          "title": "FBI director made an unannounced trip to Russia",
+          "body": "Attorney General Todd Blanche confirmed that Kash Patel held talks with Russian officials on cybersecurity and counterterrorism; a US government plane stopped in Moscow and St Petersburg. The FBI would say only that he had returned from 'counterpart engagements', and it is unclear whom he met.",
+          "source": "AP via WSB-TV, 9 Dec"
+        }
+      ]
+    },
+    {
+      "heading": "Sweden",
+      "items": [
+        {
+          "title": "Centre Party slides towards the 4 percent threshold",
+          "body": "A Novus poll for TV4 and GP puts the Centre Party at 4.5 percent, down 2.1 points in a month and the only statistically significant change, after its switch from the red-green side to backing Kristersson's government; it won 7 percent in September. Trust in leader Elisabeth Thand Ringqvist has fallen to 10 percent, the lowest of any party leader. The Moderates lead on 25.8 percent, ahead of the Social Democrats on 24.4.",
+          "source": "SVT Text-TV, 8 Dec; TV4, 5 Dec"
+        },
+        {
+          "title": "Unemployment edges down to 6.3 percent",
+          "body": "The Public Employment Service had 337,000 people registered as unemployed at the end of November, against 6.7 percent a year earlier; the regional gap remains wide, from 3.4 percent in Norrbotten to 8.2 percent in Skåne.",
+          "source": "SVT Text-TV, 10 Dec"
+        }
+      ]
+    },
+    {
+      "heading": "Week ahead",
+      "items": [
+        {
+          "title": "Scheduled",
+          "bullets": [
+            "Friday 11 December: Senate vote on the House stopgap in the evening, Washington time; US federal funding runs out at midnight (06:00 Saturday CET).",
+            "Monday-Tuesday 14-15 December: G20 summit in Doral, Florida, where Trump is expected to meet Xi Jinping.",
+            "Wednesday 16 December: Riksbank interest-rate decision and Monetary Policy Report, 09:30, press conference 11:00."
+          ],
+          "source": "CBS News; AP; Riksbank calendar"
+        }
+      ]
+    },
+    {
+      "heading": "Tech and AI",
+      "items": [
+        {
+          "title": "DeepMind maps which enzymes switch proteins on",
+          "body": "AlphaFold Kinome, built on AlphaFold 3, predicts which kinases, the enzymes that relay signals inside cells by tagging proteins with phosphate, act on which targets, with over 150 million predictions across six species now free for non-commercial research. For more than 95 percent of known tagging sites the responsible kinase is unknown; the model typically ranks the true one in its top 12, against 33 for lab screens, which could cut biologists' shortlists by about two-thirds.",
+          "source": "Google DeepMind, 10 Dec"
+        },
+        {
+          "title": "Google releases Gemini Transcribe 1",
+          "body": "The new speech-to-text model handles recordings of up to eight hours in 93 languages, with a streaming version for voice agents; Google cites a 2.2 percent word error rate on Artificial Analysis's benchmark.",
+          "source": "Google Cloud documentation; Google DeepMind, 10 Dec"
+        },
+        {
+          "title": "Exa raises $500 million at a $7 billion valuation",
+          "body": "The startup runs its own web index built for AI agents rather than people, and its valuation has more than tripled in seven months; Menlo Ventures led the round, and customers include AWS, Cognition and Vercel.",
+          "source": "Fortune, 9 Dec"
+        }
+      ]
+    },
+    {
+      "heading": "On the radar",
+      "items": [
+        {
+          "title": "Research pulse",
+          "bullets": [
+            "MiMiMo (Xiaomi, SJTU): the first controlled study of 'looped' layers at 700B parameters, where a 22-layer block runs twice sharing its experts; adding just 0.74 percent more parameters matched a full extra copy of the block (38 percent more), generalised better on repeated fine-tuning data and nearly doubled DeepSWE pass rates with fewer generated tokens (arXiv 2612.13385).",
+            "OpticsLab (BAAI, Renmin): a simulated optics bench with drift, backlash, noise and breakable samples tests whether agents can run real experiments and report honest error bars; the best model, Claude Opus 5.5, passes 55 percent, and models that know the procedure often fail to carry it out (arXiv 2612.13082).",
+            "The Erasure Index (AIRI, Skoltech): measures how fast 'unlearned' facts can be retrained compared with learning new ones; across nine methods and three model families no configuration truly erased facts, and some forgotten answers came back simply when the question was repeated (arXiv 2612.05870)."
+          ],
+          "source": "arXiv via alphaXiv, 3-9 Dec; Hugging Face daily papers"
+        }
+      ]
+    }
+  ],
+  "must_reads": [],
+  "must_read_backups": []
+}
