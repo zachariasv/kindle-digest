@@ -351,6 +351,19 @@
    "added": "2026-12-11",
    "impact": 7,
    "minutes": 30
+  },
+  {
+   "url": "https://epoch.ai/gradient-updates/will-financing-bottleneck-ai-compute",
+   "title": "Will financing bottleneck AI compute? An Anthropic case study",
+   "source": "Epoch AI (Gradient Updates)",
+   "why": "With this week's selloff driven by an AI data-centre developer pausing for lack of funding, this traces line by line how one lab's compute is actually financed: $34.5bn of debt for Google TPU systems split into tranches at different interest rates depending on whether Broadcom backs them, $15bn for five data-centre sites leased via Fluidstack, and why supplier guarantees let institutional investors lend cheaply. It argues money is not the near-term bottleneck, a useful counterweight to the headlines.",
+   "who": "",
+   "category": "ai-economics",
+   "kind": "evergreen",
+   "published": "2026-08-12",
+   "added": "2026-12-12",
+   "impact": 7,
+   "minutes": 12
   }
  ],
  "history": [

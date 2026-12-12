@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-12",
+  "title": "Morning Digest, Saturday 12 December 2026",
+  "intro": "Worries about how AI data centres will be paid for knock tech stocks worldwide; Russian strikes on buses kill 25 in Zaporizhzhia even as Putin agrees to New Year pauses; and OpenAI answers criticism of its last model with GPT-6.3 Astra.",
+  "sections": [
+    {
+      "heading": "Everyone's talking about",
+      "items": [
+        {
+          "title": "AI financing fears hit tech stocks",
+          "body": "Nscale, a Nvidia-backed builder of AI data centres, paused work on its giant West Virginia site while it looks for funding, which revived doubts that the AI build-out can be financed and earn its money back. On Thursday the Nasdaq fell more than 3 percent and Nvidia 5.5 percent, and chip-heavy markets in Seoul, Tokyo and Taipei dropped 3-4 percent; the Nasdaq recovered about 1 percent on Friday but still ended the week down.",
+          "source": "Reuters via Yahoo Finance, 11 Dec; CNBC, 11 Dec"
+        },
+        {
+          "title": "Bus strikes kill 25 as Putin agrees to holiday pauses",
+          "body": "Two Russian strikes on buses in Zaporizhzhia killed 25 civilians, and a car bomb in central Kyiv killed Brigadier General Serhii Sirchenko and three other officers, which Ukraine's security service blamed on Russia. On the same day Trump said Putin had agreed to halt fighting from 31 December to 2 January and from 6 to 8 January; the Kremlin confirmed, and Zelensky backed the plan along with an exchange of 3,404 prisoners.",
+          "source": "AP/Reuters via ABC Australia, 12 Dec"
+        },
+        {
+          "title": "US shutdown averted until March",
+          "body": "The Senate passed the House stopgap 82-14 hours before the midnight deadline, funding most of the government at current levels until 19 March, and sent it to Trump. Thune's broader package, which had bundled the defence policy bill, the farm bill and a renewal of the Section 702 surveillance power, was dropped.",
+          "source": "NPR via WUNC, 11 Dec"
+        }
+      ]
+    },
+    {
+      "heading": "World",
+      "items": [
+        {
+          "title": "EU budget talks pushed into 2027, holding up Ukraine loan",
+          "body": "European Council President António Costa cancelled the budget session of next week's summit after Spain's caretaker prime minister, Pedro Sánchez, said Spanish law bars him from such decisions until his successor takes over; talks resume in late January, and the €45 billion Ukraine loan tied to them is delayed too.",
+          "source": "Euronews, 10 Dec"
+        },
+        {
+          "title": "Trump ties state grants to cybersecurity after AI-assisted attacks",
+          "body": "A presidential memorandum makes some federal grants to states conditional on basic security rules and orders a review of civilian agencies, including whether to take some systems offline, after this week's attacks on unemployment and payroll systems in more than a dozen states. Maryland declared a state of emergency over its outage.",
+          "source": "AP via WDIV, 11 Dec"
+        },
+        {
+          "title": "UN brokers new crossings in divided Cyprus",
+          "body": "Secretary-General António Guterres announced that both sides agreed in New York to open more crossing points; reunification talks last collapsed in 2017, and the north's recent election of a pro-unification leader has revived hopes.",
+          "source": "Taipei Times (agencies), 12 Dec"
+        }
+      ]
+    },
+    {
+      "heading": "Sweden",
+      "items": [
+        {
+          "title": "Bingolotto paid clubs far less than it claimed",
+          "body": "A Dagens Nyheter investigation found that Folkspel, which runs Bingolotto, gave Swedish associations 337 million kronor last season rather than the 422 million it announced, and that about 400 million has gone into the company's own capital since 2018. Its CEO, Bethel Tamirat, called the communication wrong but says the finances are sound.",
+          "source": "DN via TV4, 10-11 Dec"
+        },
+        {
+          "title": "Sture Bergwall has died",
+          "body": "Bergwall confessed, as 'Thomas Quick', to some 30 murders and was convicted of eight before all the verdicts were overturned between 2010 and 2013, Sweden's best-known miscarriage of justice.",
+          "source": "SVT Dalarna, 11 Dec"
+        }
+      ]
+    },
+    {
+      "heading": "Week ahead",
+      "items": [
+        {
+          "title": "Scheduled",
+          "bullets": [
+            "Monday-Tuesday 14-15 December: G20 summit at Trump's Doral resort in Florida, with a Trump-Xi meeting expected as the US-China tariff truce nears its 10 January expiry.",
+            "Wednesday 16 December: Riksbank interest-rate decision and Monetary Policy Report at 09:30, press conference 11:00.",
+            "Wednesday 16 December: EU and India due to sign their free trade agreement in Brussels during Narendra Modi's visit; the EU summit's budget talks have been postponed to January."
+          ],
+          "source": "CBS News; Riksbank calendar; Euronews; Outlook India"
+        }
+      ]
+    },
+    {
+      "heading": "Tech and AI",
+      "items": [
+        {
+          "title": "OpenAI launches GPT-6.3 Astra",
+          "body": "The new flagship processes audio and video directly rather than through transcripts and stills, and a 'Persistent mode' in Codex and the API lets it work on a task for 24 hours or more; on Terminal-Bench 4.1 OpenAI reports 67.3 percent at $4.40 a task against 65.8 percent at about $50 for Claude Fable 5.2. Prices are unchanged and usage limits tripled after complaints about GPT-6.2, and Altman said it is 'not in any way' a self-improving model.",
+          "source": "Fortune, 11 Dec; VentureBeat, 11 Dec"
+        },
+        {
+          "title": "Time names Dario Amodei Person of the Year",
+          "body": "The magazine chose Anthropic's co-founder and chief executive for 2026, a year after it named the 'architects of AI' as a group.",
+          "source": "Washington Post, 10 Dec"
+        },
+        {
+          "title": "Cryptographers ask OpenAI and Anthropic for access",
+          "body": "More than 100 researchers, including Turing Award winner Martin Hellman and AES designers Vincent Rijmen and Joan Daemen, signed an open letter asking the two labs to give the field controlled access to their strongest models, arguing that the new limits on AI-driven code-breaking research handicap defenders more than attackers.",
+          "source": "The Register, 11 Dec"
+        },
+        {
+          "title": "DeepMind models ease power-grid congestion",
+          "body": "CANOS-PST and CANOS-Switch suggest how to reroute power around overloaded lines by adjusting transformers and substation switches, cutting overloads by 31 and 21 percent in simulations and running 100-1,000 times faster than standard optimisers; congestion cost US consumers over $17 billion in 2025.",
+          "source": "Google DeepMind, 11 Dec"
+        }
+      ]
+    },
+    {
+      "heading": "On the radar",
+      "items": [
+        {
+          "title": "Research pulse",
+          "bullets": [
+            "Mini-Frontier-Lab (Meta FAIR, with Berkeley, Princeton, Stanford): 29 open-ended tasks on an 8-GPU node, from pretraining to RLHF, test whether agents can do frontier-lab research; across eight top agents the best, Claude Fable 5.2, reached the expert bar in just 3.4 percent of trials, a concrete measure of how far automated AI research still has to go (arXiv 2612.17333).",
+            "Live imitation (Stanford, Chelsea Finn's lab): training a robot policy from scratch while a human corrects it, with new weights deployed mid-task, taught nine two-armed tasks such as pouring wine to 88-100 percent success within 17-40 minutes of power-on, beating methods that rely on hours of offline demonstrations (arXiv 2612.16126).",
+            "Code as Pixels (Brown, USC and others): a coding agent pauses an image model mid-generation, edits the rough image with Python and lets diffusion finish only the changed region, giving frozen open models exact text and object counts and drift-free multi-turn editing; it tops open-source results on six of seven benchmarks (arXiv 2612.17346)."
+          ],
+          "source": "arXiv via alphaXiv, 10-11 Dec; Hugging Face daily papers"
+        }
+      ]
+    }
+  ],
+  "must_reads": [],
+  "must_read_backups": []
+}
