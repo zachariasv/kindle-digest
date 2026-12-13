@@ -2,32 +2,6 @@
  "unfetchable_domains": [],
  "candidates": [
   {
-   "url": "https://epoch.ai/publications/inference-performance-index",
-   "title": "Inference Performance Index: changing the way we measure inference capacity",
-   "source": "Epoch AI",
-   "why": "Epoch's new yardstick for how many AI agents a chip can actually serve, and why raw computing power badly misleads: a GB300 has only about 2.5 times an H100's arithmetic speed but roughly 25 times its capacity on agent workloads, because serving long-context agents is limited by memory and by how fast chips can talk to each other, not by arithmetic. It explains why rack-scale systems linking 72 GPUs beat eight-GPU servers by about 1.9 times, and gives a common unit (GB300-equivalents) for comparing fleets. Useful background for every data-centre and chip-export headline.",
-   "who": "",
-   "category": "ai-economics",
-   "kind": "evergreen",
-   "published": "2026-11-09",
-   "added": "2026-11-12",
-   "impact": 7,
-   "minutes": 11
-  },
-  {
-   "url": "https://www.anthropic.com/research/teaching-ai-to-build-scientific-models",
-   "title": "Teaching AI to build scientific models",
-   "source": "Anthropic (guest essay by ELLIS Institute Tübingen and University of Tübingen researchers)",
-   "why": "Using the 1951 Hodgkin-Huxley nerve model as a running example, three Tübingen scientists split scientific modelling into building, constraining and interpreting a model, and show what AI already does at each step: simulation-based inference that returns every parameter setting consistent with the data, and agents that propose whole families of candidate models rather than one answer. Honest that AI has mostly rediscovered known models so far; a clear map of where 'AI scientist' claims are real.",
-   "who": "",
-   "category": "ai-research",
-   "kind": "evergreen",
-   "published": "2026-11-06",
-   "added": "2026-11-12",
-   "impact": 6,
-   "minutes": 18
-  },
-  {
    "url": "https://www.quantamagazine.org/the-evolving-story-of-how-chemistry-became-biology-20261112/",
    "title": "The Evolving Story of How Chemistry Became Biology",
    "source": "Quanta Magazine (Yasemin Saplakoglu)",
@@ -364,6 +338,32 @@
    "added": "2026-12-12",
    "impact": 7,
    "minutes": 12
+  },
+  {
+   "url": "https://quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209",
+   "title": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem",
+   "source": "Quanta Magazine (Charlie Wood)",
+   "why": "Two groups, one using an internal OpenAI model and one (Ethan Sussman with Anthropic's Levent Alpöge) using Claude, rigorously built the Yang-Mills field at short distances, half of a Millennium Prize problem that underpins the Standard Model. The piece explains what 'constructing' a quantum field means, why the long-distance part and the mass gap remain open, and how physicists such as Martin Hairer are now trying to turn machine-written Lean proofs into something humans understand. The clearest account yet of AI changing what's possible in mathematical physics, with sceptical voices included.",
+   "who": "",
+   "category": "science",
+   "kind": "fresh",
+   "published": "2026-12-09",
+   "added": "2026-12-13",
+   "impact": 8,
+   "minutes": 18
+  },
+  {
+   "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+   "title": "How Diplomats See the World",
+   "source": "Asterisk Magazine (Abi Olvera)",
+   "why": "A former US diplomat explains how the Foreign Service works as a distributed fact-checking system: merit exams, rotations and multi-office review that produce dull but accurate models of the world, and where it fails (the 2002 Iraq WMD assessment, where only State's intelligence bureau dissented). A useful lens for reading diplomatic news; it climbed to second place on Hacker News this weekend.",
+   "who": "",
+   "category": "blind-spot",
+   "kind": "evergreen",
+   "published": "2026-08-01",
+   "added": "2026-12-13",
+   "impact": 6,
+   "minutes": 14
   }
  ],
  "history": [
@@ -536,6 +536,14 @@
    "title": "Claude Fable 5.2 solves two open problems in the physics of black holes",
    "category": "ai-research",
    "minutes": 25
+  },
+  {
+   "date": "2026-12-13",
+   "url": "https://ar5iv.labs.arxiv.org/html/1603.04246",
+   "title": "The sphere packing problem in dimension 8",
+   "category": "classic",
+   "minutes": 30,
+   "field": "science"
   }
  ]
 }

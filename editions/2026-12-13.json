@@ -1,0 +1,144 @@
+{
+  "date": "2026-12-13",
+  "title": "Morning Digest, Sunday 13 December 2026",
+  "intro": "OpenAI posts claimed proofs of the abc conjecture and the extended Riemann hypothesis; a blast at a Serbian explosives plant kills 11 and injures over 1,700; Belgium's government falls; and Washington is reported to be offering Cuba's leaders exile under threat of force.",
+  "sections": [
+    {
+      "heading": "Everyone's talking about",
+      "items": [
+        {
+          "title": "OpenAI claims proofs of the abc conjecture and the extended Riemann hypothesis",
+          "body": "OpenAI added twelve machine-written manuscripts to its public maths repository, claiming among others the abc conjecture, the Riemann hypothesis for the zeta functions of every number field (which includes the classical case) and Schanuel's conjecture on transcendental numbers; Lean formalisations accompany some of the statements. OpenAI calls the papers 'raw research data' from an unreleased model, warns unformalised results may contain errors, and notes that Anthropic's Levent Alpöge announced Claude-assisted results on several of the same problems on 7 December. Outside experts have not yet vetted the new proofs.",
+          "source": "OpenAI, openai/math repository, 12 Dec; Quanta Magazine, 11 Dec"
+        },
+        {
+          "title": "Explosion at Serbian explosives plant kills 11",
+          "body": "A blast in a drying unit at the state-owned Prva Iskra plant in Baric, about 20 km from Belgrade, set off a chain of explosions early on Saturday, killing 11 people including a firefighter; more than 1,700 sought treatment and nearby homes were evacuated. The defence minister said sabotage cannot be ruled out, drinking water was declared unsafe, and Serbia has begun three days of mourning.",
+          "source": "Reuters via ABC Australia, 13 Dec"
+        },
+        {
+          "title": "Belgium's government collapses over the budget",
+          "body": "King Philippe accepted Prime Minister Bart De Wever's resignation after his five-party coalition again failed to agree how to cut €10 billion from the deficit by 2029, which runs above 5 percent of GDP; the government stays on as caretaker and it is unclear whether new elections will follow.",
+          "source": "Euronews, 12 Dec; AFP via Al Jazeera, 12 Dec"
+        },
+        {
+          "title": "US reportedly offers Cuba's leaders exile or invasion",
+          "body": "The New York Times reports that at least three Cuban leaders, including President Díaz-Canel and Raúl Castro, were offered exile in Turkey, and The Atlantic that plans for military action await sign-off from Trump and Rubio, possibly this month. Havana's deputy foreign minister called the reports 'fables'; Washington has not commented on the record.",
+          "source": "AFP via Taipei Times, 13 Dec (citing NYT and The Atlantic)"
+        }
+      ]
+    },
+    {
+      "heading": "World",
+      "items": [
+        {
+          "title": "Puigdemont returns to Spain after nine years",
+          "body": "The former Catalan leader flew into Barcelona after the Supreme Court applied the amnesty law to his last case, was cheered in the regional parliament and promised to revive the push for independence, with a new strategy due on 17 December; support for independence has fallen to about 43 percent.",
+          "source": "Reuters via TimesLIVE, 12 Dec"
+        },
+        {
+          "title": "Germans rally for a court test of an AfD ban",
+          "body": "Protests were held in more than 40 cities after the AfD won its first state premiership, demanding that the Constitutional Court examine whether the party can be banned; police counted about 28,000 in Hamburg.",
+          "source": "Euronews, 12 Dec"
+        }
+      ]
+    },
+    {
+      "heading": "Sweden",
+      "items": [
+        {
+          "title": "Hackers take data on millions of Bokus customers",
+          "body": "Bokusgruppen says intruders were in its systems on 8-9 December and accessed about 2.1 million Bokus email addresses, e-book purchase records for some 470,000 of them, and a few hundred personal identity numbers across Bokus and Akademibokhandeln.",
+          "source": "TT via TV4, 12 Dec"
+        }
+      ]
+    },
+    {
+      "heading": "Week ahead",
+      "items": [
+        {
+          "title": "Scheduled",
+          "bullets": [
+            "Monday-Tuesday 14-15 December: G20 summit at Trump's Doral resort in Florida; Trump says Putin will take part by video, and a Trump-Xi meeting is expected as the US-China tariff truce nears its 10 January expiry.",
+            "Wednesday 16 December: Riksbank interest-rate decision and Monetary Policy Report at 09:30, press conference 11:00.",
+            "Wednesday 16 December: the EU and India are due to sign their free trade agreement in Brussels during Narendra Modi's visit.",
+            "Thursday 17 December: Puigdemont presents his new strategy for Catalan independence.",
+            "Later in the week: EU leaders' summit in Brussels, with the budget session postponed to late January."
+          ],
+          "source": "CBS News; Bloomberg, 13 Dec; Riksbank calendar; Outlook India; Reuters; Euronews"
+        }
+      ]
+    },
+    {
+      "heading": "Week in review",
+      "items": [
+        {
+          "title": "Machine-made mathematics outran its checkers",
+          "body": "In one week the Clay Institute said it will not pay out for Alpöge's Claude-made Riemann proof until humans understand it, Tencent claimed 65 open problems, Alpöge announced abc, and OpenAI answered with twelve papers of its own. The same capability has turned into security policy: Anthropic banned codebreaking research on its newest models and the NSA weighed formal curbs, while leading cryptographers asked the labs for more access, not less."
+        },
+        {
+          "title": "Israel changed government",
+          "body": "Gadi Eisenkot went from a last-minute minority coalition on Sunday, through a conscription compromise with the ultra-Orthodox, to a 58-50 confidence vote on Thursday that ended Netanyahu's rule. His first promises are a state inquiry into 7 October and repairing ties with Washington."
+        },
+        {
+          "title": "Europe's centre is under strain",
+          "body": "The AfD took its first state premiership and drew mass counter-protests, Spain's caretaker status pushed the EU budget talks and a Ukraine loan into 2027, and Belgium's coalition fell over spending cuts. Each makes Brussels slower just as it faces a G20 dominated by Trump, talks on a Russia-Ukraine holiday truce and a trade fight with China."
+        }
+      ]
+    },
+    {
+      "heading": "Tech and AI",
+      "items": [
+        {
+          "title": "Huawei says it shipped over a million Ascend AI chips",
+          "body": "The company says 2026 shipments of its Ascend accelerators, China's main domestic alternative to Nvidia, passed one million and beat expectations, days after Jensen Huang conceded that Nvidia chips had been diverted to China.",
+          "source": "Bloomberg, 12 Dec (headline)"
+        },
+        {
+          "title": "Anthropic's president defends export controls despite Nvidia's $10 billion stake",
+          "body": "Daniela Amodei told The Atlantic that Anthropic still backs limits on chip sales to China, even though Nvidia bought $10 billion of its shares at the IPO and it has committed $30 billion to Azure capacity built on Nvidia hardware.",
+          "source": "Fortune, 12 Dec"
+        }
+      ]
+    },
+    {
+      "heading": "On the radar",
+      "items": [
+        {
+          "title": "Research pulse",
+          "bullets": [
+            "PhysHow (Stanford, MIT, Johns Hopkins): a coding agent turns written how-to guides into checkable robot simulations, giving physical tasks the 'run the tests' signal that made coding agents improve so fast; frontier agentic policies succeed on at most 28.9 percent of its 500 environments, and practising in them lifted success on unseen tasks from 25 to 37.5 percent (arXiv 2612.17324).",
+            "Frame Attention (MIT, NVIDIA): video diffusion models attend to each frame in a head-specific spatial pattern that barely changes, so most attention can be rebuilt from templates calibrated offline; with exact attention on about 10 percent of blocks it runs 5.3 times faster than FlashAttention, holds quality, and scales to a 33-billion-parameter model (arXiv 2612.16349).",
+            "PyRUA-Coder 1.0 (Peking University, NVIDIA): an open 27B robot agent that acts by writing annotated code rather than reasoning in text, trained only in simulation, uses 18-45 times fewer tokens than a comparable reasoning agent and reaches 57.1 percent on the unseen RoboTwin 2.0 benchmark, 3.8 times the best vision-language-action model tested (arXiv 2612.17172)."
+          ],
+          "source": "arXiv via alphaXiv, 10 Dec"
+        }
+      ]
+    }
+  ],
+  "must_reads": [
+    {
+      "title": "The sphere packing problem in dimension 8",
+      "source": "Maryna Viazovska, 2016",
+      "url": "https://ar5iv.labs.arxiv.org/html/1603.04246",
+      "why": "A short, beautiful proof using modular forms that won a Fields Medal.",
+      "who": ""
+    }
+  ],
+  "must_read_backups": [
+    {
+      "title": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem",
+      "source": "Quanta Magazine (Charlie Wood)",
+      "url": "https://quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209",
+      "why": "Two groups, one using an internal OpenAI model and one (Ethan Sussman with Anthropic's Levent Alpöge) using Claude, rigorously built the Yang-Mills field at short distances, half of a Millennium Prize problem that underpins the Standard Model. The piece explains what 'constructing' a quantum field means, why the long-distance part and the mass gap remain open, and how physicists such as Martin Hairer are now trying to turn machine-written Lean proofs into something humans understand. The clearest account yet of AI changing what's possible in mathematical physics, with sceptical voices included.",
+      "who": ""
+    },
+    {
+      "title": "Dismantling China's Supply-Chain Weapon",
+      "source": "Council on Foreign Relations (Joris Teer, EUISS)",
+      "url": "https://www.cfr.org/reports/dismantling-chinas-supply-chain-weapon",
+      "why": "How China's export controls on rare earths and other critical materials actually work as a weapon: licence procedures used to gather intelligence and extract concessions, why the Busan truce only postponed the harshest rules, what a full magnet cut-off would cost the US and Europe, and why subsidies alone fail without demand-side protection such as tariffs, procurement rules and price floors. The mechanics under the 'reduce dependence on China' slogan, timely with China's suspension now running to January, a US-led AI supply-chain pact that Sweden is about to join, and Thursday's Trump-Xi-Putin meeting.",
+      "who": ""
+    }
+  ]
+}
