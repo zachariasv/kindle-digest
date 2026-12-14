@@ -2,19 +2,6 @@
  "unfetchable_domains": [],
  "candidates": [
   {
-   "url": "https://www.quantamagazine.org/the-evolving-story-of-how-chemistry-became-biology-20261112/",
-   "title": "The Evolving Story of How Chemistry Became Biology",
-   "source": "Quanta Magazine (Yasemin Saplakoglu)",
-   "why": "The capstone of Quanta's origins-of-life week: how the field moved past decades of rival 'RNA first' versus 'metabolism first' camps to asking how a messy chemical mix became a stable, evolving system, why the period before the last universal common ancestor matters most, and what a 2026 synthetic cell that grew and divided does and does not show. A clear map of one of science's biggest open questions.",
-   "who": "",
-   "category": "science",
-   "kind": "evergreen",
-   "published": "2026-11-12",
-   "added": "2026-11-13",
-   "impact": 6,
-   "minutes": 24
-  },
-  {
    "url": "https://alignment.anthropic.com/2026/homeopathic-learning/",
    "title": "Diluting Poisoned Fine-Tuning Data Can Strengthen Its Effect",
    "source": "Anthropic Alignment Science Blog (Clarke, Dubiński, Chua, Schrodi, Evans, Cloud)",
@@ -364,6 +351,32 @@
    "added": "2026-12-13",
    "impact": 6,
    "minutes": 14
+  },
+  {
+   "url": "https://anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+   "title": "A new dwarf planet, hidden in public data",
+   "source": "Anthropic",
+   "why": "First-hand account of Claude finding a 700-900 km object beyond Neptune in archival TESS images: it wrote its own 'shift and stack' search (adding up thousands of images along guessed orbits so a faint moving body adds up while stars are subtracted), spent most of its effort removing starlight, then recovered the object in ZTF and Pan-STARRS data. A Subaru image confirmed the predicted position, and an MIT team had independently found the same body, so the two combined orbits. A concrete picture of AI doing observational science end to end, with the verification steps shown.",
+   "who": "",
+   "category": "ai-research",
+   "kind": "fresh",
+   "published": "2026-12-08",
+   "added": "2026-12-14",
+   "impact": 7,
+   "minutes": 11
+  },
+  {
+   "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
+   "title": "Understanding the acceleration in AI capabilities",
+   "source": "Anthropic Economics (Charles I. Jones, Benjamin F. Jones, Anton Korinek and others)",
+   "why": "Leading growth economists model whether AI that helps build its successors outruns the fact that new ideas get harder to find, with 'weak links' such as research taste as a brake. Across 219 scenarios fitted to past data, most put capabilities far beyond today's frontier by end-2028, and the authors judge a better-than-even chance of AI vastly exceeding the best humans at most cognitive tasks by then. Short, but the clearest economic framing of recursive self-improvement, from the people who wrote the idea-production models.",
+   "who": "",
+   "category": "ai-economics",
+   "kind": "fresh",
+   "published": "2026-12-10",
+   "added": "2026-12-14",
+   "impact": 6,
+   "minutes": 7
   }
  ],
  "history": [

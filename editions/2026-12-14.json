@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-14",
+  "title": "Morning Digest, Monday 14 December 2026",
+  "intro": "Trump opens the G20 at his Doral resort with Putin joining by video; Iran says five tankers struck mines in the Strait of Hormuz; Israel's new prime minister heads to Mar-a-Lago; and Pope Leo names his first cardinals.",
+  "sections": [
+    {
+      "heading": "Everyone's talking about",
+      "items": [
+        {
+          "title": "G20 leaders meet at Trump's Doral resort",
+          "body": "The two-day summit outside Miami opens today with a stripped-back agenda of trade, energy and growth; Putin will join by video while Lavrov leads Russia's delegation, Ukraine was not invited, and Trump left out member South Africa while bringing in Poland and 15 guest countries. The main event is expected to be a fourth Trump-Xi meeting this year, with the US-China tariff truce expiring on 10 January.",
+          "source": "AFP via Malay Mail, 12 Dec; dpa, 13 Dec"
+        },
+        {
+          "title": "Iran says five tankers hit mines in the Strait of Hormuz",
+          "body": "The Revolutionary Guards navy said five tankers struck naval mines and caught fire on Sunday, some while escorted by US aircraft, and warned ships using routes Iran has not approved; Reuters could not verify the claims. The strait carries about a fifth of the world's oil, and the US is enforcing a naval blockade of Iranian ports during a pause in major fighting.",
+          "source": "Reuters via gCaptain, 13 Dec"
+        },
+        {
+          "title": "Eisenkot to meet Trump and order a 7 October inquiry",
+          "body": "Israel's new prime minister will visit Mar-a-Lago in the week of 20 December to discuss Iran and Gaza, and says his government will set up an inquiry into the security failures before the Hamas attack, an investigation Netanyahu resisted for three years.",
+          "source": "AP, 13 Dec"
+        },
+        {
+          "title": "Pope Leo names his first cardinals",
+          "body": "The seven, to be created on 22 February, include the archbishops of New York, Paris, Westminster and Zagreb and churchmen from Angola and Ethiopia. Afterwards 122 of the College's 246 members will be young enough to vote in a conclave, so Leo begins shaping who picks his successor.",
+          "source": "Vatican News, 13 Dec; AP, 13 Dec"
+        }
+      ]
+    },
+    {
+      "heading": "World",
+      "items": [
+        {
+          "title": "Saudi Arabia and the Houthis trade strikes",
+          "body": "Houthi officials say a strike they blame on Saudi Arabia killed at least nine people in Yemen, six of them children, after the group claimed drone attacks on Riyadh, Jeddah and a key Saudi pipeline; the Saudi-led coalition says it shot down a drone over Riyadh.",
+          "source": "AP, 13 Dec; Khaleej Times live updates, 13 Dec"
+        },
+        {
+          "title": "Congress may take up a 10 percent cap on credit-card interest",
+          "body": "Trump backs the proposal, which would cut the ceiling far below today's median card rate of about 22.8 percent.",
+          "source": "AP, 13 Dec"
+        }
+      ]
+    },
+    {
+      "heading": "Sweden",
+      "items": [
+        {
+          "title": "Pressure mounts for electricity aid before Christmas",
+          "body": "Social Democrat leader Magdalena Andersson has given Prime Minister Kristersson until Friday to present a crisis package against record power prices in southern Sweden, and the Confederation of Swedish Enterprise wants the congestion revenue Svenska kraftnät collects when prices differ between Sweden's price zones paid out to hard-hit firms. Relief may come when the Ringhals 4 reactor restarts.",
+          "source": "SVT, 11-12 Dec"
+        },
+        {
+          "title": "Foreign Minister Busch criticises Säpo after break-in",
+          "body": "Ebba Busch says the security service's new protection measures, ordered after a man got into her home despite her bodyguards, are excessive, unsupported by the threat assessment and make her children feel less safe.",
+          "source": "TV4, 11 Dec; SVT, 11 Dec"
+        }
+      ]
+    },
+    {
+      "heading": "Week ahead",
+      "items": [
+        {
+          "title": "Scheduled",
+          "bullets": [
+            "Monday-Tuesday 14-15 December: G20 summit at Trump National Doral, with a Trump-Xi meeting expected.",
+            "Wednesday 16 December: Riksbank interest-rate decision and Monetary Policy Report at 09:30, press conference at 11:00.",
+            "Wednesday 16 December: a one-day EU leaders' meeting in Brussels, with a dinner for Narendra Modi and decisions on ECB appointments; the EU and India are due to sign their free trade agreement. The 17-18 December summit is cancelled and budget talks move to late January.",
+            "Thursday 17 December: Carles Puigdemont presents his new strategy for Catalan independence.",
+            "Friday 18 December: Andersson's deadline for a government crisis package on electricity prices.",
+            "Week of 20 December: Eisenkot meets Trump at Mar-a-Lago."
+          ],
+          "source": "AFP; Riksbank calendar; European Pravda, 10 Dec; Reuters; SVT; AP"
+        }
+      ]
+    },
+    {
+      "heading": "Tech and AI",
+      "items": [
+        {
+          "title": "Anthropic's economists see superhuman AI as more likely than not by 2028",
+          "body": "A model by Charles Jones, Anton Korinek and colleagues weighs AI helping to build its successors against ideas getting harder to find; most of 219 scenarios consistent with past data show capabilities roughly doubling their recent pace through 2028. The authors judge a better-than-even chance that, without deliberate pacing, AI will far exceed the best humans at most cognitive tasks by end-2028.",
+          "source": "Anthropic, 10 Dec"
+        },
+        {
+          "title": "OpenAI postpones unveiling its Jony Ive device to 2027",
+          "body": "The company had planned a preview this year even though sales were never due before 2027; Fortune notes the design has been settled for months, and the delay comes amid a trade-secrets lawsuit with Apple.",
+          "source": "Fortune via PYMNTS, 13 Dec"
+        },
+        {
+          "title": "Microsoft's president urges Congress to speed up AI rules",
+          "body": "Brad Smith called on lawmakers to move faster on AI legislation, a contrast with the White House's opposition to binding rules that is expected to surface at the G20.",
+          "source": "Bloomberg, 13 Dec (headline)"
+        }
+      ]
+    },
+    {
+      "heading": "On the radar",
+      "items": [
+        {
+          "title": "Research pulse",
+          "bullets": [
+            "Mini-Frontier-Lab (Meta FAIR with Stanford, Berkeley, Princeton): 29 open-ended tasks on a real 8-GPU training stack, chained so an agent can be asked to take a model from random weights through pretraining, SFT, RL and RLHF; the best of eight frontier agents (Claude Fable 5.2) reaches the human-expert bar in only 3.4 percent of tries, a concrete measure of how far automated AI research still is (arXiv 2612.17333).",
+            "Live imitation (Stanford, Chelsea Finn's group): a robot learns from a human's corrections while it trains, updating its weights constantly and using the newest ones even mid-task, starting from scratch with no demonstrations; it reaches 88-100 percent success on seven of nine two-armed tasks within 17-40 minutes of power-on, beating far more complex methods (arXiv 2612.16126).",
+            "Code as Pixels (USC, Brown, Rice, Cornell, Toyota Research): partway through generating an image, a coding agent edits a decoded preview in plain Python (fixing text, counts and layout) and the frozen diffusion model finishes from the edited version; with no training, open image models steered this way draw level with Google's Nano Banana 3 on the GEditBench v2 editing ranking (arXiv 2612.17346)."
+          ],
+          "source": "arXiv via alphaXiv, 10-11 Dec"
+        }
+      ]
+    }
+  ],
+  "must_reads": [],
+  "must_read_backups": []
+}
