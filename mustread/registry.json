@@ -364,32 +364,6 @@
    "minutes": 15,
    "who": "",
    "added": "2026-12-15"
-  },
-  {
-   "url": "https://www.lighthousereports.com/investigation/hidden-exploits/",
-   "title": "Hidden Exploits",
-   "source": "Lighthouse Reports (with Amnesty Security Lab, Haaretz, Mother Jones and Inside Story)",
-   "why": "Who actually supplies the break-in code behind commercial spyware? This investigation traces the zero-day exploits in Intellexa's Predator, the spyware at the centre of Greece's wiretapping scandal, to Kryptos Logic, a US cybersecurity firm, and shows how exploit suppliers have escaped the scrutiny and sanctions aimed at spyware makers. Kryptos Logic disputes the findings. A rare look at the hidden supply chain beneath surveillance in democracies.",
-   "category": "investigation",
-   "kind": "fresh",
-   "published": "2026-12-14",
-   "impact": 7,
-   "minutes": 18,
-   "who": "",
-   "added": "2026-12-15"
-  },
-  {
-   "url": "https://anthropic.com/research/social-science-rct",
-   "title": "Can coding agents accelerate social science?",
-   "source": "Anthropic Economics (Thomas Lyttelton, Maxim Massenkoff, Nathan Wilmers)",
-   "why": "A randomised trial, not a survey: 400 of 960 social scientists got two months of free Claude Code. They started 14 percent more empirical projects than the control group but did not submit or post significantly more papers, and graders saw no change in quality. A sober, first-hand measurement of the gap between AI speeding up tasks and AI speeding up research.",
-   "category": "ai-research",
-   "kind": "fresh",
-   "published": "2026-12-07",
-   "impact": 6,
-   "minutes": 15,
-   "who": "",
-   "added": "2026-12-15"
   }
  ],
  "history": [
