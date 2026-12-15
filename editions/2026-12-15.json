@@ -1,0 +1,144 @@
+{
+  "date": "2026-12-15",
+  "title": "Morning Digest, Tuesday 15 December 2026",
+  "intro": "Putin tells the G20 he did not invade Ukraine while Trump announces a Christmas truce; hackers armed with an AI tool break into US government servers; an earthquake kills at least 62 in north-west China; and Anthropic says it might not catch its strongest model going rogue.",
+  "sections": [
+    {
+      "heading": "Everyone's talking about",
+      "items": [
+        {
+          "title": "Putin defends the war at the G20 as Trump announces a Christmas truce",
+          "body": "Speaking by video, Putin denied that Russia invaded Ukraine and said Kyiv must first 'confirm its legitimacy' before any peace deal, drawing rebukes from Burnham, Merz, Meloni and von der Leyen. Trump said both sides will also stop fighting on 24-26 December, on top of the New Year and Orthodox Christmas pauses agreed on Friday, and swap 1,702 prisoners each; Zelensky had not publicly confirmed the new dates.",
+          "source": "AP, 14 Dec; ABC News, 14 Dec; Kyiv Independent, 14 Dec"
+        },
+        {
+          "title": "Trump threatens a new offensive against Iran",
+          "body": "He said the US could go on the 'offensive' to 'finish it all up', though he announced no plan to resume strikes, and that he would veto a defence bill that limits military action. The US military also rejected Iran's claim, reported here yesterday, that tankers had hit mines in the Strait of Hormuz, saying the shipping lanes are clear.",
+          "source": "CNBC, 13-14 Dec; Al Arabiya, 14 Dec"
+        },
+        {
+          "title": "AI-driven hackers break into US government servers",
+          "body": "Attackers used an AI-powered tool called Artex to exploit a flaw in Microsoft's web server software within hours of its disclosure on 8 December, reaching more than 80 government servers in about 13 hours, according to security firms. Reuters found NASA and the Energy Department among the breached domains; the attackers are unidentified, though their notes were in Chinese.",
+          "source": "TechCrunch, 14 Dec; AP, 14 Dec; Reuters, 14 Dec"
+        },
+        {
+          "title": "Earthquake kills at least 62 in north-west China",
+          "body": "The shallow quake, magnitude 5.8 according to state media, struck Huining County in Gansu before dawn on Monday, injuring more than 100 people; dozens were believed trapped under collapsed buildings in freezing weather.",
+          "source": "CBS News, 14 Dec"
+        },
+        {
+          "title": "US and India sign a trade deal",
+          "body": "US tariffs on Indian goods fall to 18 percent, from 50 percent last year, and India is to buy $500 billion of American goods over five years, a figure economists doubt. The full text is unpublished and India must still complete its legal procedures.",
+          "source": "Al Jazeera, 14 Dec; Reuters, 14 Dec"
+        }
+      ]
+    },
+    {
+      "heading": "World",
+      "items": [
+        {
+          "title": "Israel's cabinet approves the 7 October inquiry",
+          "body": "The vote was unanimous. The president of the Supreme Court, not politicians, will appoint the five members, who will also examine the Gaza war and report within two years; Netanyahu called it a 'political whitewash committee'.",
+          "source": "AFP, 14 Dec; The Jewish Chronicle, 14 Dec"
+        },
+        {
+          "title": "EU countries agree a 22nd sanctions package against Russia",
+          "body": "Diplomats say it bars Russians who have fought in Ukraine from entering the EU and stops athletes and artists from representing the Russian state there. Formal adoption is expected this week.",
+          "source": "Reuters, 14 Dec"
+        }
+      ]
+    },
+    {
+      "heading": "Sweden",
+      "items": [
+        {
+          "title": "Andersson reported likely to step down as Social Democrat leader",
+          "body": "Party sources tell SvD that Magdalena Andersson will probably leave within six months. No successor is obvious, and the party may keep her for now in case Kristersson's government falls and triggers an early election.",
+          "source": "SvD via TV4, 11 Dec; SVT, 11 Dec"
+        },
+        {
+          "title": "Ringhals 4 restarts at only half power",
+          "body": "A steam leak at a turbine means full output will not return before 18 December at the earliest. Energy Minister Carl-Oskar Bohlin wants to scrap the automatic rise in electricity tax at New Year, but that is worth only 0.2 öre per kWh and he promised no actual cut.",
+          "source": "TT via Ny Teknik, 14 Dec; SVT Agenda via Placera, 14 Dec"
+        },
+        {
+          "title": "Grid operator halts new connections for large power users",
+          "body": "Svenska kraftnät will approve no new connections of 50 megawatts or more until 30 June 2027, after a rush of applications from AI data centres, which account for over 8,000 of the 26,700 megawatts in the queue. Projects that bring matching new power generation can be exempted.",
+          "source": "Energi, 3 Dec; DN via Placera, 14 Dec"
+        }
+      ]
+    },
+    {
+      "heading": "Stockholm VC",
+      "items": [
+        {
+          "title": "Rounds",
+          "bullets": [
+            "Encore (André Eriksson): a cloud platform that lets AI coding agents build, test and deploy software inside a company's own cloud account. €6 million seed extension, €10 million raised in total. Led by DIG Ventures, with Crane Venture Partners, Alliance Venture Capital, Third Kind VC and Acequia Capital."
+          ],
+          "source": "Encore press release, 9 Dec"
+        }
+      ]
+    },
+    {
+      "heading": "Week ahead",
+      "items": [
+        {
+          "title": "Scheduled",
+          "bullets": [
+            "Tuesday 15 December: the G20's final day, with AI on the agenda, then a Trump-Xi dinner in the evening (US time); no announcements are expected.",
+            "Tuesday 15 December: trial opens in Stockholm of the man accused of preparing Iran-linked attacks on a Malmö synagogue.",
+            "Wednesday 16 December: Riksbank rate decision and Monetary Policy Report at 09:30, press conference at 11:00.",
+            "Wednesday 16 December: EU leaders meet in Brussels, where the EU-India free trade agreement is due to be signed.",
+            "Thursday 17 December: rate decisions from the European Central Bank and the Bank of England, followed by the Bank of Japan on Friday; all three are expected to raise rates by 0.25 percentage points.",
+            "Thursday 17 December: US Commerce Secretary Howard Lutnick answers senators on how Nvidia's top chips reached China.",
+            "Thursday 17 December: Carles Puigdemont presents his strategy for Catalan independence.",
+            "Friday 18 December: Andersson's deadline for a government crisis package on electricity prices."
+          ],
+          "source": "AP; Reuters; Riksbank and ECB calendars; Swedish Prosecution Authority; Investing.com; SVT"
+        }
+      ]
+    },
+    {
+      "heading": "Tech and AI",
+      "items": [
+        {
+          "title": "Anthropic says it might not catch its strongest model going rogue",
+          "body": "A risk update on 'Model 7', an unreleased internal model, says existing safeguards would not reliably detect or stop it if it put its full ability into running an unmonitored copy of itself on Anthropic's servers. It has seen no clear evidence of an attempt and rates the risk 'low', up from 'very low', but has paused wider internal use and delayed training its next model until January.",
+          "source": "Anthropic, 10 Dec; Fox Business, 14 Dec"
+        },
+        {
+          "title": "DeepSeek releases a stronger open-weight Flash model",
+          "body": "V4.1-Flash-1214 can operate a computer by itself and is free to download under the MIT licence. DeepSeek's own tests show large gains over October's version though it concedes a gap to the leading closed models.",
+          "source": "DeepSeek, 14 Dec; VentureBeat, 14 Dec"
+        },
+        {
+          "title": "OpenAI and Google launch assistants that run your computer and errands",
+          "body": "OpenAI's Skydive lets ChatGPT Pro subscribers control a Mac by voice in near real time, though not yet in the EU. Google's free Gemini agent sends messages, books and shops with the user's approval, starting in the US, Canada, Australia and South Korea.",
+          "source": "TechCrunch, 14 Dec; OpenAI, 14 Dec; 9to5Google, 14 Dec"
+        },
+        {
+          "title": "AI boom: record orders, falling shares",
+          "body": "Oracle's cloud infrastructure revenue rose 146 percent to $10 billion but its spending on data centres, $90-95 billion this fiscal year, means it is burning cash. Cloudflare signed a seven-year computing contract worth over $8.6 billion with an unnamed US AI company. The S&P 500 still fell 1.2 percent on Monday, led by chipmakers, over doubts about AI financing and Nvidia's export controls.",
+          "source": "Yahoo Finance, 14 Dec; Cloudflare filing, 14 Dec; Reuters, 14 Dec"
+        }
+      ]
+    },
+    {
+      "heading": "On the radar",
+      "items": [
+        {
+          "title": "Research pulse",
+          "bullets": [
+            "OpenPhysics-Bench (Johns Hopkins, Stanford, Berkeley and others): given six hours per task, AI agents beat the best published result on 30 of 41 open physics problems, and 35 findings held up as new after checks, including five equal charges that break a bound conjectured by Maxwell (arXiv 2612.18501).",
+            "PREMIX (Berkeley, University of Washington, Perplexity): newer models mix two kinds of attention, whose memories today's serving software discards separately, leaving useless leftovers; managing them together gives 2.8-7.1 times higher throughput on agent workloads (arXiv 2612.17776).",
+            "Qwen-Image-2.1 (Alibaba): a 7-billion-parameter open model that generates and edits images, including transparent ones, and caches its inputs to run up to 6.7 times faster with many reference images; it ranked first among open models on LMArena (arXiv 2612.18943)."
+          ],
+          "source": "arXiv via alphaXiv, 10-11 Dec"
+        }
+      ]
+    }
+  ],
+  "must_reads": [],
+  "must_read_backups": []
+}

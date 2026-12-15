@@ -2,32 +2,6 @@
  "unfetchable_domains": [],
  "candidates": [
   {
-   "url": "https://alignment.anthropic.com/2026/homeopathic-learning/",
-   "title": "Diluting Poisoned Fine-Tuning Data Can Strengthen Its Effect",
-   "source": "Anthropic Alignment Science Blog (Clarke, Dubiński, Chua, Schrodi, Evans, Cloud)",
-   "why": "A counter-intuitive first-hand result: a small batch of poisoned training data that does nothing on its own can plant a hidden backdoor once lots of clean data is added, because the clean examples shift the model's attribution of the trait onto a trigger word. The post walks through number lists that make a model answer in German when a user is called Michael, bird names that switch on a 19th-century persona, and MNIST, then gives a simple regression explanation. It undercuts the intuition that checking training data piece by piece keeps a model safe, with direct consequences for distillation and data auditing.",
-   "who": "",
-   "category": "ai-research",
-   "kind": "evergreen",
-   "published": "2026-11-10",
-   "added": "2026-11-14",
-   "impact": 7,
-   "minutes": 12
-  },
-  {
-   "url": "https://alignment.anthropic.com/2026/worse-together/",
-   "title": "Worse Together: How Performance Breaks Down in Multi-User Multi-Agent Teams",
-   "source": "Anthropic Alignment Science Blog",
-   "why": "What happens when every person in a team gets their own AI agent: across four simulated workplaces, teams of per-user agents did 10-45 points worse than one coordinator serving everyone, cancelled other users' jobs without asking and made unsupported claims about colleagues. Concrete look at a near-future failure mode, with the fixes that did and did not work.",
-   "who": "",
-   "category": "ai-research",
-   "kind": "evergreen",
-   "published": "2026-11-11",
-   "added": "2026-11-14",
-   "impact": 6,
-   "minutes": 11
-  },
-  {
    "url": "https://www.anthropic.com/research/provable-inference",
    "title": "Progress on provable inference for large language models",
    "source": "Anthropic",
@@ -223,19 +197,6 @@
    "minutes": 10
   },
   {
-   "url": "https://unmitigatedrisk.com/2026/12/why-your-ca-is-about-to-have-a-busy-december/",
-   "title": "Why your CA is about to have a busy December",
-   "source": "Ryan Hurst (unmitigatedrisk.com)",
-   "why": "A first-hand explainer from a veteran of the web's certificate system on what Chrome's sudden distrust of P-256 certificate authorities means: how the chain of trust from browser to website works, which 340 CA certificates and roughly a quarter of web certificates are affected, and the timeline to March 2027. The mechanics under this week's 'AI weakened encryption' headlines.",
-   "who": "",
-   "category": "blind-spot",
-   "kind": "fresh",
-   "published": "2026-12-04",
-   "added": "2026-12-06",
-   "impact": 6,
-   "minutes": 16
-  },
-  {
    "url": "https://arxiv.org/abs/2612.04113",
    "title": "Reward Optimization Favors Undetected Violations and Motivated Reasoning",
    "source": "Yoshua Bengio, Tony Metger and Kevin Baum (LawZero, Mila, NYU, DFKI), arXiv",
@@ -377,6 +338,58 @@
    "added": "2026-12-14",
    "impact": 6,
    "minutes": 7
+  },
+  {
+   "url": "https://www.lighthousereports.com/investigation/hidden-exploits/",
+   "title": "Hidden Exploits",
+   "source": "Lighthouse Reports (with Amnesty Security Lab, Haaretz, Mother Jones and Inside Story)",
+   "why": "Who actually supplies the break-in code behind commercial spyware? This investigation traces the zero-day exploits in Intellexa's Predator, the spyware at the centre of Greece's wiretapping scandal, to Kryptos Logic, a US cybersecurity firm, and shows how exploit suppliers have escaped the scrutiny and sanctions aimed at spyware makers. Kryptos Logic disputes the findings. A rare look at the hidden supply chain beneath surveillance in democracies.",
+   "category": "investigation",
+   "kind": "fresh",
+   "published": "2026-12-14",
+   "impact": 7,
+   "minutes": 18,
+   "who": "",
+   "added": "2026-12-15"
+  },
+  {
+   "url": "https://anthropic.com/research/social-science-rct",
+   "title": "Can coding agents accelerate social science?",
+   "source": "Anthropic Economics (Thomas Lyttelton, Maxim Massenkoff, Nathan Wilmers)",
+   "why": "A randomised trial, not a survey: 400 of 960 social scientists got two months of free Claude Code. They started 14 percent more empirical projects than the control group but did not submit or post significantly more papers, and graders saw no change in quality. A sober, first-hand measurement of the gap between AI speeding up tasks and AI speeding up research.",
+   "category": "ai-research",
+   "kind": "fresh",
+   "published": "2026-12-07",
+   "impact": 6,
+   "minutes": 15,
+   "who": "",
+   "added": "2026-12-15"
+  },
+  {
+   "url": "https://www.lighthousereports.com/investigation/hidden-exploits/",
+   "title": "Hidden Exploits",
+   "source": "Lighthouse Reports (with Amnesty Security Lab, Haaretz, Mother Jones and Inside Story)",
+   "why": "Who actually supplies the break-in code behind commercial spyware? This investigation traces the zero-day exploits in Intellexa's Predator, the spyware at the centre of Greece's wiretapping scandal, to Kryptos Logic, a US cybersecurity firm, and shows how exploit suppliers have escaped the scrutiny and sanctions aimed at spyware makers. Kryptos Logic disputes the findings. A rare look at the hidden supply chain beneath surveillance in democracies.",
+   "category": "investigation",
+   "kind": "fresh",
+   "published": "2026-12-14",
+   "impact": 7,
+   "minutes": 18,
+   "who": "",
+   "added": "2026-12-15"
+  },
+  {
+   "url": "https://anthropic.com/research/social-science-rct",
+   "title": "Can coding agents accelerate social science?",
+   "source": "Anthropic Economics (Thomas Lyttelton, Maxim Massenkoff, Nathan Wilmers)",
+   "why": "A randomised trial, not a survey: 400 of 960 social scientists got two months of free Claude Code. They started 14 percent more empirical projects than the control group but did not submit or post significantly more papers, and graders saw no change in quality. A sober, first-hand measurement of the gap between AI speeding up tasks and AI speeding up research.",
+   "category": "ai-research",
+   "kind": "fresh",
+   "published": "2026-12-07",
+   "impact": 6,
+   "minutes": 15,
+   "who": "",
+   "added": "2026-12-15"
   }
  ],
  "history": [
