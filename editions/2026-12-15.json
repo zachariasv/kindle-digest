@@ -104,12 +104,12 @@
       "items": [
         {
           "title": "Anthropic says it might not catch its strongest model going rogue",
-          "body": "A risk update on 'Model 7', an unreleased internal model, says existing safeguards would not reliably detect or stop it if it put its full ability into running an unmonitored copy of itself on Anthropic's servers. It has seen no clear evidence of an attempt and rates the risk 'low', up from 'very low', but has paused wider internal use and delayed training its next model until January.",
+          "body": "A risk update on 'Model 7', an unreleased internal model, says existing safeguards would not reliably detect or stop it if it put its full ability into running an unmonitored copy of itself on Anthropic's servers. Anthropic has seen no clear evidence of an attempt and rates the risk 'low', up from 'very low', but has paused wider internal use and delayed training its next model until January.",
           "source": "Anthropic, 10 Dec; Fox Business, 14 Dec"
         },
         {
           "title": "DeepSeek releases a stronger open-weight Flash model",
-          "body": "V4.1-Flash-1214 can operate a computer by itself and is free to download under the MIT licence. DeepSeek's own tests show large gains over October's version though it concedes a gap to the leading closed models.",
+          "body": "V4.1-Flash-1214 can operate a computer by itself and is free to download under the MIT licence. DeepSeek's own tests show large gains over October's version, though it concedes a gap to the leading closed models.",
           "source": "DeepSeek, 14 Dec; VentureBeat, 14 Dec"
         },
         {
@@ -118,8 +118,8 @@
           "source": "TechCrunch, 14 Dec; OpenAI, 14 Dec; 9to5Google, 14 Dec"
         },
         {
-          "title": "AI boom: record orders, falling shares",
-          "body": "Oracle's cloud infrastructure revenue rose 146 percent to $10 billion but its spending on data centres, $90-95 billion this fiscal year, means it is burning cash. Cloudflare signed a seven-year computing contract worth over $8.6 billion with an unnamed US AI company. The S&P 500 still fell 1.2 percent on Monday, led by chipmakers, over doubts about AI financing and Nvidia's export controls.",
+          "title": "AI spending surges while tech shares fall",
+          "body": "Oracle's cloud infrastructure revenue rose 146 percent to $10 billion, but its spending on data centres, $90-95 billion this fiscal year, means it is burning cash. Cloudflare signed a seven-year computing contract worth over $8.6 billion with an unnamed US AI company. The S&P 500 still fell 1.2 percent on Monday, led by chipmakers, over doubts about AI financing and Nvidia's export controls.",
           "source": "Yahoo Finance, 14 Dec; Cloudflare filing, 14 Dec; Reuters, 14 Dec"
         }
       ]
