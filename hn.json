@@ -1,0 +1,276 @@
+{
+ "fetched_at": "2026-12-26T10:36:35+00:00",
+ "source": "hn.algolia.com front_page",
+ "stories": [
+  {
+   "rank": 1,
+   "title": "Open-source AI backers are organizing for a Washington fight",
+   "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+   "points": 1935,
+   "comments": 699,
+   "hn_url": "https://news.ycombinator.com/item?id=51027595",
+   "created_at": "2026-12-23T19:17:45Z"
+  },
+  {
+   "rank": 2,
+   "title": "Shellvetica",
+   "url": "https://eieio.games/shellvetica/",
+   "points": 1457,
+   "comments": 168,
+   "hn_url": "https://news.ycombinator.com/item?id=51025885",
+   "created_at": "2026-12-23T17:13:48Z"
+  },
+  {
+   "rank": 3,
+   "title": "Freenet 1.0",
+   "url": "https://freenet.org/about/news/freenet-1-0/",
+   "points": 1138,
+   "comments": 389,
+   "hn_url": "https://news.ycombinator.com/item?id=51052051",
+   "created_at": "2026-12-25T18:01:56Z"
+  },
+  {
+   "rank": 4,
+   "title": "The Grug Brained Developer (2022)",
+   "url": "https://grugbrain.dev/",
+   "points": 667,
+   "comments": 207,
+   "hn_url": "https://news.ycombinator.com/item?id=51049398",
+   "created_at": "2026-12-25T13:35:44Z"
+  },
+  {
+   "rank": 5,
+   "title": "Found a backdoor on my NixOS laptop",
+   "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+   "points": 605,
+   "comments": 472,
+   "hn_url": "https://news.ycombinator.com/item?id=51050196",
+   "created_at": "2026-12-25T14:59:10Z"
+  },
+  {
+   "rank": 6,
+   "title": "End of an Era",
+   "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+   "points": 445,
+   "comments": 393,
+   "hn_url": "https://news.ycombinator.com/item?id=51054158",
+   "created_at": "2026-12-25T21:29:57Z"
+  },
+  {
+   "rank": 7,
+   "title": "Ask HN: What fiction books have you been reading in 2026?",
+   "url": null,
+   "points": 424,
+   "comments": 657,
+   "hn_url": "https://news.ycombinator.com/item?id=51053147",
+   "created_at": "2026-12-25T19:53:20Z"
+  },
+  {
+   "rank": 8,
+   "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+   "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+   "points": 384,
+   "comments": 245,
+   "hn_url": "https://news.ycombinator.com/item?id=51053188",
+   "created_at": "2026-12-25T19:58:31Z"
+  },
+  {
+   "rank": 9,
+   "title": "Inference Cooperative",
+   "url": "https://docs.inference.coop/",
+   "points": 376,
+   "comments": 127,
+   "hn_url": "https://news.ycombinator.com/item?id=51050669",
+   "created_at": "2026-12-25T15:49:54Z"
+  },
+  {
+   "rank": 10,
+   "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+   "url": null,
+   "points": 310,
+   "comments": 212,
+   "hn_url": "https://news.ycombinator.com/item?id=51050528",
+   "created_at": "2026-12-25T15:34:21Z"
+  },
+  {
+   "rank": 11,
+   "title": "A proposal for a new KDE design system",
+   "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
+   "points": 222,
+   "comments": 109,
+   "hn_url": "https://news.ycombinator.com/item?id=51046184",
+   "created_at": "2026-12-25T04:38:21Z"
+  },
+  {
+   "rank": 12,
+   "title": "C-Portify: USB-B to USB-C conversion kit",
+   "url": "https://github.com/1c3d1v3r/C-Portify",
+   "points": 217,
+   "comments": 60,
+   "hn_url": "https://news.ycombinator.com/item?id=51047663",
+   "created_at": "2026-12-25T09:12:35Z"
+  },
+  {
+   "rank": 13,
+   "title": "Evil Attractor States in LLMs",
+   "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+   "points": 199,
+   "comments": 126,
+   "hn_url": "https://news.ycombinator.com/item?id=51054983",
+   "created_at": "2026-12-25T23:17:07Z"
+  },
+  {
+   "rank": 14,
+   "title": "Challenging projects every programmer should try (2019)",
+   "url": "https://austinhenley.com/blog/challengingprojects.html",
+   "points": 196,
+   "comments": 95,
+   "hn_url": "https://news.ycombinator.com/item?id=51052301",
+   "created_at": "2026-12-25T18:26:27Z"
+  },
+  {
+   "rank": 15,
+   "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+   "url": "https://github.com/daedlock/hyperbox",
+   "points": 183,
+   "comments": 101,
+   "hn_url": "https://news.ycombinator.com/item?id=51053511",
+   "created_at": "2026-12-25T20:26:59Z"
+  },
+  {
+   "rank": 16,
+   "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+   "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+   "points": 181,
+   "comments": 21,
+   "hn_url": "https://news.ycombinator.com/item?id=51052363",
+   "created_at": "2026-12-25T18:32:19Z"
+  },
+  {
+   "rank": 17,
+   "title": "I Built a Ruby Compiler",
+   "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+   "points": 154,
+   "comments": 90,
+   "hn_url": "https://news.ycombinator.com/item?id=51053272",
+   "created_at": "2026-12-25T20:05:39Z"
+  },
+  {
+   "rank": 18,
+   "title": "Post-Millennium Problem 1",
+   "url": "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/",
+   "points": 151,
+   "comments": 58,
+   "hn_url": "https://news.ycombinator.com/item?id=51049767",
+   "created_at": "2026-12-25T14:11:51Z"
+  },
+  {
+   "rank": 19,
+   "title": "World's largest telescope dome perform its first half-turn",
+   "url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
+   "points": 130,
+   "comments": 61,
+   "hn_url": "https://news.ycombinator.com/item?id=51051998",
+   "created_at": "2026-12-25T17:57:49Z"
+  },
+  {
+   "rank": 20,
+   "title": "Leonard Bernstein – What is a Melody? [video]",
+   "url": "https://www.youtube.com/watch?v=rytQgMhjh5I",
+   "points": 124,
+   "comments": 16,
+   "hn_url": "https://news.ycombinator.com/item?id=51051835",
+   "created_at": "2026-12-25T17:44:51Z"
+  },
+  {
+   "rank": 21,
+   "title": "150 Years of the Telephone",
+   "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
+   "points": 102,
+   "comments": 30,
+   "hn_url": "https://news.ycombinator.com/item?id=51054657",
+   "created_at": "2026-12-25T22:34:07Z"
+  },
+  {
+   "rank": 22,
+   "title": "Thin NbP wires outperform copper in computer chips",
+   "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+   "points": 86,
+   "comments": 52,
+   "hn_url": "https://news.ycombinator.com/item?id=51055742",
+   "created_at": "2026-12-26T00:39:14Z"
+  },
+  {
+   "rank": 23,
+   "title": "A V.92 software modem that connects to real modems, plus the BBS",
+   "url": "https://github.com/D-Modem",
+   "points": 83,
+   "comments": 16,
+   "hn_url": "https://news.ycombinator.com/item?id=51048204",
+   "created_at": "2026-12-25T10:52:14Z"
+  },
+  {
+   "rank": 24,
+   "title": "The Teletext Museum",
+   "url": "https://teletext.mb21.co.uk/",
+   "points": 71,
+   "comments": 18,
+   "hn_url": "https://news.ycombinator.com/item?id=51048642",
+   "created_at": "2026-12-25T12:03:11Z"
+  },
+  {
+   "rank": 25,
+   "title": "In-browser STM32 bare metal Arduino-like IDE",
+   "url": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/",
+   "points": 54,
+   "comments": 6,
+   "hn_url": "https://news.ycombinator.com/item?id=51056331",
+   "created_at": "2026-12-26T01:53:14Z"
+  },
+  {
+   "rank": 26,
+   "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+   "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+   "points": 52,
+   "comments": 37,
+   "hn_url": "https://news.ycombinator.com/item?id=51058031",
+   "created_at": "2026-12-26T06:21:09Z"
+  },
+  {
+   "rank": 27,
+   "title": "Happy Eyeballs v3 in Firefox",
+   "url": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
+   "points": 52,
+   "comments": 23,
+   "hn_url": "https://news.ycombinator.com/item?id=51058181",
+   "created_at": "2026-12-26T06:49:32Z"
+  },
+  {
+   "rank": 28,
+   "title": "SonicBoom-v0.2.0, Vulkan and compacted SBoM",
+   "url": "https://hardenedvault.com/articles/sonicboom-v0-2-0",
+   "points": 31,
+   "comments": 0,
+   "hn_url": "https://news.ycombinator.com/item?id=51058253",
+   "created_at": "2026-12-26T07:02:46Z"
+  },
+  {
+   "rank": 29,
+   "title": "Bookworm is a 3D PDF reader",
+   "url": "https://github.com/resarytrew/bookworm",
+   "points": 25,
+   "comments": 3,
+   "hn_url": "https://news.ycombinator.com/item?id=51058093",
+   "created_at": "2026-12-26T06:32:15Z"
+  },
+  {
+   "rank": 30,
+   "title": "Dartea and teagent: an Elm compiler and a sandboxed Elm interpreter in OCaml",
+   "url": "https://discuss.ocaml.org/t/ann-dartea-and-teagent-an-elm-compiler-and-a-sandboxed-elm-interpreter-in-ocaml/19061",
+   "points": 4,
+   "comments": 0,
+   "hn_url": "https://news.ycombinator.com/item?id=51059460",
+   "created_at": "2026-12-26T10:14:27Z"
+  }
+ ]
+}
