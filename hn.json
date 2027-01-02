@@ -1,0 +1,276 @@
+{
+ "fetched_at": "2027-01-02T10:49:05+00:00",
+ "source": "hn.algolia.com front_page",
+ "stories": [
+  {
+   "rank": 1,
+   "title": "River-1-Base: 2.66T-parameter open-weight model",
+   "url": "https://river.ai/river-1-base",
+   "points": 1115,
+   "comments": 269,
+   "hn_url": "https://news.ycombinator.com/item?id=51136885",
+   "created_at": "2026-12-31T18:35:42Z"
+  },
+  {
+   "rank": 2,
+   "title": "TRELLIS.3",
+   "url": "https://microsoft.github.io/TRELLIS.3/",
+   "points": 805,
+   "comments": 253,
+   "hn_url": "https://news.ycombinator.com/item?id=51148915",
+   "created_at": "2027-01-01T17:06:58Z"
+  },
+  {
+   "rank": 3,
+   "title": "What if the bottleneck is software demand, not supply?",
+   "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+   "points": 615,
+   "comments": 531,
+   "hn_url": "https://news.ycombinator.com/item?id=51147917",
+   "created_at": "2027-01-01T15:43:02Z"
+  },
+  {
+   "rank": 4,
+   "title": "Ask HN: What tools are you using to avoid AI lock in?",
+   "url": null,
+   "points": 565,
+   "comments": 497,
+   "hn_url": "https://news.ycombinator.com/item?id=51147014",
+   "created_at": "2027-01-01T14:12:19Z"
+  },
+  {
+   "rank": 5,
+   "title": "Stewart Brand has died",
+   "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+   "points": 544,
+   "comments": 95,
+   "hn_url": "https://news.ycombinator.com/item?id=51155532",
+   "created_at": "2027-01-02T02:42:33Z"
+  },
+  {
+   "rank": 6,
+   "title": "Tell HN: Travis CI shutting down by July 2027",
+   "url": null,
+   "points": 397,
+   "comments": 103,
+   "hn_url": "https://news.ycombinator.com/item?id=51150413",
+   "created_at": "2027-01-01T18:48:35Z"
+  },
+  {
+   "rank": 7,
+   "title": "The frustrations of Show HN in the AI age",
+   "url": "https://timjansen.id/p/feed/post/21",
+   "points": 395,
+   "comments": 232,
+   "hn_url": "https://news.ycombinator.com/item?id=51147905",
+   "created_at": "2027-01-01T15:42:20Z"
+  },
+  {
+   "rank": 8,
+   "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+   "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+   "points": 353,
+   "comments": 119,
+   "hn_url": "https://news.ycombinator.com/item?id=51144190",
+   "created_at": "2027-01-01T08:13:18Z"
+  },
+  {
+   "rank": 9,
+   "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+   "url": "https://www.petervijeh.com/projects/iran-strike",
+   "points": 313,
+   "comments": 170,
+   "hn_url": "https://news.ycombinator.com/item?id=51155182",
+   "created_at": "2027-01-02T01:59:26Z"
+  },
+  {
+   "rank": 10,
+   "title": "Newer Claude seems more willing to implement user tracking",
+   "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+   "points": 310,
+   "comments": 111,
+   "hn_url": "https://news.ycombinator.com/item?id=51148557",
+   "created_at": "2027-01-01T16:38:30Z"
+  },
+  {
+   "rank": 11,
+   "title": "2026 in LLMs: The year of tools in a loop",
+   "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+   "points": 275,
+   "comments": 132,
+   "hn_url": "https://news.ycombinator.com/item?id=51154827",
+   "created_at": "2027-01-02T01:14:47Z"
+  },
+  {
+   "rank": 12,
+   "title": "Vim flaw allows Linux, macOS command execution when opening files",
+   "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
+   "points": 268,
+   "comments": 75,
+   "hn_url": "https://news.ycombinator.com/item?id=51092557",
+   "created_at": "2026-12-28T19:09:21Z"
+  },
+  {
+   "rank": 13,
+   "title": "Blood language: More sweat and tears than proper benchmarking",
+   "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+   "points": 248,
+   "comments": 103,
+   "hn_url": "https://news.ycombinator.com/item?id=51156787",
+   "created_at": "2027-01-02T05:49:21Z"
+  },
+  {
+   "rank": 14,
+   "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+   "url": "https://ooopsie.dev/",
+   "points": 245,
+   "comments": 104,
+   "hn_url": "https://news.ycombinator.com/item?id=51146566",
+   "created_at": "2027-01-01T13:29:19Z"
+  },
+  {
+   "rank": 15,
+   "title": "Detecting speech without AI in just 18 KiB of C",
+   "url": "https://arxiv.org/abs/2612.49265",
+   "points": 240,
+   "comments": 43,
+   "hn_url": "https://news.ycombinator.com/item?id=51152038",
+   "created_at": "2027-01-01T20:54:03Z"
+  },
+  {
+   "rank": 16,
+   "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
+   "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+   "points": 229,
+   "comments": 74,
+   "hn_url": "https://news.ycombinator.com/item?id=51151577",
+   "created_at": "2027-01-01T20:14:16Z"
+  },
+  {
+   "rank": 17,
+   "title": "Ask HN: What hidden gems did you ship in 2026?",
+   "url": null,
+   "points": 193,
+   "comments": 411,
+   "hn_url": "https://news.ycombinator.com/item?id=51144935",
+   "created_at": "2027-01-01T10:08:26Z"
+  },
+  {
+   "rank": 18,
+   "title": "StarCraft Ghost Full Game Restored (Mostly)",
+   "url": "https://ghost.hack.build",
+   "points": 184,
+   "comments": 59,
+   "hn_url": "https://news.ycombinator.com/item?id=51156201",
+   "created_at": "2027-01-02T04:13:42Z"
+  },
+  {
+   "rank": 19,
+   "title": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
+   "url": "https://spacexsi.com/legal/terms-of-service",
+   "points": 151,
+   "comments": 25,
+   "hn_url": "https://news.ycombinator.com/item?id=51152617",
+   "created_at": "2027-01-01T21:44:14Z"
+  },
+  {
+   "rank": 20,
+   "title": "Turn your Mermaid architecture into claymotion",
+   "url": "https://suvirbhargav.github.io/claymaid/",
+   "points": 140,
+   "comments": 14,
+   "hn_url": "https://news.ycombinator.com/item?id=51130128",
+   "created_at": "2026-12-31T08:43:21Z"
+  },
+  {
+   "rank": 21,
+   "title": "Ask HN: Print magazines worth supporting?",
+   "url": null,
+   "points": 138,
+   "comments": 186,
+   "hn_url": "https://news.ycombinator.com/item?id=51149801",
+   "created_at": "2027-01-01T18:06:48Z"
+  },
+  {
+   "rank": 22,
+   "title": "3D printing: How we print our own server parts",
+   "url": "https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/",
+   "points": 138,
+   "comments": 64,
+   "hn_url": "https://news.ycombinator.com/item?id=51122560",
+   "created_at": "2026-12-30T18:55:50Z"
+  },
+  {
+   "rank": 23,
+   "title": "Is there anything left in the dream of cold fusion?",
+   "url": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/",
+   "points": 104,
+   "comments": 151,
+   "hn_url": "https://news.ycombinator.com/item?id=51153027",
+   "created_at": "2027-01-01T22:25:11Z"
+  },
+  {
+   "rank": 24,
+   "title": "The Kernel is Optional: Running wi-fi drivers in userspace [video]",
+   "url": "https://media.ccc.de/v/40c3-2663-the-kernel-is-optional-running-wi-fi-drivers-in-userspace",
+   "points": 97,
+   "comments": 13,
+   "hn_url": "https://news.ycombinator.com/item?id=51148809",
+   "created_at": "2027-01-01T16:58:18Z"
+  },
+  {
+   "rank": 25,
+   "title": "OpenAudible has been discontinued",
+   "url": "https://openaudible.org/",
+   "points": 85,
+   "comments": 36,
+   "hn_url": "https://news.ycombinator.com/item?id=51154626",
+   "created_at": "2027-01-02T00:52:42Z"
+  },
+  {
+   "rank": 26,
+   "title": "Outperforming Rust's HashMap with 300 Lines of C",
+   "url": "https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/",
+   "points": 80,
+   "comments": 41,
+   "hn_url": "https://news.ycombinator.com/item?id=51153896",
+   "created_at": "2027-01-01T23:40:58Z"
+  },
+  {
+   "rank": 27,
+   "title": "Maple Mono 8: open-source rounded monospace font with variable weight",
+   "url": "https://font.subf.dev/?v=8",
+   "points": 68,
+   "comments": 20,
+   "hn_url": "https://news.ycombinator.com/item?id=51157653",
+   "created_at": "2027-01-02T08:15:53Z"
+  },
+  {
+   "rank": 28,
+   "title": "How many hours does it take to make a friend?",
+   "url": "https://journals.sagepub.com/doi/epub/10.1177/0265407518761225",
+   "points": 60,
+   "comments": 24,
+   "hn_url": "https://news.ycombinator.com/item?id=51130398",
+   "created_at": "2026-12-31T09:24:37Z"
+  },
+  {
+   "rank": 29,
+   "title": "My 250-kilowatt home radar system",
+   "url": "https://beala.substack.com/p/my-250-kilowatt-home-radar-system",
+   "points": 53,
+   "comments": 3,
+   "hn_url": "https://news.ycombinator.com/item?id=51126426",
+   "created_at": "2026-12-30T23:56:19Z"
+  },
+  {
+   "rank": 30,
+   "title": "Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf]",
+   "url": "https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf",
+   "points": 49,
+   "comments": 24,
+   "hn_url": "https://news.ycombinator.com/item?id=51156396",
+   "created_at": "2027-01-02T04:43:15Z"
+  }
+ ]
+}
